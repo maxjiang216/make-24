@@ -1,7 +1,49 @@
-# Handoff (2026-12-24, updated late night) -- read this first
+# Handoff (2026-12-24, updated: triples with division) -- read this first
 
 **Goal.** Classify 4-number 24 puzzles by their whole solution set up to relabeling (definition fixed, see below).
 Current sub-goal: prove the division-free count, **2,079 classes**, then carry the method to division.
+
+**Update (2026-12-24, after the pairs). Triples with division: sizing, Monte Carlo, region split, triple LP.**
+- **Size of the problem (`tricount.py`).** All 31,125 pair classes: 15,290 impossible, 15,835 solvable (15,778 +
+  29 = 15,807 counted earlier; 28 not reconciled yet). Triples with all three pairs solvable: **2,119,214** (canonical);
+  355,520 lie inside a known class; **1,763,694 unwitnessed** (1,737,255 with division; the 26,439 division-free ones
+  are settled by the division-free classification). The 2,466 "division pairs" were only the hard ones: most of
+  the 15,835 solvable pairs contain division too.
+- **`mcdiv.cpp` (Monte Carlo witnesses, exact).** For each set: two coordinates fixed over V x V (V = 1..G,
+  576k+-1, geometric to 10^6; all 6 choices), the other two from an exact quadratic (each h = num - 24 den is
+  bilinear in them; int128, GMP fallback); every point checked by exact formula trees (division by zero anywhere =
+  no), full solution set by a mod 2^61-1 filter + exact check. Python Fraction oracle: 300/300 sets agree.
+  `./mcdiv mc_pairs_div.txt mc/p_G100.out mc/p_G100.sig 100 10 8`: all 14,797 solvable pairs containing division,
+  56 s, 175,505 distinct solution sets. `mcan.py`: **237 new classes** (beyond the 95,957 known; `mc/p_G100.sig.new`;
+  every one has second-smallest number > 600, consistent with `en5` being complete below), but only **197** open
+  triples witnessed. So nearly all open triples are impossible and need proofs. (`mcan.py` reads `probe/*.txt`,
+  which is gitignored: local only.)
+- **Region split.** Small region (second-smallest number <= 600): enumerated by `en5` (exact for isolated
+  crossings; shared curves only sampled: needs a `shared.cpp` with division). Large region (three numbers >= 601):
+  level search by sets. `pairreg.py` (largest x2 over all witnesses per pair): case 1 (large witness) 7,979 pairs,
+  case 3 (no large witness) 7,856. `certreg.cpp` (cert.cpp's exact LP certificate, per slot: x_k >= 1, others >= T):
+  **4,118 of case 3 certified in all four slots** (no large solution), controls 0/7,979. `largegraph.py`: open
+  triples still in the large-region graph **1,050,213** (1,039,675 with division) -> `mc/rest_large601.npy`.
+  Cutoff can go higher: `en5` cost ~ M^2 (600: 9 s on 16 threads; 6,000 ~ 15 min; 20,000 ~ 3 h).
+- **`certtri.cpp` (same LP certificate for k formulas).** Exact simplex profiled (perf): 95% GMP rational gcds.
+  `CERTZ=1` = fraction-free integer simplex (common denominator, no gcds): 1.7x; `EARLY=1` stops at the first
+  failed slot: 2.1x more (134 ms/triple/thread; all 1.05M ~ 5 h on 8 threads). Same answers as the original exact
+  LP (md5-identical on 1,000 pairs, 100 triples). Default (float simplex + exact recheck of both outcomes) is
+  correct but slower here (coefficients up to 601^4: most float bases fail the exact check). Use
+  `CERTZ=1 EARLY=1 ./certtri 601 8 SETS OUT`.
+- **Result on 5,000 random open triples (`mc/tri_s5000.cert`): LP kills only 1,954 (39%)**; controls 0/2,000
+  (`mc/tri_ctl.cert`). No shared factors (all 1,170 h are irreducible). `realpts.py` (numeric, evidence only):
+  **274/300 survivors have real curve points in the large region** (LP-killed: 8/150, likely poles). So most
+  survivors cannot be killed by any positivity certificate: impossibility is arithmetic (integer points on curves,
+  Siegel/Runge), as `curve.py`/`squeeze.py` did division-free, but those are sympy, too slow for ~640k triples.
+- **NEXT (proposed, not started).** Along a branch to infinity some simple quantity stays bounded and integral
+  (a small coordinate, d - 24c, an integral subexpression like d/(c-b) = 24 - a), so finitely many values; fix each
+  and the curve becomes finitely many points (exact C++ solve). These invariants mostly belong to the PAIR: (1) per
+  case-1 pair (~8k) compute its large-region branches at infinity and bounded integral invariants once; (2) per
+  triple on that pair, substitute each value and solve exactly. Start with a sample: survivors grouped by pair, do a
+  few invariants per pair cover the branches? Also: `shared.cpp` with division (small region), raise the cutoff,
+  run `certtri` on all 1.05M (CERTZ EARLY) to strip the easy 39%, then "never alone" rules and the class count.
+- Caveat for tools: the `diff` wrapper in this shell (rtk) reported "identical" for differing files; use md5sum/cmp.
 
 **Update (late night, 2026-12-24). All 2,466 division pairs decided: 2,437 impossible, 29 solvable, 0 open.** Every
 decision is a witness (`check_witnesses.py`) or a hand proof with a checker in `run_checks.sh` (all pass locally).

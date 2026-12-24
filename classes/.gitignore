@@ -27,3 +27,9 @@ bounded2
 lean24/.lake/
 pellc
 bounded3
+mcdiv
+certreg
+certtri
+mc/*.npy
+mc/p_G100.sig
+mc/p_G100.out
