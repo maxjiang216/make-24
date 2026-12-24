@@ -1,0 +1,8 @@
+proved | 328 723 | 623 v 756 | coprime b*(d - 1) = c*(d), R=1; divisor b | 24
+proved | 329 723 | 622 v 756 | coprime b*(d + 1) = c*(d), R=-1; divisor b | 24
+proved | 328 994 | 623 v 756 | pseudo-rem: (c) | 24 - b, X=a; pseudo-rem: (d - 1) | 48 - c, X=b; pseudo-rem: (c) | 24 - b, X=a; lin-div (c) | 24 - b  =>  b = (k*(c)-(24))/-1
+proved | 329 994 | 622 v 756 | pseudo-rem: (c) | b + 24, X=a; pseudo-rem: (d + 1) | c + 48, X=b; pseudo-rem: (c) | b - 24, X=a; lin-div (c) | 24 - b  =>  b = (k*(c)-(24))/-1
+proved | 356 517 | 608 v 758 | pseudo-rem: (c) | -b - 24, X=a; pseudo-rem: (a + d) | a*c + 24, X=b; pseudo-rem: (b) | -c - 48, X=d; lin-div (c) | b - c - 24  =>  b = (k*(c)-(-24))/1
+proved | 355 517 | 609 v 758 | pseudo-rem: (c) | b - 24, X=a; pseudo-rem: (a - d) | -a*c + 24, X=b; pseudo-rem: (b) | c - 48, X=a; pseudo-rem: (-c) | 24 - b, X=d
+proved | 356 1060 | 608 v 758 | pseudo-rem: (c) | -b - 24, X=a; pseudo-rem: (a + d) | a*c - 24, X=b; pseudo-rem: (-b*c) | b**4 - 24*b**3, X=d; pseudo-rem: (c) | b - 24, X=a
+proved | 355 1060 | 609 v 758 | pseudo-rem: (c) | b - 24, X=a; pseudo-rem: (d) | a*b + 24, X=c; pseudo-rem: (-c) | -b, X=d; divisor c | 24

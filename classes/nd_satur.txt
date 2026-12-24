@@ -1,0 +1,56 @@
+proved | 24 72 337 | 391 | squeeze: via (b,c): const in c, W0=None
+proved | 24 72 569 | 910 | squeeze: via (b,c): const in c, W0=None
+proved | 24 72 592 | 799 | squeeze: via (b,c): const in c, W0=None
+proved | 24 72 329 | 383 | squeeze: via (b,c): const in c, W0=None
+proved | 24 72 355 | 406 | squeeze: via (b,c): const in c, W0=None
+proved | 24 72 321 | 375 | squeeze: via (b,c): const in c, W0=None
+proved | 24 72 593 | 922 | squeeze: via (b,c): const in c, W0=None
+proved | 24 72 394 | 454 | squeeze: via (b,c): const in c, W0=None
+proved | 24 72 341 | 431 | squeeze: via (b,c): const in c, W0=None
+proved | 24 72 1090 | 1100 | squeeze: via (b,c): const in c, W0=None
+proved | 24 104 476 | 698 | squeeze: via (c,d): const in c, W0=None
+proved | 24 72 680 | 736 | squeeze: via (b,c): const in c, W0=None
+proved | 24 476 698 | 104 | squeeze: via (c,d): const in c, W0=None
+proved | 25 37 185 | 209 | squeeze: via (c,d): const in d, W0=None
+proved | 24 72 568 | 798 | squeeze: via (b,c): const in c, W0=None
+proved | 24 104 232 | 256 | squeeze: via (c,d): const in c, W0=None
+proved | 24 232 256 | 104 | squeeze: via (c,d): const in c, W0=None
+undecided | 328 723 | 623 v 756 | squeeze undecided; curve undecided cd:undecided bc:undecided bd:undecided ab:undecided ac:undecided ad:undecided
+proved | 36 285 407 | 391 | squeeze: via (c,d): const in d, W0=None
+proved | 25 33 185 | 169 | squeeze: via (c,d): const in d, W0=None
+proved | 37 285 407 | 431 | squeeze: via (c,d): const in d, W0=None
+proved | 36 285 391 | 407 | squeeze: via (c,d): const in d, W0=None
+proved | 36 337 356 | 309 | squeeze: via (c,d): const in c, W0=None
+proved | 25 37 209 | 185 | squeeze: via (c,d): const in d, W0=None
+undecided | 329 723 | 622 v 756 | squeeze undecided; curve undecided cd:undecided bc:undecided bd:undecided ab:undecided ac:undecided ad:undecided
+proved | 172 798 834 | 394 | squeeze: via (c,d): const in d, W0=None
+proved | 37 285 431 | 407 | squeeze: via (c,d): const in d, W0=None
+proved | 37 341 356 | 309 | squeeze: via (c,d): const in c, W0=None
+proved | 25 33 169 | 185 | squeeze: via (c,d): const in d, W0=None
+undecided | 356 517 | 608 v 758 | squeeze undecided; curve undecided cd:undecided bc:undecided bd:undecided ab:undecided ac:undecided ad:undecided
+proved | 172 394 834 | 798 | squeeze: via (c,d): const in d, W0=None
+proved | 329 337 383 | 391 | squeeze: via (c,d): const in c, W0=None, const in d, W0=None
+undecided | 328 994 | 623 v 756 | squeeze undecided; curve undecided cd:undecided bc:undecided bd:undecided ab:undecided ac:undecided ad:undecided
+undecided | 24 383 | 72 v 329 | squeeze undecided; curve undecided cd:undecided bc:undecided bd:undecided ab:undecided ac:undecided ad:undecided
+proved | 284 328 454 | 256 | squeeze: via (c,d): const in c, W0=None
+proved | 285 391 407 | 36 | squeeze: via (c,d): const in d, W0=None
+proved | 284 328 680 | 257 | squeeze: via (c,d): const in c, W0=None
+proved | 173 798 834 | 395 | squeeze: via (c,d): const in d, W0=None
+proved | 173 395 798 | 834 | squeeze: via (c,d): const in d, W0=None
+proved | 172 394 798 | 834 | squeeze: via (c,d): const in d, W0=None
+undecided | 329 994 | 622 v 756 | squeeze undecided; curve undecided cd:undecided bc:undecided bd:undecided ab:undecided ac:undecided ad:undecided
+proved | 173 395 834 | 798 | squeeze: via (c,d): const in d, W0=None
+proved | 355 406 680 | 736 | squeeze: via (c,d): const in c, W0=None, const in d, W0=None
+proved | 329 341 383 | 431 | squeeze: via (c,d): const in d, W0=None, const in c, W0=None
+proved | 285 407 431 | 37 | squeeze: via (c,d): const in d, W0=None
+proved | 355 394 406 | 454 | squeeze: via (c,d): const in c, W0=None, const in d, W0=None
+undecided | 355 517 | 609 v 758 | squeeze undecided; curve undecided cd:undecided bc:undecided bd:undecided ab:undecided ac:undecided ad:undecided
+proved | 22 285 341 569 | 395 v 505 v 791 | squeeze: via (c,d): const in d, W0=None
+proved | 329 341 431 | 383 | squeeze: via (a,b): const in b, W0=None
+undecided | 356 1060 | 608 v 758 | squeeze undecided; curve undecided cd:undecided bc:undecided bd:undecided ab:undecided ac:undecided ad:undecided
+undecided | 355 1060 | 609 v 758 | squeeze undecided; curve undecided cd:undecided bc:undecided bd:undecided ab:undecided ac:undecided ad:undecided
+proved | 355 394 454 | 406 | squeeze: via (a,b): const in b, W0=None
+proved | 355 680 736 | 406 | curve: via (c,d) V=8 S0=8, 16 lines
+proved | 329 337 391 | 383 | curve: via (c,d) V=8 S0=8, 16 lines
+undecided | 24 910 | 184 v 309 v 502 v 758 | squeeze undecided; curve undecided cd:undecided bc:undecided bd:undecided ab:undecided ac:undecided ad:undecided
+undecided | 24 593 | 104 v 309 v 502 v 718 | squeeze undecided; curve undecided cd:undecided bc:undecided bd:undecided ab:undecided ac:undecided ad:undecided

@@ -1,0 +1,3 @@
+undecided | 24 383 | 72 v 329 | squeeze undecided; curve undecided cd:undecided bc:undecided bd:undecided ab:undecided ac:undecided ad:undecided
+undecided | 24 910 | 184 v 309 v 502 v 758 | squeeze undecided; curve undecided cd:undecided bc:undecided bd:undecided ab:undecided ac:undecided ad:undecided
+undecided | 24 593 | 104 v 309 v 502 v 718 | squeeze undecided; curve undecided cd:undecided bc:undecided bd:undecided ab:undecided ac:undecided ad:undecided

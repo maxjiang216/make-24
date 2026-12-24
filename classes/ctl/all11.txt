@@ -1,0 +1,11 @@
+undecided | 328 723 | 623 v 756 | squeeze undecided; curve undecided cd:undecided bc:undecided bd:undecided ab:undecided ac:undecided ad:undecided
+undecided | 329 723 | 622 v 756 | squeeze undecided; curve undecided cd:undecided bc:undecided bd:undecided ab:undecided ac:undecided ad:undecided
+undecided | 356 517 | 608 v 758 | squeeze undecided; curve undecided cd:undecided bc:undecided bd:undecided ab:undecided ac:undecided ad:undecided
+undecided | 328 994 | 623 v 756 | squeeze undecided; curve undecided cd:undecided bc:undecided bd:undecided ab:undecided ac:undecided ad:undecided
+undecided | 24 383 | 72 v 329 | squeeze undecided; curve undecided cd:undecided bc:undecided bd:undecided ab:undecided ac:undecided ad:undecided
+undecided | 329 994 | 622 v 756 | squeeze undecided; curve undecided cd:undecided bc:undecided bd:undecided ab:undecided ac:undecided ad:undecided
+undecided | 355 517 | 609 v 758 | squeeze undecided; curve undecided cd:undecided bc:undecided bd:undecided ab:undecided ac:undecided ad:undecided
+undecided | 356 1060 | 608 v 758 | squeeze undecided; curve undecided cd:undecided bc:undecided bd:undecided ab:undecided ac:undecided ad:undecided
+undecided | 355 1060 | 609 v 758 | squeeze undecided; curve undecided cd:undecided bc:undecided bd:undecided ab:undecided ac:undecided ad:undecided
+undecided | 24 910 | 184 v 309 v 502 v 758 | squeeze undecided; curve undecided cd:undecided bc:undecided bd:undecided ab:undecided ac:undecided ad:undecided
+undecided | 24 593 | 104 v 309 v 502 v 718 | squeeze undecided; curve undecided cd:undecided bc:undecided bd:undecided ab:undecided ac:undecided ad:undecided
