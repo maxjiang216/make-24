@@ -242,6 +242,187 @@ theorem never_alone_329_341_383 (a b c d : ℤ) (ha : 1 ≤ a) (hb : 601 ≤ b) 
     positivity
   linarith
 
+theorem never_alone_37_285_407 (a b c d : ℤ) (ha : 1 ≤ a) (hb : 601 ≤ b) (hc : 601 ≤ c) (hd : 601 ≤ d)
+    (f37 : (((d*c)-b)-a) = 24)
+    (f285 : (((d-c)*a)-b) = 24)
+    (f407 : ((d*(a-c))-b) = 24)
+    : (((c*a)-d)-b) = 24 := by
+  have e37 : (-a - b + c*d - 24) = 0 := by linear_combination 1 * f37
+  have e285 : (-a*c + a*d - b - 24) = 0 := by linear_combination 1 * f285
+  have e407 : (a*d - b - c*d - 24) = 0 := by linear_combination 1 * f407
+  have hv1 : a = (-b + c*d - 24) := by linear_combination -1 * e37
+  subst a
+  rcases lt_trichotomy c d with hg | hg | hg
+  · obtain ⟨t0, ht0, rfl⟩ : ∃ t0, 1 ≤ t0 ∧ d = c + t0 := ⟨d - c, by omega, by ring⟩
+    obtain ⟨k, hk⟩ : ∃ k : ℤ, (-c - t0 - 1) * k + (2*t0 + 2) = 0 := ⟨(-1) * b + (c^2 + c*t0 - 2*c - 22), by linear_combination (-1) * e407⟩
+    rcases lt_trichotomy k 0 with hk0 | hk0 | hk0
+    · obtain ⟨t1, ht1, hkt⟩ : ∃ t1, 1 ≤ t1 ∧ k = -t1 := ⟨-k, by omega, by ring⟩
+      subst k
+      exfalso
+      have hs : 0 < (c*t1 + t0*t1 + 2*t0 + t1 + 2)  := by
+        obtain ⟨y_c, rfl⟩ : ∃ y_c : ℕ, c = 601 + (y_c : ℤ) := ⟨(c - 601).toNat, by omega⟩
+        obtain ⟨y_t0, rfl⟩ : ∃ y_t0 : ℕ, t0 = 1 + (y_t0 : ℤ) := ⟨(t0 - 1).toNat, by omega⟩
+        obtain ⟨y_t1, rfl⟩ : ∃ y_t1 : ℕ, t1 = 1 + (y_t1 : ℤ) := ⟨(t1 - 1).toNat, by omega⟩
+        ring_nf
+        positivity
+      linarith
+    · subst hk0
+      exfalso
+      have hs : 0 < (2*t0 + 2)  := by
+        obtain ⟨y_t0, rfl⟩ : ∃ y_t0 : ℕ, t0 = 1 + (y_t0 : ℤ) := ⟨(t0 - 1).toNat, by omega⟩
+        ring_nf
+        positivity
+      linarith
+    · obtain ⟨t1, ht1, hkt⟩ : ∃ t1, 1 ≤ t1 ∧ k = t1 := ⟨k, by omega, by ring⟩
+      subst k
+      rcases (show t1 = 1 ∨ 2 ≤ t1 by omega) with hb | hb
+      · subst hb
+        have hv2 : c = (t0 + 1) := by linear_combination -1 * hk
+        subst c
+        have h3 : (-1:ℤ) * ((t0 + 1)^1 * ((b - 2*t0^2 - t0 + 24)^1)) = 0 := by linear_combination e285
+        replace h3 := (mul_eq_zero.1 h3).resolve_left (by norm_num)
+        rcases mul_eq_zero.1 h3 with z4 | h3
+        · replace z4 : (t0 + 1) = 0 := pow_eq_zero_iff (by norm_num) |>.1 z4
+          exfalso
+          have hs : 0 < (t0 + 1)  := by
+            obtain ⟨y_t0, rfl⟩ : ∃ y_t0 : ℕ, t0 = 1 + (y_t0 : ℤ) := ⟨(t0 - 1).toNat, by omega⟩
+            ring_nf
+            positivity
+          linarith
+        have z5 := h3
+        replace z5 : (b - 2*t0^2 - t0 + 24) = 0 := pow_eq_zero_iff (by norm_num) |>.1 z5
+        have h6 : (-2:ℤ) * ((t0 + 1)^1 * ((b - 2*t0^2 - t0 + 24)^1)) = 0 := by linear_combination e407
+        replace h6 := (mul_eq_zero.1 h6).resolve_left (by norm_num)
+        rcases mul_eq_zero.1 h6 with z7 | h6
+        · replace z7 : (t0 + 1) = 0 := pow_eq_zero_iff (by norm_num) |>.1 z7
+          exfalso
+          have hs : 0 < (t0 + 1)  := by
+            obtain ⟨y_t0, rfl⟩ : ∃ y_t0 : ℕ, t0 = 1 + (y_t0 : ℤ) := ⟨(t0 - 1).toNat, by omega⟩
+            ring_nf
+            positivity
+          linarith
+        have z8 := h6
+        replace z8 : (b - 2*t0^2 - t0 + 24) = 0 := pow_eq_zero_iff (by norm_num) |>.1 z8
+        have hv9 : b = (2*t0^2 + t0 - 24) := by linear_combination 1 * z8
+        subst b
+        linear_combination (0:ℤ)
+      · skip
+        exfalso
+        have hs : (-c*t1 - t0*t1 + 2*t0 - t1 + 2) < 0  := by
+          obtain ⟨y_c, rfl⟩ : ∃ y_c : ℕ, c = 601 + (y_c : ℤ) := ⟨(c - 601).toNat, by omega⟩
+          obtain ⟨y_t0, rfl⟩ : ∃ y_t0 : ℕ, t0 = 1 + (y_t0 : ℤ) := ⟨(t0 - 1).toNat, by omega⟩
+          obtain ⟨y_t1, rfl⟩ : ∃ y_t1 : ℕ, t1 = 2 + (y_t1 : ℤ) := ⟨(t1 - 2).toNat, by omega⟩
+          rw [← neg_pos]
+          ring_nf
+          positivity
+        linarith
+  · subst c
+    exfalso
+    have hs : (-b - 24) < 0  := by
+      obtain ⟨y_b, rfl⟩ : ∃ y_b : ℕ, b = 601 + (y_b : ℤ) := ⟨(b - 601).toNat, by omega⟩
+      rw [← neg_pos]
+      ring_nf
+      positivity
+    linarith
+  · obtain ⟨t0, ht0, rfl⟩ : ∃ t0, 1 ≤ t0 ∧ c = d + t0 := ⟨c - d, by omega, by ring⟩
+    obtain ⟨k, hk⟩ : ∃ k : ℤ, b = (-24) + d * k := ⟨(-b + d^2 + d*t0 - d - t0 - 24), by linear_combination -1 * e407⟩
+    rcases lt_trichotomy k 0 with hk0 | hk0 | hk0
+    · obtain ⟨t1, ht1, hkt⟩ : ∃ t1, 1 ≤ t1 ∧ k = -t1 := ⟨-k, by omega, by ring⟩
+      subst k
+      subst b
+      exfalso
+      have hs : (-d^2*t0 - d*t0^2 - d*t0*t1 + d*t1) < 0  := by
+        obtain ⟨y_d, rfl⟩ : ∃ y_d : ℕ, d = 601 + (y_d : ℤ) := ⟨(d - 601).toNat, by omega⟩
+        obtain ⟨y_t0, rfl⟩ : ∃ y_t0 : ℕ, t0 = 1 + (y_t0 : ℤ) := ⟨(t0 - 1).toNat, by omega⟩
+        obtain ⟨y_t1, rfl⟩ : ∃ y_t1 : ℕ, t1 = 1 + (y_t1 : ℤ) := ⟨(t1 - 1).toNat, by omega⟩
+        rw [← neg_pos]
+        ring_nf
+        positivity
+      linarith
+    · subst hk0
+      subst b
+      exfalso
+      have hs : (-d^2*t0 - d*t0^2) < 0  := by
+        obtain ⟨y_d, rfl⟩ : ∃ y_d : ℕ, d = 601 + (y_d : ℤ) := ⟨(d - 601).toNat, by omega⟩
+        obtain ⟨y_t0, rfl⟩ : ∃ y_t0 : ℕ, t0 = 1 + (y_t0 : ℤ) := ⟨(t0 - 1).toNat, by omega⟩
+        rw [← neg_pos]
+        ring_nf
+        positivity
+      linarith
+    · obtain ⟨t1, ht1, hkt⟩ : ∃ t1, 1 ≤ t1 ∧ k = t1 := ⟨k, by omega, by ring⟩
+      subst k
+      subst b
+      have h10 : (-1:ℤ) * ((d)^1 * ((d*t0 + t0^2 - t0*t1 + t1)^1)) = 0 := by linear_combination e285
+      replace h10 := (mul_eq_zero.1 h10).resolve_left (by norm_num)
+      rcases mul_eq_zero.1 h10 with z11 | h10
+      · replace z11 : (d) = 0 := pow_eq_zero_iff (by norm_num) |>.1 z11
+        exfalso
+        have hs : 0 < (d)  := by
+          obtain ⟨y_d, rfl⟩ : ∃ y_d : ℕ, d = 601 + (y_d : ℤ) := ⟨(d - 601).toNat, by omega⟩
+          ring_nf
+          positivity
+        linarith
+      have z12 := h10
+      replace z12 : (d*t0 + t0^2 - t0*t1 + t1) = 0 := pow_eq_zero_iff (by norm_num) |>.1 z12
+      have h13 : (1:ℤ) * ((d)^1 * ((d^2 + d*t0 - d*t1 - d - t0 - t1)^1)) = 0 := by linear_combination e407
+      replace h13 := (mul_eq_zero.1 h13).resolve_left (by norm_num)
+      rcases mul_eq_zero.1 h13 with z14 | h13
+      · replace z14 : (d) = 0 := pow_eq_zero_iff (by norm_num) |>.1 z14
+        exfalso
+        have hs : 0 < (d)  := by
+          obtain ⟨y_d, rfl⟩ : ∃ y_d : ℕ, d = 601 + (y_d : ℤ) := ⟨(d - 601).toNat, by omega⟩
+          ring_nf
+          positivity
+        linarith
+      have z15 := h13
+      replace z15 : (d^2 + d*t0 - d*t1 - d - t0 - t1) = 0 := pow_eq_zero_iff (by norm_num) |>.1 z15
+      rcases lt_trichotomy d t1 with hg | hg | hg
+      · obtain ⟨t2, ht2, rfl⟩ : ∃ t2, 1 ≤ t2 ∧ t1 = d + t2 := ⟨t1 - d, by omega, by ring⟩
+        have hv16 : d = (-t0^2 + t0*t2 - t2) := by linear_combination 1 * z12
+        subst d
+        have h17 : (-1:ℤ) * ((t0 - 1)^1 * ((t0 - t2)^1 * ((t0 - t2 - 1)^1))) = 0 := by linear_combination z15
+        replace h17 := (mul_eq_zero.1 h17).resolve_left (by norm_num)
+        rcases mul_eq_zero.1 h17 with z18 | h17
+        · replace z18 : (t0 - 1) = 0 := pow_eq_zero_iff (by norm_num) |>.1 z18
+          have hv19 : t0 = (1) := by linear_combination 1 * z18
+          subst t0
+          exfalso
+          linarith
+        rcases mul_eq_zero.1 h17 with z20 | h17
+        · replace z20 : (t0 - t2) = 0 := pow_eq_zero_iff (by norm_num) |>.1 z20
+          have hv21 : t0 = (t2) := by linear_combination 1 * z20
+          subst t0
+          exfalso
+          linarith
+        have z22 := h17
+        replace z22 : (t0 - t2 - 1) = 0 := pow_eq_zero_iff (by norm_num) |>.1 z22
+        have hv23 : t0 = (t2 + 1) := by linear_combination 1 * z22
+        subst t0
+        exfalso
+        have hs : (-2*t2 - 2) < 0 := by
+          obtain ⟨y_t2, rfl⟩ : ∃ y_t2 : ℕ, t2 = 1 + (y_t2 : ℤ) := ⟨(t2 - 1).toNat, by omega⟩
+          rw [← neg_pos]
+          ring_nf
+          positivity
+        nlinarith
+      · subst d
+        exfalso
+        have hs : 0 < (t0^2 + t1)  := by
+          obtain ⟨y_t0, rfl⟩ : ∃ y_t0 : ℕ, t0 = 1 + (y_t0 : ℤ) := ⟨(t0 - 1).toNat, by omega⟩
+          obtain ⟨y_t1, rfl⟩ : ∃ y_t1 : ℕ, t1 = 601 + (y_t1 : ℤ) := ⟨(t1 - 601).toNat, by omega⟩
+          ring_nf
+          positivity
+        linarith
+      · obtain ⟨t2, ht2, rfl⟩ : ∃ t2, 1 ≤ t2 ∧ d = t1 + t2 := ⟨d - t1, by omega, by ring⟩
+        exfalso
+        have hs : 0 < (t0^2 + t0*t2 + t1)  := by
+          obtain ⟨y_t0, rfl⟩ : ∃ y_t0 : ℕ, t0 = 1 + (y_t0 : ℤ) := ⟨(t0 - 1).toNat, by omega⟩
+          obtain ⟨y_t1, rfl⟩ : ∃ y_t1 : ℕ, t1 = 1 + (y_t1 : ℤ) := ⟨(t1 - 1).toNat, by omega⟩
+          obtain ⟨y_t2, rfl⟩ : ∃ y_t2 : ℕ, t2 = 1 + (y_t2 : ℤ) := ⟨(t2 - 1).toNat, by omega⟩
+          ring_nf
+          positivity
+        linarith
+
 theorem never_alone_355_394_406 (a b c d : ℤ) (ha : 1 ≤ a) (hb : 601 ≤ b) (hc : 601 ≤ c) (hd : 601 ≤ d)
     (f355 : (((a-d)*c)+b) = 24)
     (f394 : ((d-(c*a))+b) = 24)
