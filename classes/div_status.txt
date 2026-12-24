@@ -1,0 +1,2466 @@
+impossible | 1 165 | 
+impossible | 1 167 | 
+impossible | 1 345 | 
+impossible | 1 403 | 
+impossible | 1 405 | 
+impossible | 3 167 | 
+open | 3 420 | a b c d
+impossible | 5 37 | 
+impossible | 5 105 | 
+impossible | 5 133 | 
+impossible | 5 141 | 
+impossible | 5 144 | 
+impossible | 5 165 | 
+impossible | 5 181 | 
+impossible | 5 189 | 
+impossible | 5 191 | 
+impossible | 5 592 | 
+impossible | 5 597 | 
+impossible | 5 677 | 
+impossible | 5 678 | 
+impossible | 5 679 | 
+impossible | 5 687 | 
+impossible | 5 688 | 
+impossible | 5 689 | 
+impossible | 5 691 | 
+impossible | 5 718 | 
+impossible | 5 719 | 
+impossible | 5 720 | 
+impossible | 5 721 | 
+impossible | 6 183 | 
+impossible | 6 474 | 
+impossible | 6 475 | 
+impossible | 6 511 | 
+impossible | 6 535 | 
+impossible | 6 627 | 
+impossible | 6 653 | 
+impossible | 6 655 | 
+impossible | 6 691 | 
+impossible | 6 746 | 
+impossible | 6 1107 | 
+impossible | 7 39 | 
+impossible | 7 105 | 
+impossible | 7 107 | 
+impossible | 7 135 | 
+impossible | 7 143 | 
+impossible | 7 144 | 
+impossible | 7 167 | 
+impossible | 7 183 | 
+impossible | 7 191 | 
+impossible | 7 329 | 
+impossible | 7 356 | 
+impossible | 7 367 | 
+impossible | 7 419 | 
+open | 7 597 | d
+impossible | 7 627 | 
+impossible | 7 666 | 
+open | 7 672 | a b c d
+impossible | 7 678 | 
+impossible | 7 679 | 
+impossible | 7 687 | 
+impossible | 7 688 | 
+impossible | 7 689 | 
+open | 7 690 | a b c d
+impossible | 7 691 | 
+impossible | 7 696 | 
+impossible | 7 697 | 
+impossible | 7 704 | 
+impossible | 7 705 | 
+impossible | 7 706 | 
+impossible | 7 707 | 
+impossible | 7 709 | 
+impossible | 7 718 | 
+impossible | 7 1097 | 
+impossible | 7 1107 | 
+impossible | 9 165 | 
+impossible | 9 167 | 
+impossible | 9 189 | 
+impossible | 9 191 | 
+impossible | 9 253 | 
+impossible | 9 255 | 
+open | 9 403 | a b c d
+impossible | 9 405 | 
+impossible | 9 507 | 
+open | 9 530 | a b c d
+open | 9 531 | a b c d
+open | 9 617 | a b c d
+impossible | 9 645 | 
+impossible | 9 647 | 
+open | 9 683 | a b c d
+impossible | 9 685 | 
+open | 9 731 | a b c d
+open | 9 743 | a b c d
+open | 9 744 | a b c d
+open | 9 869 | a b c d
+open | 9 1094 | a b c d
+open | 9 1105 | a b c d
+impossible | 11 167 | 
+impossible | 11 191 | 
+impossible | 11 255 | 
+open | 11 348 | c
+impossible | 11 506 | 
+impossible | 11 507 | 
+impossible | 11 531 | 
+impossible | 11 647 | 
+impossible | 11 654 | 
+impossible | 11 678 | 
+impossible | 11 679 | 
+impossible | 11 683 | 
+impossible | 11 685 | 
+impossible | 11 687 | 
+open | 11 690 | b
+impossible | 11 744 | 
+impossible | 11 1074 | 
+impossible | 11 1075 | 
+impossible | 12 474 | 
+impossible | 12 475 | 
+open | 12 598 | a
+open | 12 627 | a
+impossible | 12 653 | 
+impossible | 12 655 | 
+impossible | 12 689 | 
+impossible | 12 691 | 
+open | 12 696 | a
+impossible | 12 697 | 
+open | 12 705 | a
+impossible | 12 706 | 
+open | 12 708 | a
+open | 12 746 | a
+open | 12 747 | a
+impossible | 12 1097 | 
+open | 12 1124 | a
+open | 12 1125 | a
+impossible | 13 45 | 
+open | 13 105 | b
+impossible | 13 133 | 
+impossible | 13 144 | 
+open | 13 197 | a b c d
+open | 13 329 | a
+open | 13 358 | a b c d
+impossible | 13 366 | 
+impossible | 13 367 | 
+open | 13 582 | a b c d
+impossible | 13 597 | 
+open | 13 598 | a b c d
+open | 13 627 | a b c d
+open | 13 646 | a b c d
+open | 13 654 | a b c d
+open | 13 666 | a b c d
+open | 13 672 | a b c d
+impossible | 13 678 | 
+impossible | 13 679 | 
+impossible | 13 686 | 
+impossible | 13 687 | 
+impossible | 13 688 | 
+impossible | 13 689 | 
+impossible | 13 691 | 
+impossible | 13 696 | 
+impossible | 13 697 | 
+open | 13 702 | a b c d
+impossible | 13 705 | 
+impossible | 13 706 | 
+impossible | 13 707 | 
+open | 13 708 | a b c d
+impossible | 13 709 | 
+impossible | 13 718 | 
+impossible | 13 732 | 
+open | 13 746 | a b c d
+open | 13 747 | a b c d
+open | 13 785 | a b c d
+open | 13 1097 | b
+impossible | 13 1147 | 
+open | 13 1157 | a b c d
+impossible | 15 47 | 
+open | 15 105 | b
+open | 15 107 | b
+open | 15 133 | b
+open | 15 135 | b
+impossible | 15 141 | 
+impossible | 15 144 | 
+open | 15 197 | a
+open | 15 199 | a b c d
+open | 15 582 | a b c d
+impossible | 15 597 | 
+open | 15 646 | a b c d
+open | 15 666 | a b c d
+impossible | 15 677 | 
+impossible | 15 678 | 
+impossible | 15 679 | 
+open | 15 684 | a b c d
+impossible | 15 686 | 
+impossible | 15 687 | 
+impossible | 15 688 | 
+impossible | 15 689 | 
+open | 15 690 | a b c d
+impossible | 15 691 | 
+impossible | 15 718 | 
+impossible | 15 720 | 
+open | 15 733 | a b c d
+open | 15 746 | a b c d
+open | 15 747 | a b c d
+open | 15 823 | a b c d
+open | 15 893 | a b c d
+open | 15 1097 | b
+open | 15 1107 | a b c d
+impossible | 21 81 | 
+impossible | 21 83 | 
+impossible | 21 161 | 
+impossible | 21 245 | 
+impossible | 21 247 | 
+impossible | 21 502 | 
+impossible | 21 547 | 
+impossible | 21 860 | 
+impossible | 21 945 | 
+impossible | 22 83 | 
+impossible | 22 247 | 
+impossible | 22 364 | 
+impossible | 22 366 | 
+impossible | 22 417 | 
+impossible | 22 421 | 
+impossible | 22 467 | 
+impossible | 22 469 | 
+impossible | 22 534 | 
+impossible | 22 535 | 
+impossible | 22 778 | 
+impossible | 22 781 | 
+impossible | 22 849 | 
+impossible | 22 967 | 
+impossible | 22 983 | 
+impossible | 22 1031 | 
+impossible | 23 81 | 
+impossible | 23 83 | 
+impossible | 23 84 | 
+impossible | 23 161 | 
+impossible | 23 163 | 
+impossible | 23 245 | 
+impossible | 23 247 | 
+open | 23 313 | d
+impossible | 23 364 | 
+impossible | 23 366 | 
+impossible | 23 383 | 
+impossible | 23 407 | 
+impossible | 23 467 | 
+impossible | 23 469 | 
+impossible | 23 485 | 
+impossible | 23 487 | 
+impossible | 23 502 | 
+impossible | 23 508 | 
+impossible | 23 547 | 
+impossible | 23 553 | 
+impossible | 23 756 | 
+impossible | 23 778 | 
+impossible | 23 844 | 
+open | 23 850 | a b c d
+impossible | 23 860 | 
+impossible | 23 861 | 
+impossible | 23 868 | 
+impossible | 23 896 | 
+impossible | 23 945 | 
+impossible | 23 951 | 
+impossible | 23 967 | 
+impossible | 23 1031 | 
+impossible | 23 1049 | 
+impossible | 24 148 | 
+impossible | 24 248 | 
+impossible | 24 265 | 
+impossible | 24 267 | 
+impossible | 24 317 | 
+impossible | 24 474 | 
+impossible | 24 479 | 
+impossible | 24 481 | 
+impossible | 24 503 | 
+impossible | 24 509 | 
+impossible | 24 527 | 
+impossible | 24 533 | 
+open | 24 541 | a b c d
+impossible | 24 547 | 
+impossible | 24 551 | 
+impossible | 24 552 | 
+impossible | 24 553 | 
+impossible | 24 639 | 
+impossible | 24 651 | 
+open | 24 812 | a b c d
+impossible | 24 932 | 
+impossible | 24 933 | 
+impossible | 24 945 | 
+impossible | 24 949 | 
+impossible | 24 951 | 
+impossible | 24 1038 | 
+impossible | 24 1059 | 
+impossible | 24 1132 | 
+impossible | 24 1149 | 
+impossible | 24 1166 | 
+impossible | 25 49 | 
+impossible | 25 51 | 
+impossible | 25 59 | 
+impossible | 25 81 | 
+impossible | 25 83 | 
+impossible | 25 84 | 
+impossible | 25 89 | 
+impossible | 25 137 | 
+impossible | 25 139 | 
+open | 25 143 | d
+impossible | 25 145 | 
+impossible | 25 147 | 
+impossible | 25 149 | 
+impossible | 25 151 | 
+open | 25 165 | b
+open | 25 167 | b
+open | 25 191 | c
+open | 25 193 | c
+open | 25 195 | c
+open | 25 199 | c
+impossible | 25 217 | 
+impossible | 25 219 | 
+impossible | 25 221 | 
+impossible | 25 223 | 
+open | 25 231 | b
+impossible | 25 241 | 
+open | 25 243 | b d
+impossible | 25 245 | 
+open | 25 247 | d
+impossible | 25 249 | 
+impossible | 25 251 | 
+impossible | 25 255 | 
+impossible | 25 257 | 
+impossible | 25 259 | 
+impossible | 25 261 | 
+impossible | 25 263 | 
+impossible | 25 269 | 
+impossible | 25 271 | 
+impossible | 25 313 | 
+impossible | 25 485 | 
+impossible | 25 487 | 
+impossible | 25 503 | 
+open | 25 506 | a b c d
+impossible | 25 509 | 
+impossible | 25 519 | 
+impossible | 25 527 | 
+impossible | 25 530 | 
+impossible | 25 531 | 
+impossible | 25 533 | 
+impossible | 25 546 | 
+impossible | 25 547 | 
+impossible | 25 550 | 
+impossible | 25 553 | 
+impossible | 25 595 | 
+open | 25 598 | b
+impossible | 25 599 | 
+impossible | 25 603 | 
+open | 25 617 | a b c d
+impossible | 25 639 | 
+impossible | 25 645 | 
+impossible | 25 647 | 
+impossible | 25 651 | 
+impossible | 25 660 | 
+impossible | 25 661 | 
+impossible | 25 665 | 
+open | 25 666 | b
+impossible | 25 667 | 
+impossible | 25 675 | 
+impossible | 25 676 | 
+open | 25 679 | c
+impossible | 25 680 | 
+impossible | 25 682 | 
+open | 25 685 | b
+open | 25 687 | b c
+impossible | 25 688 | 
+open | 25 702 | a b c d
+impossible | 25 711 | 
+impossible | 25 735 | 
+impossible | 25 736 | 
+open | 25 737 | a b c d
+impossible | 25 739 | 
+open | 25 740 | d
+impossible | 25 742 | 
+impossible | 25 745 | 
+impossible | 25 747 | 
+open | 25 770 | a b c d
+impossible | 25 795 | 
+impossible | 25 829 | 
+impossible | 25 841 | 
+impossible | 25 867 | 
+impossible | 25 889 | 
+open | 25 903 | a b c d
+impossible | 25 923 | 
+impossible | 25 925 | 
+impossible | 25 927 | 
+open | 25 934 | a b c d
+impossible | 25 945 | 
+impossible | 25 948 | 
+impossible | 25 951 | 
+impossible | 25 955 | 
+impossible | 25 957 | 
+impossible | 25 960 | 
+impossible | 25 961 | 
+impossible | 25 962 | 
+open | 25 963 | b
+impossible | 25 972 | 
+impossible | 25 984 | 
+impossible | 25 985 | 
+open | 25 999 | a b c d
+impossible | 25 1019 | 
+impossible | 25 1023 | 
+impossible | 25 1027 | 
+impossible | 25 1039 | 
+impossible | 25 1044 | 
+impossible | 25 1046 | 
+impossible | 25 1047 | 
+impossible | 25 1057 | 
+impossible | 25 1063 | 
+impossible | 25 1064 | 
+impossible | 25 1065 | 
+impossible | 25 1070 | 
+impossible | 25 1072 | 
+impossible | 25 1074 | 
+impossible | 25 1076 | 
+impossible | 25 1078 | 
+impossible | 25 1080 | 
+impossible | 25 1082 | 
+impossible | 25 1084 | 
+impossible | 25 1086 | 
+impossible | 25 1090 | 
+impossible | 25 1092 | 
+open | 25 1093 | c d
+impossible | 25 1100 | 
+impossible | 25 1102 | 
+open | 25 1104 | a b c d
+open | 25 1105 | a b c d
+open | 25 1109 | a b c d
+open | 25 1118 | b
+impossible | 27 51 | 
+impossible | 27 81 | 
+impossible | 27 83 | 
+impossible | 27 84 | 
+impossible | 27 91 | 
+impossible | 27 139 | 
+impossible | 27 147 | 
+impossible | 27 151 | 
+open | 27 167 | a b c d
+open | 27 195 | a b c d
+impossible | 27 219 | 
+impossible | 27 223 | 
+impossible | 27 243 | 
+impossible | 27 247 | 
+impossible | 27 251 | 
+impossible | 27 259 | 
+impossible | 27 263 | 
+impossible | 27 269 | 
+impossible | 27 271 | 
+impossible | 27 313 | 
+impossible | 27 444 | 
+impossible | 27 485 | 
+impossible | 27 487 | 
+impossible | 27 503 | 
+impossible | 27 506 | 
+impossible | 27 507 | 
+impossible | 27 508 | 
+impossible | 27 510 | 
+impossible | 27 511 | 
+impossible | 27 530 | 
+impossible | 27 533 | 
+impossible | 27 540 | 
+impossible | 27 547 | 
+impossible | 27 550 | 
+impossible | 27 553 | 
+impossible | 27 595 | 
+impossible | 27 603 | 
+open | 27 617 | a b c d
+impossible | 27 639 | 
+impossible | 27 645 | 
+impossible | 27 665 | 
+impossible | 27 667 | 
+impossible | 27 675 | 
+impossible | 27 676 | 
+impossible | 27 711 | 
+impossible | 27 735 | 
+impossible | 27 739 | 
+impossible | 27 740 | 
+open | 27 770 | a b c d
+open | 27 841 | c
+impossible | 27 850 | 
+open | 27 869 | c
+impossible | 27 923 | 
+impossible | 27 927 | 
+open | 27 934 | a b c d
+impossible | 27 945 | 
+impossible | 27 948 | 
+impossible | 27 951 | 
+impossible | 27 957 | 
+impossible | 27 960 | 
+impossible | 27 963 | 
+impossible | 27 972 | 
+impossible | 27 984 | 
+open | 27 1021 | d
+impossible | 27 1023 | 
+impossible | 27 1044 | 
+open | 27 1047 | d
+impossible | 27 1063 | 
+impossible | 27 1064 | 
+impossible | 27 1065 | 
+impossible | 27 1070 | 
+impossible | 27 1074 | 
+impossible | 27 1076 | 
+impossible | 27 1080 | 
+impossible | 27 1086 | 
+impossible | 27 1092 | 
+impossible | 27 1102 | 
+open | 27 1104 | a b c d
+impossible | 28 421 | 
+open | 28 479 | a
+impossible | 28 481 | 
+open | 28 482 | b
+impossible | 28 508 | 
+impossible | 28 533 | 
+impossible | 28 653 | 
+open | 28 696 | a
+impossible | 28 697 | 
+open | 28 705 | a
+impossible | 28 733 | 
+impossible | 28 763 | 
+impossible | 28 776 | 
+impossible | 28 778 | 
+open | 28 785 | a b c d
+impossible | 28 812 | 
+impossible | 28 900 | 
+impossible | 28 970 | 
+impossible | 28 971 | 
+impossible | 28 1085 | 
+open | 28 1156 | a b c d
+impossible | 29 81 | 
+open | 29 83 | a b c d
+impossible | 29 84 | 
+impossible | 29 141 | 
+impossible | 29 143 | 
+impossible | 29 144 | 
+impossible | 29 245 | 
+impossible | 29 247 | 
+impossible | 29 269 | 
+impossible | 29 271 | 
+impossible | 29 313 | 
+impossible | 29 364 | 
+impossible | 29 366 | 
+impossible | 29 367 | 
+impossible | 29 467 | 
+impossible | 29 469 | 
+impossible | 29 485 | 
+impossible | 29 487 | 
+impossible | 29 502 | 
+impossible | 29 508 | 
+impossible | 29 547 | 
+impossible | 29 553 | 
+impossible | 29 597 | 
+open | 29 627 | a b c d
+impossible | 29 689 | 
+impossible | 29 691 | 
+impossible | 29 707 | 
+impossible | 29 709 | 
+impossible | 29 718 | 
+impossible | 29 720 | 
+impossible | 29 740 | 
+impossible | 29 743 | 
+impossible | 29 745 | 
+open | 29 746 | a b c d
+impossible | 29 756 | 
+impossible | 29 758 | 
+impossible | 29 778 | 
+impossible | 29 781 | 
+impossible | 29 783 | 
+open | 29 784 | a b c d
+impossible | 29 812 | 
+impossible | 29 824 | 
+impossible | 29 860 | 
+impossible | 29 861 | 
+impossible | 29 872 | 
+open | 29 880 | b
+impossible | 29 882 | 
+impossible | 29 886 | 
+impossible | 29 887 | 
+impossible | 29 896 | 
+impossible | 29 897 | 
+impossible | 29 900 | 
+impossible | 29 945 | 
+impossible | 29 951 | 
+impossible | 29 961 | 
+impossible | 29 964 | 
+impossible | 29 967 | 
+impossible | 29 970 | 
+impossible | 29 983 | 
+open | 29 987 | a b c d
+impossible | 29 999 | 
+open | 29 1003 | a b c d
+impossible | 29 1020 | 
+impossible | 29 1053 | 
+open | 29 1097 | b
+impossible | 29 1147 | 
+open | 29 1165 | a
+open | 31 81 | a b c d
+impossible | 31 83 | 
+impossible | 31 141 | 
+impossible | 31 143 | 
+impossible | 31 144 | 
+impossible | 31 245 | 
+impossible | 31 247 | 
+open | 31 269 | a b c d
+open | 31 271 | a b c d
+impossible | 31 502 | 
+impossible | 31 547 | 
+impossible | 31 597 | 
+impossible | 31 689 | 
+impossible | 31 691 | 
+impossible | 31 718 | 
+impossible | 31 720 | 
+impossible | 31 740 | 
+impossible | 31 743 | 
+impossible | 31 745 | 
+open | 31 746 | a b c d
+impossible | 31 812 | 
+impossible | 31 824 | 
+impossible | 31 860 | 
+impossible | 31 868 | 
+impossible | 31 880 | 
+impossible | 31 886 | 
+impossible | 31 887 | 
+impossible | 31 890 | 
+impossible | 31 945 | 
+impossible | 31 961 | 
+impossible | 31 964 | 
+impossible | 31 983 | 
+open | 31 987 | a b c d
+impossible | 31 1020 | 
+impossible | 31 1049 | 
+open | 31 1097 | b
+open | 31 1115 | b
+impossible | 33 41 | 
+impossible | 33 165 | 
+impossible | 33 167 | 
+impossible | 33 189 | 
+impossible | 33 191 | 
+impossible | 33 253 | 
+impossible | 33 255 | 
+impossible | 33 347 | 
+open | 33 403 | b
+impossible | 33 405 | 
+open | 33 507 | c
+impossible | 33 647 | 
+open | 33 683 | a b
+impossible | 33 685 | 
+open | 33 730 | a b c d
+open | 33 731 | a b c d
+open | 33 744 | a b c d
+open | 33 891 | a b c d
+impossible | 35 43 | 
+impossible | 35 167 | 
+open | 35 191 | c
+open | 35 255 | a b c d
+impossible | 35 345 | 
+open | 35 387 | c d
+open | 35 389 | a b c d
+impossible | 35 403 | 
+impossible | 35 405 | 
+open | 35 413 | a b c d
+open | 35 420 | a b c d
+open | 35 654 | c
+open | 35 690 | a b c d
+open | 35 731 | a b c d
+open | 35 797 | a b c d
+open | 35 819 | a b c d
+open | 37 54 | a b c d
+impossible | 37 121 | 
+impossible | 37 123 | 
+impossible | 37 165 | 
+impossible | 37 167 | 
+impossible | 37 183 | 
+open | 37 189 | c
+impossible | 37 191 | 
+open | 37 730 | a b c d
+open | 37 731 | a b c d
+open | 37 891 | a b c d
+impossible | 38 123 | 
+impossible | 38 474 | 
+impossible | 38 510 | 
+impossible | 38 511 | 
+impossible | 38 534 | 
+impossible | 38 653 | 
+impossible | 38 730 | 
+impossible | 38 871 | 
+impossible | 38 873 | 
+impossible | 38 901 | 
+open | 39 123 | a b c d
+impossible | 39 167 | 
+open | 39 191 | c
+open | 39 347 | c
+open | 39 387 | c d
+open | 39 389 | a b c d
+impossible | 39 403 | 
+open | 39 413 | a b c d
+impossible | 39 672 | 
+open | 39 730 | a b c d
+open | 39 797 | a b c d
+open | 39 819 | a b c d
+open | 39 891 | d
+open | 39 901 | a b c d
+impossible | 41 165 | 
+impossible | 41 167 | 
+open | 41 345 | a b c d
+open | 41 347 | a b c d
+open | 41 403 | a b c d
+open | 41 530 | a b c d
+open | 41 869 | a b c d
+impossible | 43 167 | 
+impossible | 43 347 | 
+impossible | 43 403 | 
+impossible | 43 405 | 
+impossible | 43 530 | 
+impossible | 43 531 | 
+impossible | 43 534 | 
+impossible | 43 843 | 
+impossible | 43 869 | 
+impossible | 44 183 | 
+impossible | 44 474 | 
+impossible | 44 475 | 
+impossible | 44 511 | 
+open | 44 535 | a
+impossible | 44 655 | 
+impossible | 44 691 | 
+open | 44 708 | a
+impossible | 44 747 | 
+impossible | 44 769 | 
+impossible | 44 811 | 
+impossible | 44 901 | 
+impossible | 44 1097 | 
+impossible | 45 121 | 
+impossible | 45 123 | 
+impossible | 45 141 | 
+impossible | 45 144 | 
+impossible | 45 165 | 
+impossible | 45 181 | 
+impossible | 45 191 | 
+impossible | 45 197 | 
+open | 45 347 | a b c d
+impossible | 45 367 | 
+impossible | 45 389 | 
+impossible | 45 413 | 
+impossible | 45 597 | 
+impossible | 45 627 | 
+impossible | 45 666 | 
+impossible | 45 678 | 
+impossible | 45 679 | 
+impossible | 45 687 | 
+impossible | 45 688 | 
+impossible | 45 689 | 
+impossible | 45 691 | 
+impossible | 45 697 | 
+impossible | 45 705 | 
+impossible | 45 706 | 
+impossible | 45 707 | 
+impossible | 45 709 | 
+open | 45 730 | a b c d
+impossible | 45 757 | 
+impossible | 45 811 | 
+open | 45 879 | a b
+open | 45 891 | a b c d
+impossible | 45 901 | 
+impossible | 45 1097 | 
+impossible | 45 1147 | 
+impossible | 45 1157 | 
+impossible | 47 123 | 
+impossible | 47 143 | 
+impossible | 47 144 | 
+impossible | 47 167 | 
+impossible | 47 183 | 
+impossible | 47 197 | 
+impossible | 47 199 | 
+impossible | 47 597 | 
+open | 47 598 | a
+impossible | 47 666 | 
+impossible | 47 678 | 
+impossible | 47 679 | 
+impossible | 47 686 | 
+impossible | 47 687 | 
+impossible | 47 688 | 
+impossible | 47 689 | 
+open | 47 690 | b
+impossible | 47 691 | 
+impossible | 47 718 | 
+open | 47 730 | a b c d
+open | 47 731 | a b c d
+open | 47 746 | a b c d
+open | 47 747 | a b c d
+open | 47 811 | a b c d
+impossible | 47 1097 | 
+impossible | 47 1107 | 
+impossible | 49 83 | 
+impossible | 49 84 | 
+impossible | 49 85 | 
+impossible | 49 86 | 
+impossible | 49 87 | 
+impossible | 49 93 | 
+impossible | 49 95 | 
+open | 49 143 | c
+open | 49 181 | b
+impossible | 49 182 | 
+impossible | 49 212 | 
+impossible | 49 213 | 
+impossible | 49 214 | 
+impossible | 49 215 | 
+impossible | 49 225 | 
+impossible | 49 227 | 
+open | 49 231 | a b c d
+impossible | 49 232 | 
+impossible | 49 233 | 
+open | 49 235 | a b c d
+impossible | 49 241 | 
+open | 49 243 | a b c d
+impossible | 49 245 | 
+impossible | 49 247 | 
+impossible | 49 253 | 
+impossible | 49 255 | 
+impossible | 49 265 | 
+impossible | 49 266 | 
+impossible | 49 267 | 
+impossible | 49 270 | 
+impossible | 49 313 | 
+impossible | 49 314 | 
+impossible | 49 315 | 
+impossible | 49 319 | 
+impossible | 49 366 | 
+impossible | 49 388 | 
+impossible | 49 404 | 
+open | 49 420 | a b c d
+impossible | 49 435 | 
+impossible | 49 436 | 
+impossible | 49 437 | 
+open | 49 444 | a b c d
+impossible | 49 447 | 
+open | 49 449 | c
+impossible | 49 451 | 
+impossible | 49 453 | 
+impossible | 49 455 | 
+open | 49 457 | a
+impossible | 49 463 | 
+impossible | 49 465 | 
+impossible | 49 467 | 
+impossible | 49 469 | 
+impossible | 49 474 | 
+impossible | 49 475 | 
+impossible | 49 483 | 
+impossible | 49 484 | 
+impossible | 49 485 | 
+impossible | 49 486 | 
+impossible | 49 487 | 
+impossible | 49 502 | 
+impossible | 49 515 | 
+impossible | 49 527 | 
+impossible | 49 531 | 
+impossible | 49 533 | 
+impossible | 49 534 | 
+impossible | 49 537 | 
+impossible | 49 539 | 
+impossible | 49 541 | 
+impossible | 49 542 | 
+impossible | 49 543 | 
+impossible | 49 545 | 
+impossible | 49 547 | 
+impossible | 49 549 | 
+impossible | 49 550 | 
+impossible | 49 551 | 
+impossible | 49 553 | 
+impossible | 49 554 | 
+impossible | 49 555 | 
+impossible | 49 647 | 
+impossible | 49 653 | 
+impossible | 49 723 | 
+open | 49 725 | b
+impossible | 49 737 | 
+impossible | 49 740 | 
+impossible | 49 745 | 
+impossible | 49 747 | 
+open | 49 763 | a
+impossible | 49 775 | 
+impossible | 49 778 | 
+impossible | 49 783 | 
+impossible | 49 785 | 
+impossible | 49 813 | 
+impossible | 49 816 | 
+open | 49 817 | a b c d
+open | 49 844 | a b c d
+impossible | 49 850 | 
+impossible | 49 856 | 
+impossible | 49 861 | 
+impossible | 49 864 | 
+open | 49 890 | a b c d
+open | 49 916 | a
+impossible | 49 917 | 
+impossible | 49 919 | 
+open | 49 934 | a
+impossible | 49 935 | 
+impossible | 49 943 | 
+impossible | 49 945 | 
+open | 49 947 | a b c d
+impossible | 49 948 | 
+impossible | 49 949 | 
+impossible | 49 951 | 
+impossible | 49 952 | 
+impossible | 49 953 | 
+open | 49 961 | b c
+impossible | 49 963 | 
+impossible | 49 967 | 
+impossible | 49 969 | 
+impossible | 49 970 | 
+impossible | 49 972 | 
+impossible | 49 975 | 
+impossible | 49 981 | 
+open | 49 982 | b
+open | 49 983 | a b c d
+impossible | 49 988 | 
+impossible | 49 991 | 
+impossible | 49 994 | 
+impossible | 49 997 | 
+open | 49 999 | a b c d
+impossible | 49 1004 | 
+impossible | 49 1005 | 
+impossible | 49 1006 | 
+open | 49 1010 | a b c d
+open | 49 1011 | a b c d
+open | 49 1012 | a b c d
+impossible | 49 1013 | 
+impossible | 49 1019 | 
+open | 49 1020 | a b c d
+impossible | 49 1021 | 
+impossible | 49 1024 | 
+impossible | 49 1026 | 
+open | 49 1027 | a b c d
+open | 49 1031 | c
+impossible | 49 1034 | 
+open | 49 1036 | a b c d
+impossible | 49 1038 | 
+impossible | 49 1039 | 
+impossible | 49 1040 | 
+impossible | 49 1047 | 
+open | 49 1053 | a b c d
+impossible | 49 1056 | 
+impossible | 49 1058 | 
+impossible | 49 1059 | 
+impossible | 49 1062 | 
+impossible | 49 1069 | 
+impossible | 49 1082 | 
+impossible | 49 1085 | 
+impossible | 49 1087 | 
+impossible | 49 1089 | 
+impossible | 49 1093 | 
+open | 49 1104 | a b c d
+open | 49 1105 | a b c d
+impossible | 49 1110 | 
+impossible | 49 1112 | 
+impossible | 49 1113 | 
+impossible | 49 1119 | 
+impossible | 49 1124 | 
+impossible | 49 1132 | 
+impossible | 49 1135 | 
+impossible | 49 1136 | 
+impossible | 49 1137 | 
+impossible | 49 1139 | 
+impossible | 49 1143 | 
+open | 49 1154 | a b c d
+open | 49 1155 | b c
+impossible | 49 1160 | 
+impossible | 49 1162 | 
+impossible | 49 1163 | 
+impossible | 49 1169 | 
+impossible | 51 85 | 
+impossible | 51 86 | 
+impossible | 51 87 | 
+impossible | 51 92 | 
+impossible | 51 93 | 
+impossible | 51 95 | 
+impossible | 51 180 | 
+open | 51 181 | b
+open | 51 182 | a b c d
+open | 51 183 | a b c d
+open | 51 213 | b
+open | 51 214 | a b c d
+impossible | 51 215 | 
+impossible | 51 224 | 
+impossible | 51 225 | 
+impossible | 51 227 | 
+impossible | 51 232 | 
+impossible | 51 233 | 
+impossible | 51 234 | 
+impossible | 51 235 | 
+open | 51 243 | a b c d
+impossible | 51 247 | 
+impossible | 51 255 | 
+impossible | 51 265 | 
+impossible | 51 266 | 
+impossible | 51 267 | 
+impossible | 51 268 | 
+impossible | 51 269 | 
+impossible | 51 270 | 
+impossible | 51 298 | 
+impossible | 51 313 | 
+impossible | 51 314 | 
+impossible | 51 315 | 
+impossible | 51 319 | 
+impossible | 51 350 | 
+impossible | 51 366 | 
+impossible | 51 380 | 
+impossible | 51 404 | 
+open | 51 420 | a b c d
+impossible | 51 435 | 
+impossible | 51 436 | 
+impossible | 51 437 | 
+open | 51 444 | a b c d
+impossible | 51 447 | 
+impossible | 51 449 | 
+open | 51 450 | b
+impossible | 51 451 | 
+open | 51 453 | a b c d
+impossible | 51 455 | 
+impossible | 51 457 | 
+impossible | 51 460 | 
+open | 51 462 | b
+impossible | 51 463 | 
+impossible | 51 465 | 
+impossible | 51 467 | 
+impossible | 51 468 | 
+impossible | 51 469 | 
+impossible | 51 473 | 
+impossible | 51 474 | 
+impossible | 51 475 | 
+impossible | 51 480 | 
+impossible | 51 482 | 
+impossible | 51 483 | 
+impossible | 51 484 | 
+impossible | 51 485 | 
+impossible | 51 486 | 
+impossible | 51 487 | 
+impossible | 51 502 | 
+impossible | 51 508 | 
+open | 51 509 | c
+impossible | 51 511 | 
+impossible | 51 535 | 
+open | 51 537 | c
+impossible | 51 539 | 
+impossible | 51 541 | 
+impossible | 51 543 | 
+impossible | 51 545 | 
+impossible | 51 547 | 
+impossible | 51 549 | 
+impossible | 51 551 | 
+impossible | 51 553 | 
+impossible | 51 554 | 
+impossible | 51 555 | 
+impossible | 51 655 | 
+open | 51 689 | c
+open | 51 691 | a b c d
+impossible | 51 723 | 
+impossible | 51 725 | 
+impossible | 51 740 | 
+open | 51 744 | a b c d
+open | 51 745 | d
+impossible | 51 756 | 
+impossible | 51 758 | 
+impossible | 51 763 | 
+open | 51 769 | a b c d
+impossible | 51 775 | 
+impossible | 51 778 | 
+open | 51 781 | a b c d
+open | 51 782 | a b c d
+impossible | 51 783 | 
+impossible | 51 785 | 
+open | 51 811 | a b c d
+open | 51 812 | a b c d
+open | 51 815 | c
+open | 51 817 | c d
+open | 51 833 | c
+impossible | 51 850 | 
+impossible | 51 856 | 
+impossible | 51 857 | 
+impossible | 51 860 | 
+impossible | 51 861 | 
+impossible | 51 871 | 
+open | 51 872 | c
+open | 51 880 | c
+open | 51 890 | a b c d
+impossible | 51 892 | 
+open | 51 896 | b c
+open | 51 897 | b c
+open | 51 901 | a b c d
+impossible | 51 917 | 
+open | 51 919 | d
+impossible | 51 935 | 
+impossible | 51 943 | 
+impossible | 51 945 | 
+impossible | 51 947 | 
+impossible | 51 949 | 
+impossible | 51 951 | 
+impossible | 51 952 | 
+impossible | 51 953 | 
+impossible | 51 963 | 
+open | 51 967 | b c
+impossible | 51 969 | 
+open | 51 970 | b c
+impossible | 51 972 | 
+impossible | 51 975 | 
+impossible | 51 976 | 
+impossible | 51 981 | 
+open | 51 982 | a b c d
+open | 51 983 | a b c d
+impossible | 51 988 | 
+impossible | 51 991 | 
+impossible | 51 994 | 
+impossible | 51 997 | 
+open | 51 999 | a b c d
+impossible | 51 1004 | 
+impossible | 51 1005 | 
+impossible | 51 1006 | 
+impossible | 51 1010 | 
+impossible | 51 1011 | 
+impossible | 51 1012 | 
+open | 51 1013 | c
+open | 51 1020 | a b c d
+open | 51 1021 | c
+open | 51 1024 | a b c d
+impossible | 51 1026 | 
+open | 51 1031 | a b c d
+impossible | 51 1034 | 
+impossible | 51 1036 | 
+impossible | 51 1038 | 
+impossible | 51 1040 | 
+impossible | 51 1041 | 
+open | 51 1047 | c
+open | 51 1049 | a b c d
+open | 51 1053 | a b c d
+impossible | 51 1056 | 
+impossible | 51 1059 | 
+impossible | 51 1062 | 
+impossible | 51 1069 | 
+impossible | 51 1074 | 
+impossible | 51 1084 | 
+impossible | 51 1085 | 
+impossible | 51 1087 | 
+impossible | 51 1088 | 
+impossible | 51 1089 | 
+impossible | 51 1093 | 
+open | 51 1097 | a b c d
+open | 51 1108 | b
+impossible | 51 1110 | 
+open | 51 1112 | b
+impossible | 51 1113 | 
+impossible | 51 1119 | 
+impossible | 51 1124 | 
+impossible | 51 1132 | 
+impossible | 51 1135 | 
+impossible | 51 1136 | 
+impossible | 51 1137 | 
+impossible | 51 1139 | 
+impossible | 51 1143 | 
+open | 51 1154 | a b c d
+open | 51 1155 | a b c d
+open | 51 1160 | a b c d
+impossible | 51 1162 | 
+open | 51 1163 | b
+impossible | 51 1169 | 
+open | 53 245 | a b c d
+impossible | 53 247 | 
+impossible | 53 269 | 
+impossible | 53 271 | 
+impossible | 53 502 | 
+impossible | 53 547 | 
+impossible | 53 550 | 
+open | 53 689 | a b c d
+impossible | 53 691 | 
+impossible | 53 718 | 
+impossible | 53 720 | 
+impossible | 53 740 | 
+open | 53 743 | a b c d
+impossible | 53 745 | 
+impossible | 53 746 | 
+open | 53 812 | a
+impossible | 53 824 | 
+impossible | 53 860 | 
+impossible | 53 886 | 
+impossible | 53 887 | 
+impossible | 53 892 | 
+impossible | 53 945 | 
+impossible | 53 961 | 
+impossible | 53 964 | 
+open | 53 983 | a b c d
+impossible | 53 987 | 
+open | 53 1020 | a b c d
+impossible | 53 1065 | 
+impossible | 53 1086 | 
+impossible | 53 1119 | 
+open | 54 197 | a b c d
+impossible | 54 245 | 
+impossible | 54 247 | 
+impossible | 54 250 | 
+open | 54 256 | a b c d
+impossible | 54 269 | 
+impossible | 54 271 | 
+impossible | 54 369 | 
+open | 54 370 | b
+impossible | 54 372 | 
+impossible | 54 373 | 
+open | 54 389 | b
+impossible | 54 445 | 
+open | 54 462 | b
+witness | 54 465 | 13248 1 12696 12719
+open | 54 466 | b
+open | 54 470 | b
+open | 54 471 | a b c d
+impossible | 54 472 | 
+impossible | 54 479 | 
+impossible | 54 481 | 
+open | 54 482 | b
+impossible | 54 485 | 
+impossible | 54 487 | 
+impossible | 54 527 | 
+open | 54 534 | b
+impossible | 54 547 | 
+impossible | 54 550 | 
+impossible | 54 553 | 
+impossible | 54 554 | 
+open | 54 629 | b
+open | 54 630 | c
+open | 54 631 | b
+impossible | 54 673 | 
+impossible | 54 678 | 
+open | 54 687 | a b c d
+open | 54 688 | a b c d
+impossible | 54 689 | 
+open | 54 691 | a b c d
+open | 54 693 | a b c d
+impossible | 54 694 | 
+impossible | 54 696 | 
+open | 54 700 | a b c d
+impossible | 54 703 | 
+impossible | 54 707 | 
+impossible | 54 709 | 
+impossible | 54 718 | 
+impossible | 54 740 | 
+impossible | 54 743 | 
+impossible | 54 745 | 
+impossible | 54 746 | 
+open | 54 773 | a b c d
+impossible | 54 777 | 
+impossible | 54 778 | 
+open | 54 780 | b
+open | 54 781 | a b c d
+impossible | 54 782 | 
+impossible | 54 783 | 
+impossible | 54 785 | 
+impossible | 54 805 | 
+impossible | 54 861 | 
+open | 54 875 | a b c d
+impossible | 54 900 | 
+impossible | 54 940 | 
+impossible | 54 941 | 
+impossible | 54 945 | 
+impossible | 54 951 | 
+open | 54 959 | a b c d
+impossible | 54 961 | 
+impossible | 54 964 | 
+open | 54 966 | a b c d
+open | 54 968 | a b c d
+impossible | 54 969 | 
+impossible | 54 971 | 
+open | 54 974 | a b c d
+open | 54 977 | a b c d
+impossible | 54 987 | 
+open | 54 989 | a b c d
+open | 54 993 | a b c d
+impossible | 54 999 | 
+open | 54 1000 | a b c d
+impossible | 54 1001 | 
+impossible | 54 1002 | 
+impossible | 54 1003 | 
+impossible | 54 1020 | 
+witness | 54 1030 | 13824 1 13248 13271
+open | 54 1042 | a b c d
+witness | 54 1043 | 13248 1 12696 12719
+open | 54 1045 | b
+open | 54 1049 | a b c d
+open | 54 1050 | a b c d
+witness | 54 1051 | 13248 1 12696 12719
+impossible | 54 1054 | 
+impossible | 54 1065 | 
+impossible | 54 1066 | 
+open | 54 1068 | a
+impossible | 54 1069 | 
+open | 54 1071 | a b c d
+open | 54 1075 | a b c d
+impossible | 54 1086 | 
+impossible | 54 1088 | 
+impossible | 54 1094 | 
+open | 54 1096 | a b c d
+open | 54 1097 | a b c d
+open | 54 1098 | b
+impossible | 54 1099 | 
+open | 54 1108 | a b c d
+impossible | 54 1111 | 
+open | 54 1116 | a b c d
+open | 54 1117 | d
+impossible | 54 1119 | 
+impossible | 54 1120 | 
+impossible | 54 1121 | 
+open | 54 1126 | a b c d
+impossible | 54 1130 | 
+open | 54 1132 | b
+impossible | 54 1136 | 
+open | 54 1140 | a b c d
+open | 54 1142 | a b c d
+impossible | 54 1144 | 
+impossible | 54 1147 | 
+open | 54 1150 | a b c d
+open | 54 1152 | a b c d
+impossible | 54 1154 | 
+impossible | 54 1156 | 
+open | 54 1169 | b
+open | 55 245 | a b c d
+open | 55 247 | a b c d
+impossible | 55 269 | 
+impossible | 55 271 | 
+open | 55 467 | a b c d
+open | 55 469 | a b c d
+impossible | 55 485 | 
+impossible | 55 487 | 
+impossible | 55 502 | 
+impossible | 55 508 | 
+impossible | 55 547 | 
+impossible | 55 550 | 
+impossible | 55 553 | 
+impossible | 55 554 | 
+open | 55 689 | a b c d
+open | 55 691 | a b c d
+open | 55 707 | a b c d
+open | 55 709 | a b c d
+impossible | 55 718 | 
+impossible | 55 720 | 
+impossible | 55 740 | 
+open | 55 743 | a b c d
+impossible | 55 745 | 
+impossible | 55 746 | 
+impossible | 55 756 | 
+impossible | 55 758 | 
+impossible | 55 778 | 
+open | 55 781 | a b c d
+impossible | 55 783 | 
+impossible | 55 784 | 
+impossible | 55 860 | 
+impossible | 55 861 | 
+open | 55 868 | a b c d
+impossible | 55 886 | 
+impossible | 55 887 | 
+open | 55 890 | b
+impossible | 55 892 | 
+impossible | 55 896 | 
+impossible | 55 897 | 
+open | 55 900 | a
+impossible | 55 902 | 
+impossible | 55 945 | 
+impossible | 55 951 | 
+impossible | 55 961 | 
+impossible | 55 964 | 
+impossible | 55 967 | 
+impossible | 55 970 | 
+open | 55 983 | a b c d
+impossible | 55 987 | 
+open | 55 999 | a b c d
+impossible | 55 1003 | 
+open | 55 1020 | a b c d
+open | 55 1031 | a b c d
+open | 55 1049 | a b c d
+impossible | 55 1065 | 
+impossible | 55 1069 | 
+impossible | 55 1086 | 
+open | 55 1097 | a b c d
+open | 55 1115 | a b c d
+impossible | 55 1119 | 
+impossible | 55 1136 | 
+impossible | 55 1169 | 
+impossible | 60 247 | 
+impossible | 60 467 | 
+impossible | 60 469 | 
+impossible | 60 550 | 
+impossible | 60 778 | 
+impossible | 60 900 | 
+impossible | 60 967 | 
+impossible | 60 983 | 
+impossible | 60 999 | 
+impossible | 60 1020 | 
+open | 60 1031 | a
+open | 60 1049 | a
+impossible | 60 1053 | 
+impossible | 61 245 | 
+impossible | 61 247 | 
+open | 61 467 | a b c d
+open | 61 469 | a b c d
+impossible | 61 485 | 
+impossible | 61 487 | 
+impossible | 61 502 | 
+impossible | 61 508 | 
+impossible | 61 547 | 
+impossible | 61 550 | 
+impossible | 61 553 | 
+impossible | 61 554 | 
+impossible | 61 756 | 
+impossible | 61 778 | 
+impossible | 61 781 | 
+impossible | 61 860 | 
+impossible | 61 861 | 
+open | 61 868 | c
+impossible | 61 872 | 
+impossible | 61 896 | 
+impossible | 61 900 | 
+impossible | 61 945 | 
+impossible | 61 951 | 
+impossible | 61 967 | 
+impossible | 61 983 | 
+impossible | 61 999 | 
+impossible | 61 1003 | 
+impossible | 61 1020 | 
+open | 61 1031 | a b c d
+impossible | 61 1053 | 
+impossible | 61 1136 | 
+impossible | 61 1165 | 
+impossible | 63 245 | 
+impossible | 63 247 | 
+impossible | 63 502 | 
+impossible | 63 547 | 
+impossible | 63 550 | 
+impossible | 63 860 | 
+impossible | 63 945 | 
+impossible | 63 983 | 
+impossible | 63 1020 | 
+impossible | 63 1049 | 
+open | 156 247 | a
+impossible | 156 467 | 
+impossible | 156 469 | 
+impossible | 156 778 | 
+open | 156 781 | a
+open | 156 900 | a
+impossible | 156 967 | 
+open | 156 983 | a
+impossible | 157 245 | 
+impossible | 157 247 | 
+impossible | 157 467 | 
+impossible | 157 469 | 
+impossible | 157 485 | 
+impossible | 157 487 | 
+impossible | 157 502 | 
+impossible | 157 508 | 
+impossible | 157 547 | 
+open | 157 550 | a b c d
+impossible | 157 553 | 
+open | 157 554 | a b c d
+impossible | 157 756 | 
+impossible | 157 778 | 
+open | 157 781 | a b c d
+impossible | 157 860 | 
+impossible | 157 861 | 
+open | 157 868 | a b c d
+open | 157 872 | a b c d
+impossible | 157 896 | 
+open | 157 900 | a b c d
+impossible | 157 945 | 
+impossible | 157 951 | 
+impossible | 157 967 | 
+open | 157 983 | a b c d
+open | 157 999 | a b c d
+open | 157 1003 | a b c d
+open | 157 1020 | a b c d
+open | 157 1031 | a b c d
+open | 157 1049 | a b c d
+open | 157 1053 | a b c d
+open | 157 1136 | a b c d
+open | 157 1165 | a b c d
+open | 158 534 | a b c d
+impossible | 158 749 | 
+impossible | 159 245 | 
+impossible | 159 247 | 
+impossible | 159 467 | 
+impossible | 159 469 | 
+impossible | 159 485 | 
+impossible | 159 487 | 
+impossible | 159 502 | 
+impossible | 159 508 | 
+impossible | 159 547 | 
+impossible | 159 550 | 
+impossible | 159 553 | 
+open | 159 554 | a b c d
+impossible | 159 756 | 
+impossible | 159 778 | 
+impossible | 159 781 | 
+impossible | 159 860 | 
+impossible | 159 861 | 
+impossible | 159 868 | 
+impossible | 159 872 | 
+impossible | 159 896 | 
+impossible | 159 900 | 
+impossible | 159 945 | 
+impossible | 159 951 | 
+impossible | 159 967 | 
+impossible | 159 983 | 
+impossible | 159 999 | 
+open | 159 1003 | a b c d
+impossible | 159 1020 | 
+impossible | 159 1031 | 
+impossible | 159 1049 | 
+impossible | 159 1053 | 
+impossible | 159 1136 | 
+impossible | 159 1165 | 
+impossible | 164 182 | 
+open | 164 270 | a
+impossible | 164 453 | 
+impossible | 164 463 | 
+impossible | 164 465 | 
+impossible | 164 467 | 
+impossible | 164 469 | 
+impossible | 164 475 | 
+impossible | 164 476 | 
+impossible | 164 478 | 
+impossible | 164 483 | 
+open | 164 484 | b
+impossible | 164 485 | 
+open | 164 486 | a
+impossible | 164 487 | 
+open | 164 519 | a
+open | 164 543 | b c
+open | 164 547 | a
+open | 164 553 | b
+open | 164 555 | a b c d
+impossible | 164 678 | 
+impossible | 164 679 | 
+impossible | 164 688 | 
+impossible | 164 691 | 
+impossible | 164 697 | 
+impossible | 164 698 | 
+impossible | 164 700 | 
+open | 164 706 | c
+impossible | 164 709 | 
+open | 164 725 | a
+open | 164 740 | a
+open | 164 745 | c
+open | 164 746 | a b c d
+impossible | 164 773 | 
+impossible | 164 774 | 
+impossible | 164 775 | 
+impossible | 164 776 | 
+impossible | 164 780 | 
+open | 164 781 | a
+impossible | 164 782 | 
+impossible | 164 783 | 
+open | 164 784 | a b c d
+impossible | 164 785 | 
+impossible | 164 817 | 
+impossible | 164 829 | 
+open | 164 857 | a
+impossible | 164 897 | 
+open | 164 900 | a
+open | 164 951 | a
+open | 164 953 | b c
+open | 164 965 | b c
+impossible | 164 968 | 
+impossible | 164 969 | 
+impossible | 164 971 | 
+impossible | 164 977 | 
+impossible | 164 980 | 
+open | 164 983 | a
+open | 164 987 | a b c d
+impossible | 164 988 | 
+impossible | 164 1000 | 
+impossible | 164 1001 | 
+impossible | 164 1011 | 
+impossible | 164 1023 | 
+impossible | 164 1030 | 
+impossible | 164 1033 | 
+impossible | 164 1045 | 
+open | 164 1050 | c
+impossible | 164 1051 | 
+impossible | 164 1054 | 
+impossible | 164 1066 | 
+impossible | 164 1067 | 
+impossible | 164 1068 | 
+impossible | 164 1077 | 
+impossible | 164 1089 | 
+impossible | 164 1099 | 
+impossible | 164 1117 | 
+impossible | 164 1120 | 
+impossible | 164 1121 | 
+impossible | 164 1122 | 
+impossible | 164 1124 | 
+impossible | 164 1126 | 
+open | 164 1127 | c
+impossible | 164 1128 | 
+impossible | 164 1132 | 
+open | 164 1136 | a b c d
+impossible | 164 1140 | 
+impossible | 164 1142 | 
+open | 164 1143 | b
+impossible | 164 1150 | 
+impossible | 164 1152 | 
+impossible | 164 1154 | 
+impossible | 164 1156 | 
+impossible | 164 1157 | 
+open | 164 1165 | a
+impossible | 165 181 | 
+impossible | 165 197 | 
+impossible | 165 199 | 
+impossible | 165 232 | 
+impossible | 165 246 | 
+impossible | 165 256 | 
+open | 165 269 | a b c d
+impossible | 165 270 | 
+impossible | 165 388 | 
+open | 165 404 | a b c d
+impossible | 165 418 | 
+impossible | 165 420 | 
+impossible | 165 451 | 
+impossible | 165 453 | 
+impossible | 165 463 | 
+impossible | 165 464 | 
+impossible | 165 465 | 
+impossible | 165 466 | 
+impossible | 165 467 | 
+impossible | 165 468 | 
+impossible | 165 469 | 
+impossible | 165 474 | 
+impossible | 165 475 | 
+impossible | 165 476 | 
+impossible | 165 478 | 
+impossible | 165 483 | 
+open | 165 484 | b
+impossible | 165 485 | 
+open | 165 486 | a b
+impossible | 165 487 | 
+impossible | 165 499 | 
+impossible | 165 502 | 
+impossible | 165 515 | 
+impossible | 165 517 | 
+impossible | 165 523 | 
+open | 165 543 | b c
+impossible | 165 547 | 
+impossible | 165 551 | 
+impossible | 165 553 | 
+open | 165 646 | a b c d
+impossible | 165 654 | 
+impossible | 165 679 | 
+impossible | 165 687 | 
+impossible | 165 688 | 
+impossible | 165 696 | 
+impossible | 165 697 | 
+impossible | 165 698 | 
+impossible | 165 700 | 
+impossible | 165 705 | 
+open | 165 706 | c
+impossible | 165 707 | 
+impossible | 165 709 | 
+impossible | 165 720 | 
+impossible | 165 727 | 
+open | 165 738 | b c
+impossible | 165 740 | 
+impossible | 165 744 | 
+impossible | 165 745 | 
+open | 165 747 | a b c d
+impossible | 165 758 | 
+impossible | 165 759 | 
+impossible | 165 773 | 
+impossible | 165 774 | 
+impossible | 165 775 | 
+impossible | 165 776 | 
+impossible | 165 778 | 
+impossible | 165 780 | 
+open | 165 781 | a b c d
+impossible | 165 782 | 
+impossible | 165 784 | 
+impossible | 165 785 | 
+impossible | 165 827 | 
+impossible | 165 853 | 
+open | 165 872 | a b c d
+impossible | 165 895 | 
+impossible | 165 898 | 
+open | 165 953 | b c
+open | 165 965 | b c
+impossible | 165 967 | 
+impossible | 165 968 | 
+impossible | 165 969 | 
+impossible | 165 971 | 
+impossible | 165 974 | 
+impossible | 165 976 | 
+impossible | 165 977 | 
+impossible | 165 980 | 
+open | 165 983 | a b c d
+impossible | 165 988 | 
+impossible | 165 1000 | 
+impossible | 165 1001 | 
+impossible | 165 1002 | 
+open | 165 1003 | a b c d
+impossible | 165 1005 | 
+impossible | 165 1011 | 
+impossible | 165 1013 | 
+impossible | 165 1021 | 
+impossible | 165 1030 | 
+impossible | 165 1031 | 
+impossible | 165 1032 | 
+impossible | 165 1033 | 
+impossible | 165 1040 | 
+impossible | 165 1041 | 
+impossible | 165 1045 | 
+impossible | 165 1050 | 
+impossible | 165 1051 | 
+impossible | 165 1054 | 
+impossible | 165 1060 | 
+impossible | 165 1066 | 
+impossible | 165 1067 | 
+impossible | 165 1071 | 
+impossible | 165 1077 | 
+impossible | 165 1079 | 
+impossible | 165 1087 | 
+impossible | 165 1089 | 
+impossible | 165 1096 | 
+impossible | 165 1098 | 
+impossible | 165 1099 | 
+impossible | 165 1106 | 
+impossible | 165 1107 | 
+open | 165 1108 | b
+impossible | 165 1111 | 
+impossible | 165 1115 | 
+impossible | 165 1116 | 
+impossible | 165 1117 | 
+impossible | 165 1120 | 
+impossible | 165 1121 | 
+impossible | 165 1122 | 
+impossible | 165 1124 | 
+impossible | 165 1126 | 
+impossible | 165 1127 | 
+impossible | 165 1128 | 
+impossible | 165 1129 | 
+impossible | 165 1136 | 
+impossible | 165 1140 | 
+impossible | 165 1142 | 
+impossible | 165 1143 | 
+impossible | 165 1147 | 
+impossible | 165 1150 | 
+impossible | 165 1152 | 
+impossible | 165 1154 | 
+impossible | 165 1155 | 
+impossible | 165 1156 | 
+impossible | 165 1157 | 
+impossible | 165 1165 | 
+open | 165 1169 | a
+impossible | 166 197 | 
+impossible | 166 199 | 
+open | 166 404 | d
+impossible | 166 413 | 
+impossible | 166 419 | 
+impossible | 166 421 | 
+impossible | 166 527 | 
+impossible | 166 533 | 
+impossible | 166 679 | 
+impossible | 166 733 | 
+impossible | 166 751 | 
+impossible | 166 789 | 
+impossible | 166 847 | 
+impossible | 166 1089 | 
+impossible | 167 181 | 
+impossible | 167 183 | 
+impossible | 167 197 | 
+impossible | 167 199 | 
+impossible | 167 232 | 
+open | 167 245 | a b c
+impossible | 167 256 | 
+open | 167 269 | a b c d
+impossible | 167 270 | 
+open | 167 271 | a b c d
+open | 167 404 | a b c d
+impossible | 167 418 | 
+impossible | 167 419 | 
+impossible | 167 420 | 
+impossible | 167 421 | 
+impossible | 167 453 | 
+impossible | 167 465 | 
+impossible | 167 466 | 
+impossible | 167 467 | 
+impossible | 167 468 | 
+impossible | 167 469 | 
+impossible | 167 475 | 
+impossible | 167 476 | 
+impossible | 167 478 | 
+impossible | 167 484 | 
+impossible | 167 485 | 
+open | 167 486 | a b c d
+impossible | 167 487 | 
+impossible | 167 497 | 
+impossible | 167 499 | 
+impossible | 167 502 | 
+impossible | 167 508 | 
+impossible | 167 509 | 
+impossible | 167 511 | 
+impossible | 167 517 | 
+impossible | 167 523 | 
+open | 167 535 | a b c d
+impossible | 167 543 | 
+impossible | 167 551 | 
+impossible | 167 553 | 
+open | 167 554 | a b c d
+impossible | 167 654 | 
+open | 167 655 | b
+impossible | 167 684 | 
+impossible | 167 688 | 
+impossible | 167 690 | 
+impossible | 167 698 | 
+impossible | 167 700 | 
+impossible | 167 702 | 
+impossible | 167 706 | 
+impossible | 167 707 | 
+impossible | 167 709 | 
+impossible | 167 715 | 
+impossible | 167 718 | 
+impossible | 167 720 | 
+impossible | 167 721 | 
+impossible | 167 723 | 
+impossible | 167 727 | 
+open | 167 732 | a b c d
+impossible | 167 738 | 
+impossible | 167 744 | 
+open | 167 747 | a b c d
+impossible | 167 756 | 
+impossible | 167 757 | 
+impossible | 167 758 | 
+impossible | 167 759 | 
+impossible | 167 768 | 
+impossible | 167 769 | 
+impossible | 167 770 | 
+impossible | 167 771 | 
+impossible | 167 773 | 
+impossible | 167 774 | 
+impossible | 167 775 | 
+impossible | 167 776 | 
+impossible | 167 778 | 
+impossible | 167 780 | 
+impossible | 167 781 | 
+impossible | 167 782 | 
+impossible | 167 784 | 
+impossible | 167 785 | 
+impossible | 167 815 | 
+impossible | 167 819 | 
+impossible | 167 823 | 
+impossible | 167 827 | 
+impossible | 167 833 | 
+impossible | 167 847 | 
+impossible | 167 851 | 
+impossible | 167 853 | 
+impossible | 167 875 | 
+impossible | 167 883 | 
+open | 167 892 | a
+impossible | 167 893 | 
+impossible | 167 895 | 
+impossible | 167 898 | 
+impossible | 167 899 | 
+impossible | 167 901 | 
+impossible | 167 903 | 
+impossible | 167 953 | 
+impossible | 167 965 | 
+impossible | 167 968 | 
+impossible | 167 969 | 
+impossible | 167 971 | 
+impossible | 167 974 | 
+impossible | 167 976 | 
+impossible | 167 977 | 
+impossible | 167 980 | 
+impossible | 167 983 | 
+impossible | 167 988 | 
+impossible | 167 994 | 
+impossible | 167 1000 | 
+impossible | 167 1001 | 
+impossible | 167 1002 | 
+open | 167 1003 | a b c d
+impossible | 167 1005 | 
+impossible | 167 1011 | 
+impossible | 167 1013 | 
+impossible | 167 1021 | 
+impossible | 167 1030 | 
+impossible | 167 1031 | 
+impossible | 167 1032 | 
+impossible | 167 1033 | 
+open | 167 1040 | a b c d
+open | 167 1041 | a b c d
+impossible | 167 1042 | 
+impossible | 167 1045 | 
+impossible | 167 1049 | 
+impossible | 167 1050 | 
+impossible | 167 1051 | 
+impossible | 167 1054 | 
+impossible | 167 1060 | 
+impossible | 167 1066 | 
+impossible | 167 1067 | 
+impossible | 167 1068 | 
+open | 167 1069 | a b c d
+impossible | 167 1071 | 
+impossible | 167 1077 | 
+impossible | 167 1079 | 
+impossible | 167 1087 | 
+impossible | 167 1088 | 
+impossible | 167 1089 | 
+impossible | 167 1096 | 
+impossible | 167 1098 | 
+impossible | 167 1099 | 
+open | 167 1106 | a b c d
+open | 167 1107 | a b c d
+open | 167 1108 | b
+impossible | 167 1111 | 
+impossible | 167 1115 | 
+impossible | 167 1116 | 
+impossible | 167 1117 | 
+impossible | 167 1120 | 
+impossible | 167 1121 | 
+impossible | 167 1122 | 
+impossible | 167 1124 | 
+impossible | 167 1126 | 
+impossible | 167 1127 | 
+impossible | 167 1128 | 
+impossible | 167 1129 | 
+impossible | 167 1132 | 
+impossible | 167 1136 | 
+impossible | 167 1140 | 
+impossible | 167 1142 | 
+impossible | 167 1143 | 
+impossible | 167 1147 | 
+impossible | 167 1150 | 
+impossible | 167 1152 | 
+impossible | 167 1154 | 
+impossible | 167 1155 | 
+impossible | 167 1156 | 
+impossible | 167 1157 | 
+impossible | 167 1165 | 
+open | 167 1169 | a
+open | 172 182 | a b c d
+impossible | 172 245 | 
+impossible | 172 247 | 
+open | 172 550 | a b c d
+open | 172 551 | a b c d
+impossible | 172 761 | 
+impossible | 172 1020 | 
+impossible | 173 245 | 
+impossible | 173 247 | 
+open | 173 467 | a b c d
+impossible | 173 469 | 
+impossible | 173 485 | 
+impossible | 173 487 | 
+impossible | 173 502 | 
+impossible | 173 508 | 
+open | 173 550 | a b c d
+impossible | 173 554 | 
+impossible | 173 756 | 
+open | 173 999 | a b c d
+impossible | 173 1003 | 
+open | 173 1020 | c
+impossible | 174 247 | 
+impossible | 174 467 | 
+impossible | 174 469 | 
+impossible | 174 550 | 
+impossible | 174 983 | 
+impossible | 174 999 | 
+impossible | 174 1020 | 
+impossible | 174 1031 | 
+impossible | 174 1049 | 
+open | 175 245 | a b c d
+open | 175 247 | a b c d
+open | 175 467 | a b c d
+open | 175 469 | a b c d
+open | 175 485 | b
+open | 175 487 | a b c d
+impossible | 175 502 | 
+impossible | 175 508 | 
+open | 175 550 | a b c d
+open | 175 554 | a b c d
+impossible | 175 756 | 
+open | 175 868 | a b c d
+open | 175 999 | a b c d
+open | 175 1003 | a b c d
+open | 175 1020 | a b c d
+open | 175 1031 | a b c d
+open | 175 1049 | a b c d
+impossible | 180 197 | 
+impossible | 180 199 | 
+open | 180 261 | a
+impossible | 180 263 | 
+open | 180 419 | a b c d
+impossible | 180 421 | 
+open | 180 530 | a b c d
+impossible | 180 733 | 
+open | 180 747 | a b c d
+impossible | 180 763 | 
+impossible | 180 770 | 
+impossible | 180 771 | 
+impossible | 180 823 | 
+impossible | 180 903 | 
+impossible | 180 1085 | 
+open | 180 1107 | a b c d
+impossible | 181 198 | 
+impossible | 181 199 | 
+open | 181 238 | a b c d
+impossible | 181 246 | 
+impossible | 181 263 | 
+impossible | 181 467 | 
+open | 181 468 | b
+impossible | 181 469 | 
+impossible | 181 517 | 
+open | 181 519 | d
+open | 181 530 | a b c d
+impossible | 181 535 | 
+open | 181 646 | a b c d
+impossible | 181 647 | 
+impossible | 181 685 | 
+impossible | 181 689 | 
+impossible | 181 691 | 
+impossible | 181 707 | 
+impossible | 181 709 | 
+impossible | 181 711 | 
+impossible | 181 720 | 
+impossible | 181 735 | 
+open | 181 742 | a b c d
+impossible | 181 744 | 
+open | 181 747 | a b c d
+impossible | 181 753 | 
+impossible | 181 756 | 
+impossible | 181 757 | 
+impossible | 181 758 | 
+impossible | 181 759 | 
+impossible | 181 765 | 
+impossible | 181 770 | 
+impossible | 181 771 | 
+impossible | 181 781 | 
+impossible | 181 784 | 
+impossible | 181 795 | 
+impossible | 181 821 | 
+impossible | 181 823 | 
+impossible | 181 825 | 
+impossible | 181 827 | 
+impossible | 181 829 | 
+impossible | 181 841 | 
+open | 181 867 | a b c d
+open | 181 869 | a b c d
+impossible | 181 881 | 
+impossible | 181 885 | 
+impossible | 181 889 | 
+impossible | 181 900 | 
+impossible | 181 903 | 
+impossible | 181 965 | 
+impossible | 181 977 | 
+impossible | 181 983 | 
+impossible | 181 984 | 
+impossible | 181 985 | 
+impossible | 181 986 | 
+impossible | 181 987 | 
+open | 181 996 | a b c d
+impossible | 181 1002 | 
+open | 181 1003 | a b c d
+impossible | 181 1021 | 
+open | 181 1023 | a b c d
+impossible | 181 1046 | 
+impossible | 181 1054 | 
+impossible | 181 1057 | 
+impossible | 181 1060 | 
+impossible | 181 1063 | 
+open | 181 1064 | a b c d
+impossible | 181 1070 | 
+impossible | 181 1071 | 
+impossible | 181 1072 | 
+open | 181 1076 | a b c d
+open | 181 1077 | a b c d
+open | 181 1078 | a b c d
+impossible | 181 1079 | 
+impossible | 181 1084 | 
+impossible | 181 1090 | 
+open | 181 1092 | a b c d
+impossible | 181 1094 | 
+impossible | 181 1097 | 
+impossible | 181 1100 | 
+impossible | 181 1102 | 
+open | 181 1103 | b
+open | 181 1106 | b
+open | 181 1107 | b
+open | 181 1109 | a b c d
+open | 181 1114 | b
+impossible | 181 1121 | 
+impossible | 181 1127 | 
+impossible | 181 1129 | 
+impossible | 181 1146 | 
+open | 181 1147 | a b c d
+impossible | 181 1148 | 
+impossible | 181 1149 | 
+impossible | 181 1157 | 
+impossible | 181 1161 | 
+open | 181 1165 | a b c d
+impossible | 181 1166 | 
+impossible | 181 1167 | 
+impossible | 182 481 | 
+impossible | 182 487 | 
+open | 182 530 | a b c d
+open | 182 534 | c
+impossible | 182 703 | 
+open | 182 708 | a
+open | 182 721 | a b c d
+open | 182 732 | a b c d
+impossible | 182 749 | 
+open | 182 751 | a b c d
+open | 182 770 | d
+impossible | 182 773 | 
+open | 182 782 | c d
+open | 182 784 | a b c d
+open | 182 785 | a b c d
+impossible | 182 795 | 
+open | 182 797 | a b c d
+open | 182 805 | c
+open | 182 813 | a
+open | 182 819 | a b c d
+impossible | 182 821 | 
+impossible | 182 823 | 
+open | 182 843 | d
+open | 182 847 | a b c d
+open | 182 849 | a b c d
+open | 182 851 | d
+open | 182 865 | a b c d
+impossible | 182 873 | 
+open | 182 875 | a b c d
+open | 182 893 | a b c d
+open | 182 895 | a b c d
+impossible | 182 903 | 
+impossible | 182 969 | 
+impossible | 182 971 | 
+open | 182 1000 | a b c d
+open | 182 1001 | d
+open | 182 1002 | d
+open | 182 1003 | d
+impossible | 182 1051 | 
+open | 182 1054 | a b c d
+open | 182 1056 | a b c d
+open | 182 1066 | a b c d
+impossible | 182 1067 | 
+impossible | 182 1068 | 
+impossible | 182 1069 | 
+open | 182 1077 | d
+open | 182 1085 | d
+open | 182 1087 | a b c d
+open | 182 1091 | a b c d
+open | 182 1099 | a b c d
+open | 182 1111 | d
+open | 182 1113 | a b c d
+open | 182 1115 | d
+open | 182 1118 | d
+impossible | 182 1120 | 
+open | 182 1121 | d
+open | 182 1126 | a b c d
+impossible | 182 1130 | 
+impossible | 182 1136 | 
+open | 182 1142 | a b c d
+impossible | 182 1144 | 
+open | 182 1147 | d
+open | 182 1152 | a b c d
+impossible | 182 1154 | 
+open | 182 1156 | d
+open | 182 1159 | a b c d
+impossible | 183 469 | 
+open | 183 530 | a b c d
+impossible | 183 691 | 
+impossible | 183 709 | 
+impossible | 183 711 | 
+impossible | 183 718 | 
+impossible | 183 720 | 
+impossible | 183 721 | 
+open | 183 730 | a b c d
+impossible | 183 735 | 
+impossible | 183 742 | 
+open | 183 743 | a b c d
+impossible | 183 744 | 
+open | 183 746 | a b c d
+open | 183 747 | a b c d
+impossible | 183 753 | 
+impossible | 183 756 | 
+impossible | 183 758 | 
+impossible | 183 759 | 
+impossible | 183 781 | 
+impossible | 183 784 | 
+impossible | 183 795 | 
+impossible | 183 819 | 
+impossible | 183 821 | 
+impossible | 183 823 | 
+impossible | 183 825 | 
+impossible | 183 841 | 
+open | 183 869 | a b c d
+impossible | 183 875 | 
+impossible | 183 881 | 
+impossible | 183 885 | 
+impossible | 183 889 | 
+impossible | 183 977 | 
+impossible | 183 983 | 
+impossible | 183 984 | 
+impossible | 183 985 | 
+impossible | 183 986 | 
+impossible | 183 987 | 
+impossible | 183 1002 | 
+open | 183 1003 | a b c d
+impossible | 183 1021 | 
+impossible | 183 1031 | 
+impossible | 183 1042 | 
+impossible | 183 1046 | 
+impossible | 183 1049 | 
+open | 183 1053 | a b c d
+impossible | 183 1054 | 
+impossible | 183 1057 | 
+impossible | 183 1060 | 
+impossible | 183 1063 | 
+impossible | 183 1070 | 
+impossible | 183 1071 | 
+impossible | 183 1072 | 
+impossible | 183 1076 | 
+impossible | 183 1077 | 
+impossible | 183 1078 | 
+impossible | 183 1079 | 
+impossible | 183 1090 | 
+impossible | 183 1092 | 
+impossible | 183 1094 | 
+impossible | 183 1097 | 
+impossible | 183 1100 | 
+impossible | 183 1102 | 
+open | 183 1106 | c
+open | 183 1107 | b c d
+open | 183 1109 | b
+impossible | 183 1114 | 
+impossible | 183 1115 | 
+open | 183 1118 | a b c d
+impossible | 183 1121 | 
+impossible | 183 1127 | 
+impossible | 183 1129 | 
+impossible | 183 1146 | 
+open | 183 1147 | c
+impossible | 183 1148 | 
+impossible | 183 1149 | 
+impossible | 183 1157 | 
+impossible | 183 1161 | 
+open | 183 1165 | a d
+open | 183 1166 | a
+impossible | 183 1167 | 
+impossible | 489 718 | 
+impossible | 489 720 | 
+impossible | 489 823 | 
+impossible | 489 893 | 
+impossible | 489 1097 | 
+open | 489 1107 | a b c d
+impossible | 491 1149 | 
+impossible | 501 502 | 
+impossible | 501 718 | 
+impossible | 501 720 | 
+impossible | 501 1020 | 
+impossible | 501 1049 | 
+impossible | 501 1097 | 
+impossible | 501 1115 | 
+impossible | 502 509 | 
+impossible | 502 529 | 
+impossible | 502 530 | 
+impossible | 502 531 | 
+impossible | 502 534 | 
+impossible | 502 535 | 
+impossible | 502 721 | 
+impossible | 502 723 | 
+impossible | 502 729 | 
+impossible | 502 757 | 
+impossible | 502 767 | 
+impossible | 502 787 | 
+impossible | 502 791 | 
+impossible | 502 795 | 
+impossible | 502 803 | 
+impossible | 502 805 | 
+impossible | 502 807 | 
+impossible | 502 829 | 
+impossible | 502 831 | 
+impossible | 502 839 | 
+impossible | 502 841 | 
+impossible | 502 847 | 
+impossible | 502 851 | 
+impossible | 502 853 | 
+impossible | 502 855 | 
+impossible | 502 863 | 
+impossible | 502 867 | 
+impossible | 502 871 | 
+impossible | 502 883 | 
+impossible | 502 889 | 
+impossible | 502 895 | 
+impossible | 502 899 | 
+open | 502 903 | a b c d
+impossible | 503 509 | 
+impossible | 503 723 | 
+impossible | 503 815 | 
+impossible | 503 849 | 
+impossible | 503 893 | 
+impossible | 503 1058 | 
+impossible | 503 1059 | 
+impossible | 503 1099 | 
+open | 517 730 | a b c d
+open | 517 891 | a
+impossible | 517 1097 | 
+impossible | 519 534 | 
+impossible | 519 730 | 
+open | 519 732 | a b c d
+impossible | 519 871 | 
+impossible | 519 873 | 
+open | 519 901 | d
+impossible | 519 1148 | 
+open | 519 1155 | d
+impossible | 519 1167 | 
+impossible | 529 550 | 
+open | 529 743 | a b c d
+impossible | 529 746 | 
+open | 529 983 | a b c d
+impossible | 529 987 | 
+open | 529 1020 | a b c d
+impossible | 529 1065 | 
+impossible | 529 1086 | 
+open | 529 1097 | a b c d
+impossible | 529 1119 | 
+open | 530 551 | a b c d
+open | 530 554 | a b c d
+open | 530 555 | a b c d
+open | 530 781 | a b c d
+open | 530 782 | a b c d
+open | 530 815 | a b c d
+impossible | 530 817 | 
+open | 530 833 | a b c d
+impossible | 530 851 | 
+impossible | 530 853 | 
+open | 530 857 | a b c d
+impossible | 530 883 | 
+open | 530 895 | a b c d
+impossible | 530 899 | 
+open | 530 1006 | a b c d
+open | 530 1010 | a b c d
+open | 530 1011 | a b c d
+open | 530 1012 | a b c d
+open | 530 1024 | a b c d
+open | 530 1026 | a b c d
+impossible | 530 1032 | 
+impossible | 530 1033 | 
+open | 530 1034 | a b c d
+impossible | 530 1038 | 
+impossible | 530 1040 | 
+open | 530 1041 | a b c d
+impossible | 530 1044 | 
+impossible | 530 1045 | 
+open | 530 1049 | a b c d
+open | 530 1051 | a b c d
+open | 531 782 | a b c d
+open | 531 805 | b
+open | 531 833 | a b c d
+impossible | 531 851 | 
+impossible | 531 883 | 
+open | 531 895 | a b c d
+impossible | 531 899 | 
+open | 531 1011 | a b c d
+impossible | 531 1020 | 
+open | 531 1031 | a b c d
+impossible | 531 1032 | 
+impossible | 531 1033 | 
+impossible | 531 1041 | 
+impossible | 531 1045 | 
+open | 531 1049 | a b c d
+open | 531 1051 | a b c d
+open | 531 1065 | a b c d
+open | 531 1069 | a b c d
+impossible | 531 1086 | 
+impossible | 531 1098 | 
+impossible | 531 1104 | 
+impossible | 531 1105 | 
+open | 531 1108 | a b c d
+open | 531 1116 | a b c d
+impossible | 531 1119 | 
+open | 531 1122 | a b c d
+open | 531 1128 | a b c d
+impossible | 531 1130 | 
+impossible | 531 1136 | 
+open | 531 1140 | a b c d
+open | 531 1142 | a b c d
+open | 531 1143 | a b c d
+open | 531 1150 | a b c d
+open | 531 1152 | a b c d
+open | 531 1154 | a b c d
+open | 531 1159 | a b c d
+open | 531 1168 | a b c d
+impossible | 531 1169 | 
+impossible | 787 1020 | 
+open | 787 1049 | a
+impossible | 789 849 | 
+impossible | 789 869 | 
+impossible | 789 1020 | 
+impossible | 789 1032 | 
+impossible | 789 1033 | 
+impossible | 789 1053 | 
+impossible | 789 1137 | 
+impossible | 789 1139 | 
+impossible | 789 1158 | 
+open | 791 1031 | a b c d
+open | 791 1049 | a b c d
+open | 791 1136 | a b c d
+open | 793 873 | a b c d
+open | 793 1033 | d
+open | 793 1159 | a b c d
+impossible | 797 823 | 
+impossible | 797 893 | 
+impossible | 797 1021 | 
+impossible | 797 1087 | 
+impossible | 797 1089 | 
+open | 803 1020 | a b c d
+impossible | 803 1031 | 
+open | 803 1049 | a b c d
+open | 803 1053 | a b c d
+open | 803 1136 | a b c d
+open | 803 1165 | a b c d
+open | 805 1020 | a b c d
+open | 805 1038 | c
+open | 805 1039 | c
+open | 805 1053 | a b c d
+open | 805 1138 | a b c d
+open | 805 1139 | a
+open | 807 1020 | a b c d
+impossible | 809 849 | 
+impossible | 809 873 | 
+impossible | 809 1020 | 
+impossible | 809 1038 | 
+impossible | 809 1039 | 
+impossible | 811 825 | 
+impossible | 811 829 | 
+open | 811 881 | a
+impossible | 811 889 | 
+impossible | 811 1031 | 
+impossible | 811 1049 | 
+impossible | 811 1097 | 
+impossible | 811 1106 | 
+impossible | 811 1107 | 
+impossible | 811 1115 | 
+impossible | 811 1148 | 
+impossible | 811 1149 | 
+impossible | 811 1157 | 
+impossible | 811 1161 | 
+open | 811 1165 | a b c d
+open | 811 1167 | d
+open | 813 893 | b
+impossible | 813 903 | 
+open | 813 1089 | b
+open | 813 1107 | a b c d
+impossible | 813 1139 | 
+impossible | 813 1157 | 
+impossible | 817 893 | 
+impossible | 817 1099 | 
+impossible | 817 1107 | 
+impossible | 817 1113 | 
+impossible | 817 1114 | 
+impossible | 817 1116 | 
+open | 817 1118 | a b c d
+open | 857 1116 | b
+impossible | 865 893 | 
+open | 865 1107 | b
+impossible | 869 1041 | 
+open | 869 1049 | a b c d
+open | 869 1169 | a b c d

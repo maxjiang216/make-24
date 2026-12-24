@@ -23,3 +23,5 @@ gb
 __pycache__/
 ctl/*.out
 fgb.py
+bounded2
+lean24/.lake/

@@ -1,4 +1,4 @@
-# Handoff (2026-12-24) -- read this first
+# Handoff (2026-12-24, updated night) -- read this first
 
 **Goal.** Classify 4-number 24 puzzles by their whole solution set up to relabeling (definition fixed, see below).
 Current sub-goal: prove the division-free count, **2,079 classes**, then carry the method to division.
@@ -26,22 +26,45 @@ Python env: `classes/.venv` (sympy, numpy, scipy, python-flint). perf is enabled
 divisibility. `radical.py`, `satur.py`: rule proofs. `split.py`: recursive case splits (factor, divisor,
 coprime, linear divisibility, pseudo-remainder, positivity).
 
-**NEXT: division.** Start here in a fresh session.
-1. *Pairs first.* `c_open4.txt` lists the 2,466 formula pairs still open (ids, bounded-number column, formulas); question
-   for each: is there any solution at all in positive integers? This differs from the division-free runs of `gaps.py`:
-   - all four lower bounds are 1 (no 601 cutoff: that cutoff was only justified for division-free sets);
-   - "covered by another formula" must be switched off: a pair is settled only by dead cases, or by a witness.
-     A `family` result gives a candidate witness: find a point meeting its bounds and check it exactly;
-   - clear denominators and add "denominator != 0" as a case split (every inner divisor, not only the outer one).
-     A formula with a zero denominator counts as undefined, i.e. not a solution.
-2. *Order of work.* Generalize `gaps.py` (bounds, coverage and denominators as options), rerun its controls, then run all
-   2,466 pairs briefly (about 1 s each) to see what is left. Controls: pairs with known witnesses (`classes3_600.txt`) must
-   never be "proved"; `cert`/`split` impossible pairs must never give a verified witness.
-3. *New moves to try.* N | P1*P2 -> split the divisors of N between P1 and P2 (a/(b-c/d) = 24 gives 24 | ad);
-   gcd split u = g*u', v = g*v' for u*X = v*Y; growth-pattern (tropical) case split; elliptic-curve fallback for genus 1.
-4. *Then* triples and up, and exact sets. The division total is only a lower bound so far (>= 95,957).
-5. *C++.* Port `gaps.py` once the rules settle or runtime hurts (user prefers C++ for hot paths); keep the Python version as
-   the cross-check. FLINT already does the polynomial algebra in C.
+**Division pairs (session 2026-12-24, night).** The 2,466 formula pairs of `c_open4.txt`: does any solution in positive
+integers exist? Status in `div_status.txt` (`python3 divstatus.py` recombines all `div_gaps*.txt`):
+**1,837 impossible, 4 solvable (new witnesses, b = 1), 625 open** (406 with all four slots open, 219 partly settled).
+- `bounded2.cpp` (`./bounded2 M pairs THREADS`): exact search for solutions with any two numbers <= M; fixes a gap in
+  `bounded.cpp` (shared lines: only a few points were tried, zero denominators could hide valid ones). M = 600: none of
+  the 2,466 has one (it re-finds all 36 of `big_witnesses.txt`). **So every solution has three numbers >= 601**, the
+  same cutoff as division-free; a pair splits into four slots (which number may be small, bound 1).
+- `gaps.py IN OUT W SECONDS any [B]`: any-division mode. No coverage rule; formula = num - 24*den = 0 with den != 0
+  (denominators carried in the state, a case forcing one to zero is dead); `family` leaves are turned into exact
+  witnesses. Slot x = all four >= 601 (shared by the four slots: if open, no slot can be proved, so hard pairs test it
+  first). New moves (all exhaustive, each passed the controls): gcd split for x*A + y*B = 0 (`GCDP`), sign split on a
+  linear coefficient form Q = 0 | k | -k (`LINP`), discriminant squeeze for an equation in two variables quadratic in
+  one (`QMAX`; refuses non-square leading coefficients, which can be Pell-type; brute-force test: 5,338 curves, 0
+  violations), univariate factors with no integer root dropped. One process per job (FLINT aborts on out-of-memory;
+  a died job is undecided).
+- Controls (`ctl_div.py make|check`): `ctl/div601.txt` 1,500 pairs with a known solution with three numbers >= 601 (its
+  slot must never be proved), `ctl/div1.txt` 1,500 with a known solution anywhere. Every pass: 0 false proofs.
+- `divrun.sh CTL_SECONDS SECONDS TAG`: one pass (controls, slot x of `div_hard_next.txt`, then single slots, then
+  `divstatus.py`). Overnight run `divnight` = `divrun.sh 10 60 5`: check its log for FALSE PROOFS first, then the counts.
+
+**NEXT (division).** Sampling the open pairs (`divfeat.py`: simplify slot x, classify what is left) showed:
+1. *Top form factors* (657 of 695 hard pairs then): e.g. (24a-d)(a-24d) = d, (cd-a)(cd-24a) = -24c. Product of two
+   large factors equals something small, so one factor is small: growth (tropical) split on which factor is small, with
+   explicit bounds. Biggest expected win, not built.
+2. *Linear in a variable with a non-unit constant coefficient* (552a = 24cd - 24c - d): substitute into the constraints
+   multiplied by the coefficient (b = cd - 24a becomes 23b = -cd + 24c + d < 0). Small change.
+3. *Two equations left* (51): eliminate (resultant) to one equation, then squeeze.
+4. More time helps little: most cases that time out at 1 s also time out at 4 s. Then triples, exact sets, C++ port.
+
+**Lean.** `lean24/` (Lean 4 + Mathlib; `~/.elan/bin` on PATH; `.lake/` is not in git, `lake exe cache get` restores it).
+`leanexp.py IN OUT.lean` replays gaps.py proofs step by step (subst, mul_eq_zero, rcases case splits, sign proofs by
+shifting to L + (y : ℕ) and `positivity`, coverage by `linear_combination`), so Lean checks every step. `leanall.sh`
+exports and checks all of `nd_gaps.txt`: **82 of 86 never-alone rules proved in Lean** (`Lean24/NoDiv/Gaps0-3.lean`, 0
+errors, no sorry; `Audit.lean` prints axioms: only propext, Classical.choice, Quot.sound). It switches off the new moves.
+Next for Lean: (1) the 4 left use the divisibility move `(u) | r` (u*m = -r, m >= 1 | 0 | <= -1): export it;
+(2) export division-free impossibility proofs from `prove.cpp` / `big.cpp` and the curve/squeeze proofs (squeeze:
+"strictly between consecutive squares" lemma, then finitely many values by `decide`/`norm_num`); (3) the small-number
+search (two numbers <= 600) is too large for the kernel: needs a certificate format or a verified checker;
+(4) a top-level theorem stating the count 2,079 from the pieces.
 
 **Division-free leftovers.** More `gaps.py` time on the 228 impossible sets not re-proved; the 20 classes still "open"
 (finite or infinite?) in `nd_classes.txt`, perhaps Pell-type; the 30 classes whose minimum is only an upper bound ("<=");

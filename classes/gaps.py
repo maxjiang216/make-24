@@ -8,45 +8,78 @@
 #   divis   : u*X+F=0, lc^e*F = q*u+r  =>  u*m = -r with m = lc^e*X+q integer (m>=1 | m=0 | m<=-1)
 #   modvar  : eq = x*G +- v + h  =>  v = -+h + x*k (k>=1 | 0 | <=-1)      divisor : eq = x*G + N  =>  x | N
 # usage: python gaps.py IN OUT workers [SECONDS]    IN lines: formula ids (or "status | ids | ..."); OUT: result | ids | cases | trace
-import sys,re,time,itertools
-from flint import fmpz_mpoly_ctx,Ordering
+# Any-division mode: python gaps.py IN OUT workers SECONDS any [B]    IN lines: "f g ..." (c_open4.txt format).
+#   Question: is there any solution at all? No coverage rule. Formula k is num-24*den=0 with den!=0 (den of the tree; an inner
+#   zero denominator makes num=0 or den=0, so this is exact). Denominators travel with the state (nz): a case where one is
+#   zero is dead, and a factor dividing one is dropped.
+#   B=1: one run, all bounds 1. B>1 (default 601): four runs (slot = the number with bound 1, the others >=B). Together with
+#   "bounded2 B-1 found nothing" (no solution with two numbers <B) four proved slots mean the pair is impossible.
+#   Slot x: all four >=B, the part shared by the four slots; if it stays open, none of the four can be proved.
+#   OUT: result | ids | slot | depth, time | trace or witness
+import sys,re,time,itertools,random
+from flint import fmpz_mpoly_ctx,Ordering,fmpz_poly,fmpq_poly,fmpz,fmpq
 NV=18; R=fmpz_mpoly_ctx.get(['a','b','c','d']+['t%d'%i for i in range(NV-4)],Ordering.lex); G=R.gens(); ONE=R.constant(1); ZERO=R.constant(0)
 L_=open('f.txt').read().split('\n'); n=int(L_[0]); nm=[l.split()[0] for l in L_[1:n+1]]
 P=[k for k in range(n) if '/' not in nm[k]]
-F={k:eval(nm[k],{},dict(zip('abcd',G[:4])))-24 for k in P}
+CO=[list(map(int,l.split()[1:])) for l in L_[1:n+1]]
+def poly(v): return R.from_dict({tuple([m>>i&1 for i in range(4)]+[0]*(NV-4)):c for m,c in enumerate(v) if c})
+F={k:poly(CO[k][:16])-24*poly(CO[k][16:]) for k in range(n)}; DEN={k:poly(CO[k][16:]) for k in range(n)}
+for k in P: assert F[k] in (eval(nm[k],{},dict(zip('abcd',G[:4])))-24,24-eval(nm[k],{},dict(zip('abcd',G[:4]))))
 class Out(Exception): pass
 def put(p,m):
     "substitute {index: poly}"
     if not any(p.degrees()[i]>0 for i in m): return p
     return p.compose(*[m.get(i,G[i]) for i in range(NV)],ctx=R)
 def vars_(p): return [i for i,e in enumerate(p.degrees()) if e>0]
+SC={}; FC={}
 def sign(p,LO):
+    if len(p)>60: return sign0(p,LO)
+    k=(tuple(p.to_dict().items()),tuple(LO[i] for i in vars_(p))); v=SC.get(k)
+    if v is None:
+        if len(SC)>20000: SC.clear()
+        v=SC[k]=sign0(p,LO)
+    return v
+def factors(p):
+    if len(p)>60: return [f for f,_ in p.factor()[1]]
+    k=tuple(p.to_dict().items()); v=FC.get(k)
+    if v is None:
+        if len(FC)>20000: FC.clear()
+        v=FC[k]=[f for f,_ in p.factor()[1]]
+    return v
+def sign0(p,LO):
     "+1/-1 if p>0/p<0 for all values >= the lower bounds, 2/-2 if only >=0/<=0, else 0"
     q=put(p,{i:G[i]+LO[i] for i in vars_(p)}).to_dict(); c0=int(q.get((0,)*NV,0))
     if all(c>0 for c in q.values()): return 1 if c0 else 2
     if all(c<0 for c in q.values()): return -1 if c0 else -2
     return 0
-# state: eqs (each =0), sub (a,b,c,d as polynomials), LO (lower bounds), cons (each >=0), nv (next fresh variable)
+# state: eqs (each =0), sub (a,b,c,d as polynomials), LO (lower bounds), cons (each >=0), nv (next fresh variable), nz (each !=0)
 def subst(st,m,LO2=None,cons=(),nv=None):
-    eqs,sub,LO,co,n0=st
-    return ([put(e,m) for e in eqs],[put(s,m) for s in sub],dict(LO2 or LO),[put(c,m) for c in co]+list(cons),nv or n0)
+    eqs,sub,LO,co,n0,nz=st
+    return ([put(e,m) for e in eqs],[put(s,m) for s in sub],dict(LO2 or LO),[put(c,m) for c in co]+list(cons),nv or n0,[put(z,m) for z in nz])
 def simplify(st):
     "list of equivalent states ([] = dead)"
-    eqs,sub,LO,co,nv=st
+    eqs,sub,LO,co,nv,nz=st
     while True:
-        new=[]
+        new=[]; zs=[]
+        for z in nz:
+            if z==0: return []
+            if z.is_constant(): continue
+            for f in factors(z):
+                if abs(sign(f,LO))!=1 and f not in zs and -f not in zs: zs.append(f)
+        nz=zs
         for e in eqs:
             if e==0: continue
             if e.is_constant() or abs(sign(e,LO))==1: return []
-            fs=[f for f,_ in e.factor()[1] if abs(sign(f,LO))!=1]
+            fs=[f for f in factors(e) if abs(sign(f,LO))!=1 and f not in nz and -f not in nz and not noroot(f,LO)]
             if not fs: return []
             if len(fs)>1:
                 rest=[x for x in eqs if x is not e]; out=[]
-                for f in fs: out+=simplify(([f]+rest,sub,LO,co,nv))
+                for f in fs: out+=simplify(([f]+rest,sub,LO,co,nv,nz))
                 return out
             f=fs[0]
             if f not in new and -f not in new: new.append(f)
         eqs=new; keep=[]
+        if any(divmod(z,e)[1]==0 for z in nz for e in eqs): return []
         for c in co:
             s=sign(c,LO) if not c.is_constant() else (2 if int(c.leading_coefficient() if c!=0 else 0)>=0 else -1)
             if s==-1: return []
@@ -58,9 +91,10 @@ def simplify(st):
                 if dg[v]!=1: continue
                 rest=put(e,{v:ZERO}); cf=e-rest; q=cf-G[v]; s=1 if q==0 else -1 if cf+G[v]==0 else 0
                 if s and (best is None or len(rest.to_dict())<best[0]): best=(len(rest.to_dict()),v,rest*(-s))
-        if best is None: return [(eqs,sub,LO,co,nv)]
-        _,v,ex=best; eqs,sub,LO,co,nv=subst((eqs,sub,LO,co,nv),{v:ex},cons=[ex-LO[v]])
+        if best is None: return [(eqs,sub,LO,co,nv,nz)]
+        _,v,ex=best; eqs,sub,LO,co,nv,nz=subst((eqs,sub,LO,co,nv,nz),{v:ex},cons=[ex-LO[v]])
 def covered(st,S):
+    if ANY: return None
     eqs,sub=st[0],st[1]; m=dict(enumerate(sub))
     for k in P:
         if k in S: continue
@@ -78,8 +112,73 @@ def tri(st,mk,extra=()):
         if new: LO[nv]=1
         res.append((ex,LO,nv+new))
     return [mk(ex,LO,n2) for ex,LO,n2 in res]
+LINP=1.8    # priority of the linear-form sign split
+GCDP=1.5     # priority of the gcd move (tested 1.5, 2.2, 2.9: 21, 17, 17 of 100 hard cases)
+def gcdsplit(st,e,x,y):
+    "x*A+y*B=0 with x=g*p, y=g*q, gcd(p,q)=1:  p | B and q | A, so B=p*k, A=-q*k (k any integer). Coprimality itself is not kept."
+    nv=st[4]
+    if nv+3>=NV: return None
+    d=e.to_dict(); A=R.from_dict({tuple(m[i]-(i==x) for i in range(NV)):c for m,c in d.items() if m[x]})
+    B=R.from_dict({tuple(m[i]-(i==y) for i in range(NV)):c for m,c in d.items() if not m[x]})
+    g,p,q=G[nv],G[nv+1],G[nv+2]; m={x:g*p,y:g*q}; LO=dict(st[2]); LO.update({nv:1,nv+1:1,nv+2:1})
+    s=subst(([f for f in st[0] if f is not e],)+st[1:],m,LO,[g*p-st[2][x],g*q-st[2][y]],nv+3); A=put(A,m); B=put(B,m)
+    return tri(s,lambda k,L2,n2:([B-p*k,A+q*k]+s[0],s[1],L2,s[3],n2,s[5]))
+def noroot(f,LO):
+    "f irreducible in one variable: no integer root >= the bound"
+    v=vars_(f)
+    if len(v)!=1: return False
+    v=v[0]; d=f.degrees()[v]
+    if d>=2: return True
+    c1=int(put(f-put(f,{v:ZERO}),{v:ONE}).leading_coefficient()); c0=int(put(f,{v:ZERO}).leading_coefficient()) if put(f,{v:ZERO})!=0 else 0
+    return c0%c1!=0 or -c0//c1<LO[v]
+def upoly(p,w):
+    "polynomial in the single variable w -> fmpz_poly"
+    cs=[0]*(p.degrees()[w]+1)
+    for m,c in p.to_dict().items(): cs[m[w]]+=int(c)
+    return fmpz_poly(cs)
+def shifted_pos(p,W):
+    "all coefficients of p(W+u) > 0"
+    q=p(fmpz_poly([W,1])); return q!=0 and all(int(c)>0 for c in q.coeffs())
+QMAX=4000
+def squeeze_bound(e,v,w,lo):
+    "integer v,w with e(v,w)=0 (degree 2 in v): returns W0 with no solution for w>=W0, or None"
+    d=e.to_dict(); A=fmpz_poly([0]); B=fmpz_poly([0]); C=fmpz_poly([0])
+    for m,c in d.items():
+        t=fmpz_poly([0]*m[w]+[int(c)]); 
+        if m[v]==2: A+=t
+        elif m[v]==1: B+=t
+        else: C+=t
+    D=B*B-4*A*C
+    if D.degree()<1: return None
+    lc=int(D.coeffs()[-1])
+    if lc<0:
+        for W in (lo,)+tuple(lo<<k for k in range(1,22)):
+            if shifted_pos(-D,W): return W
+        return None
+    if D.degree()%2: return None
+    # N^2*D = Q^2 + R with deg R < deg Q: top half of the square root of D, by undetermined coefficients
+    import math
+    from fractions import Fraction as Fr
+    k=D.degree()//2; Dc=[int(c) for c in D.coeffs()]; N0=1
+    t=math.isqrt(lc)
+    if t*t!=lc: return None        # not a square leading coefficient: Pell-type, D can be a square infinitely often
+    Q=[Fr(0)]*(k+1); Q[k]=Fr(t)
+    for j in range(k-1,-1,-1):
+        s_=sum(Q[i]*Q[k+j-i] for i in range(j+1,k+1) if j<k+j-i<=k)
+        Q[j]=(Dc[k+j]-s_)/(2*Q[k])
+    den=1
+    for c in Q: den=den*c.denominator//math.gcd(den,c.denominator)
+    D=fmpz_poly(Dc); N0=N0*den*den; den2=den
+    Qz=fmpz_poly([int(c*den) for c in Q]); M=fmpz_poly([den*den])*D; Rz=M-Qz*Qz
+    if Rz==0 or Rz.degree()>=Qz.degree(): return None
+    if int(Qz.coeffs()[-1])<0: Qz=-Qz
+    for W in (lo,)+tuple(lo<<k for k in range(1,22)):
+        if not shifted_pos(Qz,W): continue
+        if shifted_pos(Rz,W) and shifted_pos(2*Qz+1-Rz,W): return W
+        if shifted_pos(-Rz,W) and shifted_pos(2*Qz-1+Rz,W): return W
+    return None
 def moves(st):
-    eqs,sub,LO,co,nv=st; out=[]; live=sorted({v for e in eqs for v in vars_(e)}); N=lambda v:R.gens() and ('abcd'[v] if v<4 else 't%d'%(v-4))
+    eqs,sub,LO,co,nv,nz=st; out=[]; live=sorted({v for e in (eqs or co) for v in vars_(e)}); N=lambda v:R.gens() and ('abcd'[v] if v<4 else 't%d'%(v-4))
     for e in eqs:
         for x in vars_(e):
             h=put(e,{x:ZERO})
@@ -94,6 +193,39 @@ def moves(st):
                         ex=r*(-s)+G[x]*k; return subst(st,{v:ex},LO2,[ex-LO[v]],n2)
                     t=tri(st,mk)
                     if t: out.append((3,'%s = %s mod %s'%(N(v),r*(-s),N(x)),t))
+    if QMAX:   # discriminant squeeze on an equation in two variables, quadratic in one of them
+        for e in eqs:
+            vs=vars_(e)
+            if len(vs)!=2: continue
+            for v,w in (vs,vs[::-1]):
+                if e.degrees()[v]!=2 or LO[w]<1: continue
+                try: W0=squeeze_bound(e,v,w,LO[w])
+                except Exception: W0=None
+                if W0 is not None and W0-LO[w]<=QMAX:
+                    out.append((0.5,'squeeze %s<%d'%(N(w),W0),[subst(st,{w:R.constant(t)}) for t in range(LO[w],W0)])); break
+    if LINP:   # sign split on a linear form Q that is the coefficient of some variable: Q=0 | Q=k | Q=-k (k>=1)
+        seen_q=[]
+        for e in eqs+co:
+            for v in vars_(e):
+                if e.degrees()[v]!=1: continue
+                Q=put(e-put(e,{v:ZERO}),{v:ONE})
+                if Q.total_degree()!=1 or len(Q)<2 or Q in seen_q or -Q in seen_q: continue
+                for u in vars_(Q):
+                    rest=put(Q,{u:ZERO}); sg=1 if Q-rest==G[u] else -1 if Q-rest==-G[u] else 0
+                    if not sg or LO[u]<1: continue
+                    seen_q.append(Q)
+                    def mk(k,LO2,n2,u=u,rest=rest,sg=sg):
+                        ex=(k-rest)*sg; return subst(st,{u:ex},LO2,[ex-LO[u]],n2)
+                    t=tri(st,mk)
+                    if t: out.append((LINP,'sign of %s'%Q,t))
+                    break
+    if GCDP: 
+        for e in eqs:
+            ms=list(e.to_dict()); vs=[v for v in vars_(e) if LO[v]>=1]
+            for x,y in itertools.combinations(vs,2):
+                if all(m[x] or m[y] for m in ms) and not all(m[x] for m in ms) and not all(m[y] for m in ms):
+                    t=gcdsplit(st,e,x,y)
+                    if t: out.append((GCDP,'gcd %s,%s'%(N(x),N(y)),t))
     for v in live:
         if LO[v]<=40:
             L2=dict(LO); L2[v]+=1; out.append((1 if v>=4 else 2.5,'%s=%d or more'%(N(v),LO[v]),[subst(st,{v:R.constant(LO[v])}),subst(st,{},L2)]))
@@ -114,9 +246,26 @@ def moves(st):
                     k=r.degrees()[w]; top=R.from_dict({tuple(0 if i==w else x for i,x in enumerate(m)):c for m,c in r.to_dict().items() if m[w]==k})
                     r=lc*r-top*G[w]**(k-1)*u
                 if r==0: continue
-                t=tri(st,lambda m,LO2,n2:([u*m+r]+eqs,sub,LO2,co,n2))
+                t=tri(st,lambda m,LO2,n2:([u*m+r]+eqs,sub,LO2,co,n2,nz))
                 if t: out.append((3.5,'(%s) | %s'%(u,r),t))
     out.sort(key=lambda m:m[0]); return out
+ANY=False
+def hits(k,x):
+    N=D=0
+    for m in range(16):
+        p=1
+        for i in range(4):
+            if m>>i&1: p*=x[i]
+        N+=CO[k][m]*p; D+=CO[k][m+16]*p
+    return D!=0 and N==24*D
+def point(st,S):
+    "no equation left: look for a point meeting the side conditions, checked exactly on the original formulas"
+    sub,LO=st[1],st[2]; vs=sorted({v for p in sub+st[3] for v in vars_(p)}); rng=random.Random(1)
+    for t in range(400):
+        val={v:LO[v]+(t if t<4 else rng.randrange(1<<rng.randrange(1,24))) for v in vs}
+        x=[int(put(p,{v:R.constant(c) for v,c in val.items()}).leading_coefficient()) if p!=0 else 0 for p in sub]
+        if min(x)>=1 and all(hits(k,x) for k in S): return x
+    return None
 def solve(st,S,budget,seen,log):
     "returns 'proved', 'open' or ('family',...)"
     if time.time()>solve.end: raise Out()
@@ -124,7 +273,10 @@ def solve(st,S,budget,seen,log):
     for s in simplify(st):
         k=covered(s,S)
         if k is not None: log.append('covered by %d %s: (%s)'%(k,nm[k],', '.join(map(str,s[1])))); continue
-        if not s[0]: return ('family','(%s) with %s'%(', '.join(map(str,s[1])),[str(c)+'>=0' for c in s[3]]))
+        if ANY and not s[0]:
+            w=point(s,S)
+            if w: return ('witness',' '.join(map(str,w)))
+        elif not s[0]: return ('family','(%s) with %s'%(', '.join(map(str,s[1])),[str(c)+'>=0' for c in s[3]]))
         todo.append(s)
     for s in todo:
         if budget<=0: return 'open'
@@ -134,7 +286,8 @@ def solve(st,S,budget,seen,log):
         for _,name,cases in moves(s):
             mark=len(log); log.append(name+' {'); r='proved'
             for c in cases:
-                r=solve(c,S,budget-1,seen,log)
+                try: r=solve(c,S,budget-1,seen,log)
+                except (OverflowError,MemoryError): r='open'      # FLINT cannot factor it: undecided, never proved
                 if r!='proved': break
             if r=='proved': log.append('}'); res=r; break
             del log[mark:]
@@ -142,20 +295,34 @@ def solve(st,S,budget,seen,log):
         if res!='proved': seen[key]=budget; return res
     return fin
 def run(job):
-    S,T=job; t0=time.time(); solve.end=t0+T; st=([F[k] for k in S],list(G[:4]),{0:1,1:601,2:601,3:601},[],4); r='open'; log=[]; B=0
+    S,T,lo=job; t0=time.time(); solve.end=t0+T; st=([F[k] for k in S],list(G[:4]),dict(enumerate(lo)),[],4,[DEN[k] for k in S]); r='open'; log=[]; B=0
     try:
         for B in range(1,12):
             log=[]; r=solve(st,set(S),B,{},log)
             if r!='open': break
-    except Out: r='open'
-    return S,r,B,time.time()-t0,log
+    except (Out,OverflowError,MemoryError): r='open'
+    return S,r,B,time.time()-t0,log,lo
 if __name__=='__main__':
-    from multiprocessing import Pool
-    import resource; mb=600<<20
-    J=[]
+    import os,multiprocessing,multiprocessing.connection
+    import resource; mb=(400 if len(sys.argv)>5 else 600)<<20; J=[]; ANY=len(sys.argv)>5 and sys.argv[5]=='any'; B0=int(sys.argv[6]) if len(sys.argv)>6 else 601
     for l in open(sys.argv[1]):
+        if ANY:
+            w=l.split(); only='abcdx'.find(w[2]) if len(w)>2 and B0>1 else -1      # third column a-d: only that slot
+            for s in ([only] if only>=0 else range(4 if B0>1 else 1)): J.append(([int(x) for x in l.split()[:2]],float(sys.argv[4]),tuple(1 if i==s else B0 for i in range(4))))
+            continue
         p=l.split('|'); ids=[int(x) for x in (p[1] if len(p)>1 and not re.match(r'\s*\d',p[0]) else p[0]).split()]
-        if ids: J.append((ids,float(sys.argv[4]) if len(sys.argv)>4 else 30))
-    with Pool(int(sys.argv[3]),initializer=lambda:resource.setrlimit(resource.RLIMIT_AS,(mb,mb))) as W, open(sys.argv[2],'w') as o:
-        for S,r,B,t,log in W.imap_unordered(run,J):
-            o.write('%s | %s | depth %d %.2fs | %s\n'%(r if isinstance(r,str) else r[0],' '.join(map(str,S)),B,t,' ; '.join(log) if r=='proved' else r[1] if isinstance(r,tuple) else '')); o.flush()
+        if ids: J.append((ids,float(sys.argv[4]) if len(sys.argv)>4 else 30,(1,601,601,601)))
+    def child(job,c):
+        resource.setrlimit(resource.RLIMIT_AS,(mb,mb)); os.dup2(os.open(os.devnull,os.O_WRONLY),2); c.send(run(job)); c.close()
+    # one process per job: FLINT aborts the process when memory runs out, which then only leaves this job open
+    J=J[::-1]; W={}; fork=multiprocessing.get_context('fork')
+    with open(sys.argv[2],'w') as o:
+        while J or W:
+            while J and len(W)<int(sys.argv[3]):
+                a,b=fork.Pipe(False); q=fork.Process(target=child,args=(J[-1],b)); q.start(); b.close(); W[a]=(q,J.pop())
+            for a in multiprocessing.connection.wait(list(W)):
+                q,(S,T,lo)=W.pop(a)
+                try: S,r,B,t,log,lo=a.recv()
+                except EOFError: r,B,t,log='open',-1,0,[]       # died: undecided
+                a.close(); q.join()
+                o.write('%s | %s |%s depth %d %.2fs | %s\n'%(r if isinstance(r,str) else r[0],' '.join(map(str,S)),' slot %s |'%('abcd'[lo.index(1)] if 1 in lo else 'x') if ANY else '',B,t,' ; '.join(log) if r=='proved' else r[1] if isinstance(r,tuple) else '')); o.flush()

@@ -1,0 +1,1284 @@
+proved | 11 647 | slot a | depth 1 0.00s | sign of -24*c + d { ; }
+proved | 11 647 | slot b | depth 1 0.00s | sign of -24*c + d { ; }
+proved | 11 647 | slot d | depth 1 0.00s | sign of -24*c + d { ; }
+proved | 11 647 | slot c | depth 1 0.00s | sign of -24*c + d { ; }
+proved | 1 345 | slot a | depth 1 0.00s | sign of b - c + 23 { ; }
+proved | 1 345 | slot b | depth 1 0.00s | sign of b - c + 23 { ; }
+proved | 1 403 | slot a | depth 1 0.00s | sign of b - d + 25 { ; }
+proved | 1 403 | slot c | depth 1 0.00s | sign of b - d + 25 { ; }
+proved | 1 345 | slot d | depth 1 0.01s | sign of b - c + 23 { ; }
+proved | 1 405 | slot b | depth 1 0.00s | sign of 24*b - d + 1 { ; }
+proved | 1 345 | slot c | depth 2 0.01s | sign of b - c + 23 { ; c | 47 { ; } ; }
+proved | 1 403 | slot b | depth 1 0.01s | sign of b - d + 25 { ; }
+proved | 1 405 | slot a | depth 1 0.01s | sign of 24*b - d + 1 { ; }
+proved | 1 405 | slot c | depth 1 0.00s | sign of 24*b - d + 1 { ; }
+proved | 1 405 | slot d | depth 1 0.00s | sign of 24*b - d + 1 { ; }
+proved | 1 403 | slot d | depth 2 0.01s | sign of b - d + 25 { ; d | 49 { ; } ; }
+proved | 11 683 | slot d | depth 1 0.01s | sign of b - c - 24 { ; }
+proved | 11 683 | slot a | depth 1 0.01s | sign of b - c - 24 { ; }
+proved | 11 685 | slot a | depth 1 0.01s | sign of b - 24*c { ; }
+proved | 11 683 | slot b | depth 1 0.01s | sign of b - c - 24 { ; }
+proved | 11 685 | slot b | depth 1 0.01s | sign of b - 24*c { ; }
+proved | 11 685 | slot c | depth 1 0.01s | sign of b - 24*c { ; }
+proved | 11 685 | slot d | depth 1 0.01s | sign of b - 24*c { ; }
+proved | 11 683 | slot c | depth 1 0.01s | sign of b - c - 24 { ; }
+proved | 11 348 | slot a | depth 2 0.03s | sign of -b + c + 24 { ; gap c,t0 { ; } ; }
+proved | 13 691 | slot a | depth 1 0.00s | sign of b - 24*c { ; }
+proved | 13 691 | slot b | depth 1 0.00s | sign of b - 24*c { ; }
+proved | 13 691 | slot c | depth 1 0.00s | sign of b - 24*c { ; }
+proved | 13 691 | slot d | depth 1 0.00s | sign of b - 24*c { ; }
+proved | 11 348 | slot d | depth 2 0.06s | sign of -b + c + 24 { ; gap c,t0 { ; } ; }
+proved | 15 197 | slot b | depth 3 0.36s | gap a,d { ; (24*b*t0 - 576*b - t0 + 24) | -24*b^2 + b { ; sign of t0 - 24 { ; } ; sign of -t0 + 24 { ; } ; } ; }
+proved | 11 690 | slot d | depth 3 0.71s | gcd a,d { ; t3 | 24 { ; t0=1 or more { ; } ; } ; }
+proved | 15 197 | slot c | depth 3 0.38s | gap a,d { ; (24*b*t0 - 576*b - t0 + 24) | -24*b^2 + b { ; sign of t0 - 24 { ; } ; sign of -t0 + 24 { ; } ; } ; }
+proved | 157 469 | slot a | depth 1 0.01s | sign of -24*b + c { ; }
+proved | 11 690 | slot c | depth 3 0.81s | gcd a,d { ; t3 | 24 { ; t0=1 or more { ; } ; } ; }
+proved | 157 469 | slot b | depth 1 0.01s | sign of -24*b + c { ; }
+proved | 157 469 | slot c | depth 1 0.00s | sign of -24*b + c { ; }
+proved | 157 469 | slot d | depth 1 0.00s | sign of -24*b + c { ; }
+proved | 157 247 | slot a | depth 1 0.01s | sign of -24*a + c { ; }
+proved | 157 247 | slot b | depth 1 0.01s | sign of -24*a + c { ; }
+proved | 157 247 | slot d | depth 1 0.00s | sign of -24*a + c { ; }
+proved | 157 247 | slot c | depth 1 0.01s | sign of -24*a + c { ; }
+proved | 157 485 | slot a | depth 1 0.00s | sign of a - b - 24 { ; }
+proved | 157 485 | slot b | depth 1 0.01s | sign of a - b - 24 { ; }
+proved | 157 485 | slot c | depth 1 0.01s | sign of a - b - 24 { ; }
+proved | 157 485 | slot d | depth 1 0.00s | sign of a - b - 24 { ; }
+proved | 11 348 | slot b | depth 3 0.90s | gap b,c { ; sign of -t0 + 24 { ; gap c,t1 { ; } ; } ; }
+proved | 157 245 | slot b | depth 2 0.03s | sign of -a + c - 24 { ; gap c,t0 { ; } ; }
+proved | 157 245 | slot a | depth 2 0.05s | sign of -a + c - 24 { ; gap c,t0 { ; } ; }
+proved | 15 197 | slot d | depth 3 0.19s | gap a,d { ; (24*b*t0 - 576*b - t0 + 24) | -24*b^2 + b { ; sign of t0 - 24 { ; } ; sign of -t0 + 24 { ; } ; } ; }
+proved | 164 485 | slot b | depth 2 0.04s | sign of a - b - 24 { ; (-b*t0 - t0^2 - 1) | t0^2 + 1 { ; } ; }
+proved | 157 245 | slot d | depth 2 0.06s | sign of -a + c - 24 { ; gap c,t0 { ; } ; }
+proved | 157 245 | slot c | depth 2 0.07s | gap a,c { ; sign of t0 - 24 { ; } ; }
+proved | 164 485 | slot a | depth 2 0.08s | sign of a - b - 24 { ; (-b*t0 - t0^2 - 1) | t0^2 + 1 { ; } ; }
+open | 11 348 | slot c | depth 3 1.00s | 
+open | 11 690 | slot a | depth 3 1.00s | 
+open | 11 690 | slot b | depth 3 1.00s | 
+proved | 164 485 | slot c | depth 2 0.04s | sign of a - b - 24 { ; (-b*t0 - t0^2 - 1) | t0^2 + 1 { ; } ; }
+proved | 164 485 | slot d | depth 2 0.08s | sign of a - b - 24 { ; (-b*t0 - t0^2 - 1) | t0^2 + 1 { ; } ; }
+open | 15 197 | slot a | depth 4 1.00s | 
+proved | 165 1147 | slot a | depth 3 0.27s | sign of -b + c { ; (-24*a*t0 - 576*t0 - 24) | 24*a^2 + 576*a + 576 { ; (-a*t1 - 24*t1) | t1^2 - 24*t1 { ; } ; } ; }
+proved | 165 1106 | slot c | depth 3 0.30s | sign of -b + c { ; gcd a,c { ; t3 | 24 { ; } ; } ; }
+proved | 165 1106 | slot d | depth 3 0.30s | sign of -b + c { ; gcd a,c { ; t3 | 24 { ; } ; } ; }
+proved | 165 1147 | slot b | depth 3 0.35s | sign of -b + c { ; (-24*a*t0 - 576*t0 - 24) | 24*a^2 + 576*a + 576 { ; (-a*t1 - 24*t1) | t1^2 - 24*t1 { ; } ; } ; }
+proved | 165 1106 | slot b | depth 3 0.42s | sign of -b + c { ; gcd a,c { ; t3 | 24 { ; } ; } ; }
+proved | 165 1147 | slot d | depth 3 0.37s | sign of -b + c { ; (-24*a*t0 - 576*t0 - 24) | 24*a^2 + 576*a + 576 { ; (-a*t1 - 24*t1) | t1^2 - 24*t1 { ; } ; } ; }
+proved | 165 707 | slot b | depth 2 0.04s | sign of a - c - 24 { ; (-c*t0 - t0^2 - 48*t0 - 1) | t0^2 + 48*t0 + 1 { ; } ; }
+proved | 165 707 | slot a | depth 2 0.07s | sign of a - c - 24 { ; (-c*t0 - t0^2 - 48*t0 - 1) | t0^2 + 48*t0 + 1 { ; } ; }
+proved | 165 707 | slot c | depth 2 0.04s | sign of a - c - 24 { ; (-c*t0 - t0^2 - 48*t0 - 1) | t0^2 + 48*t0 + 1 { ; } ; }
+proved | 165 1106 | slot a | depth 3 0.58s | sign of -b + c { ; gcd a,c { ; t3 | 24 { ; } ; } ; }
+proved | 165 1147 | slot c | depth 3 0.52s | sign of -b + c { ; (-24*a*t0 - 576*t0 - 24) | 24*a^2 + 576*a + 576 { ; (-a*t1 - 24*t1) | t1^2 - 24*t1 { ; } ; } ; }
+proved | 165 485 | slot a | depth 2 0.04s | sign of a - b - 24 { ; (-b*t0 - t0^2 - 48*t0 + 1) | -t0^2 - 48*t0 + 1 { ; } ; }
+proved | 165 707 | slot d | depth 2 0.08s | sign of a - c - 24 { ; (-c*t0 - t0^2 - 48*t0 - 1) | t0^2 + 48*t0 + 1 { ; } ; }
+proved | 165 1107 | slot b | depth 3 0.27s | sign of -b + c { ; gcd a,c { ; t1 | 1 { ; } ; t3 | 24 { ; } ; } ; }
+proved | 165 898 | slot b | depth 2 0.02s | sign of -a - 24 { ; t0 | 24 { ; } ; }
+proved | 165 898 | slot a | depth 2 0.03s | sign of -a - 24 { ; t0 | 24 { ; } ; }
+proved | 165 485 | slot d | depth 2 0.04s | sign of a - b - 24 { ; (-b*t0 - t0^2 - 48*t0 + 1) | -t0^2 - 48*t0 + 1 { ; } ; }
+proved | 165 898 | slot c | depth 2 0.02s | sign of -a - 24 { ; t0 | 24 { ; } ; }
+proved | 165 485 | slot b | depth 2 0.08s | sign of a - b - 24 { ; (-b*t0 - t0^2 - 48*t0 + 1) | -t0^2 - 48*t0 + 1 { ; } ; }
+proved | 165 485 | slot c | depth 2 0.08s | sign of a - b - 24 { ; (-b*t0 - t0^2 - 48*t0 + 1) | -t0^2 - 48*t0 + 1 { ; } ; }
+proved | 165 1107 | slot a | depth 3 0.37s | sign of -b + c { ; gcd a,c { ; t1 | 1 { ; } ; t3 | 24 { ; } ; } ; }
+proved | 165 898 | slot d | depth 2 0.03s | sign of -a - 24 { ; t0 | 24 { ; } ; }
+proved | 166 199 | slot a | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 166 199 | slot b | depth 1 0.02s | sign of -24*a + d { ; }
+proved | 166 199 | slot c | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 166 419 | slot a | depth 1 0.01s | sign of -b + d - 24 { ; }
+proved | 166 419 | slot b | depth 1 0.01s | sign of -b + d - 24 { ; }
+proved | 166 199 | slot d | depth 1 0.02s | sign of -24*a + d { ; }
+proved | 166 419 | slot c | depth 1 0.01s | sign of -b + d - 24 { ; }
+proved | 173 469 | slot a | depth 1 0.01s | sign of -24*b + c - 1 { ; }
+proved | 173 469 | slot b | depth 1 0.01s | sign of -24*b + c - 1 { ; }
+proved | 173 469 | slot c | depth 1 0.01s | sign of -24*b + c - 1 { ; }
+proved | 165 1107 | slot d | depth 3 0.37s | sign of -b + c { ; gcd a,c { ; t1 | 1 { ; } ; t3 | 24 { ; } ; } ; }
+proved | 173 469 | slot d | depth 1 0.01s | sign of -24*b + c - 1 { ; }
+proved | 166 419 | slot d | depth 2 0.07s | gap b,d { ; sign of t0 - 24 { ; } ; }
+proved | 165 1165 | slot a | depth 3 0.36s | sign of -b + c { ; (-24*a*t0 - 576*t0 + 24) | -24*a^2 - 576*a + 576 { ; (-a*t1 - 24*t1) | -t1^2 + 24*t1 { ; } ; } ; }
+proved | 165 1107 | slot c | depth 3 0.72s | sign of -b + c { ; gcd a,c { ; t1 | 1 { ; } ; t3 | 24 { ; } ; } ; }
+proved | 180 199 | slot a | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 165 1165 | slot b | depth 3 0.42s | sign of -b + c { ; (-24*a*t0 - 576*t0 + 24) | -24*a^2 - 576*a + 576 { ; (-a*t1 - 24*t1) | -t1^2 + 24*t1 { ; } ; } ; }
+proved | 180 199 | slot b | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 180 199 | slot d | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 180 199 | slot c | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 180 421 | slot a | depth 1 0.01s | sign of -24*b + d { ; }
+proved | 180 421 | slot b | depth 1 0.01s | sign of -24*b + d { ; }
+proved | 180 421 | slot c | depth 1 0.01s | sign of -24*b + d { ; }
+proved | 180 421 | slot d | depth 1 0.01s | sign of -24*b + d { ; }
+proved | 165 1165 | slot c | depth 3 0.44s | sign of -b + c { ; (-24*a*t0 - 576*t0 + 24) | -24*a^2 - 576*a + 576 { ; (-a*t1 - 24*t1) | -t1^2 + 24*t1 { ; } ; } ; }
+proved | 181 1021 | slot a | depth 1 0.01s | sign of -a + d - 24 { ; }
+proved | 175 485 | slot a | depth 3 0.35s | gap a,b { ; (c*t0 - 24*c + 24*t0 - 576) | -c^2 - 24*c { ; sign of t0 - 24 { ; } ; sign of -t0 + 24 { ; } ; } ; }
+proved | 181 1021 | slot c | depth 1 0.01s | sign of -a + d - 24 { ; }
+proved | 181 1054 | slot a | depth 1 0.00s | sign of -a + d - 24 { ; }
+proved | 181 1054 | slot b | depth 1 0.00s | sign of -a + d - 24 { ; }
+proved | 181 1054 | slot d | depth 1 0.00s | sign of -a + d - 24 { ; }
+proved | 181 1054 | slot c | depth 1 0.01s | sign of -a + d - 24 { ; }
+proved | 181 1057 | slot a | depth 1 0.00s | sign of -a + d - 24 { ; }
+proved | 181 1057 | slot b | depth 1 0.00s | sign of -a + d - 24 { ; }
+proved | 181 1057 | slot c | depth 1 0.00s | sign of -a + d - 24 { ; }
+proved | 181 1057 | slot d | depth 1 0.00s | sign of -a + d - 24 { ; }
+proved | 181 1070 | slot b | depth 1 0.00s | sign of -a + d - 24 { ; }
+proved | 181 1070 | slot a | depth 1 0.01s | sign of -a + d - 24 { ; }
+proved | 181 1070 | slot c | depth 1 0.00s | sign of -a + d - 24 { ; }
+proved | 181 1070 | slot d | depth 1 0.01s | sign of -a + d - 24 { ; }
+proved | 181 1021 | slot b | depth 2 0.07s | gap a,d { ; sign of t0 - 24 { ; } ; }
+proved | 181 1072 | slot a | depth 2 0.02s | gap a,d { ; sign of t0 - 24 { ; } ; }
+proved | 181 1072 | slot c | depth 2 0.02s | gap a,d { ; sign of t0 - 24 { ; } ; }
+proved | 181 1100 | slot a | depth 1 0.00s | sign of -a + d - 24 { ; }
+proved | 181 1072 | slot b | depth 2 0.04s | gap a,d { ; sign of t0 - 24 { ; } ; }
+proved | 181 1072 | slot d | depth 2 0.02s | gap a,d { ; sign of t0 - 24 { ; } ; }
+proved | 181 1100 | slot b | depth 1 0.00s | sign of -a + d - 24 { ; }
+proved | 181 1100 | slot c | depth 1 0.00s | sign of -a + d - 24 { ; }
+proved | 181 1100 | slot d | depth 2 0.01s | sign of -a + d - 24 { ; t0=1 or more { ; } ; }
+proved | 181 1021 | slot d | depth 2 0.12s | gap a,d { ; sign of t0 - 24 { ; } ; }
+proved | 175 485 | slot d | depth 3 0.39s | gap a,b { ; (c*t0 - 24*c + 24*t0 - 576) | -c^2 - 24*c { ; sign of t0 - 24 { ; } ; sign of -t0 + 24 { ; } ; } ; }
+proved | 181 1121 | slot a | depth 1 0.01s | sign of -a + d - 24 { ; }
+proved | 181 1121 | slot b | depth 1 0.01s | sign of -a + d - 24 { ; }
+proved | 181 1121 | slot c | depth 1 0.01s | sign of -a + d - 24 { ; }
+proved | 181 1121 | slot d | depth 1 0.01s | sign of -a + d - 24 { ; }
+proved | 181 1146 | slot a | depth 1 0.01s | sign of -a + d - 24 { ; }
+proved | 181 1146 | slot b | depth 1 0.01s | sign of -a + d - 24 { ; }
+proved | 181 1146 | slot c | depth 1 0.01s | sign of -a + d - 24 { ; }
+proved | 181 1102 | slot c | depth 3 0.24s | gap a,d { ; (24*c*t0 - 576*c + 24*t0 - 576) | -24*c^2 - 24*c { ; sign of t0 - 24 { ; } ; sign of -t0 + 24 { ; } ; } ; }
+proved | 181 1102 | slot b | depth 3 0.26s | gap a,d { ; (24*c*t0 - 576*c + 24*t0 - 576) | -24*c^2 - 24*c { ; sign of t0 - 24 { ; } ; sign of -t0 + 24 { ; } ; } ; }
+proved | 181 1148 | slot a | depth 1 0.01s | sign of -a + d - 24 { ; }
+proved | 181 1148 | slot b | depth 1 0.01s | sign of -a + d - 24 { ; }
+proved | 181 1146 | slot d | depth 2 0.02s | sign of -a + d - 24 { ; t0=1 or more { ; } ; }
+proved | 175 485 | slot c | depth 3 0.68s | gap a,b { ; (c*t0 - 24*c + 24*t0 - 576) | -c^2 - 24*c { ; sign of t0 - 24 { ; } ; sign of -t0 + 24 { ; } ; } ; }
+proved | 181 1148 | slot c | depth 1 0.01s | sign of -a + d - 24 { ; }
+proved | 181 1102 | slot d | depth 3 0.26s | gap a,d { ; (24*c*t0 - 576*c + 24*t0 - 576) | -24*c^2 - 24*c { ; sign of t0 - 24 { ; } ; sign of -t0 + 24 { ; } ; } ; }
+proved | 165 1165 | slot d | depth 3 0.83s | sign of -b + c { ; (-24*a*t0 - 576*t0 + 24) | -24*a^2 - 576*a + 576 { ; (-a*t1 - 24*t1) | -t1^2 + 24*t1 { ; } ; } ; }
+proved | 181 1102 | slot a | depth 3 0.33s | gap a,d { ; (24*c*t0 - 576*c + 24*t0 - 576) | -24*c^2 - 24*c { ; sign of t0 - 24 { ; } ; sign of -t0 + 24 { ; } ; } ; }
+proved | 181 1148 | slot d | depth 2 0.09s | sign of -a + d - 24 { ; gcd b,d { ; } ; }
+proved | 181 1166 | slot b | depth 2 0.06s | gap a,d { ; sign of t0 - 24 { ; } ; }
+proved | 181 1166 | slot c | depth 2 0.06s | gap a,d { ; sign of t0 - 24 { ; } ; }
+proved | 181 198 | slot a | depth 2 0.02s | gap a,d { ; sign of t0 - 24 { ; } ; }
+proved | 181 1166 | slot d | depth 2 0.06s | gap a,d { ; sign of t0 - 24 { ; } ; }
+proved | 181 198 | slot b | depth 2 0.02s | gap a,d { ; sign of t0 - 24 { ; } ; }
+proved | 181 198 | slot c | depth 2 0.02s | gap a,d { ; sign of t0 - 24 { ; } ; }
+proved | 181 1106 | slot d | depth 3 0.20s | sign of -a + d - 24 { ; (-24*b*t0 - 24) | 24*b^2 - 13824*b + 576 { ; t1 = 24 mod b { ; } ; } ; }
+proved | 181 198 | slot d | depth 2 0.02s | gap a,d { ; sign of t0 - 24 { ; } ; }
+open | 175 485 | slot b | depth 4 1.00s | 
+proved | 181 1106 | slot a | depth 3 0.28s | sign of -a + d - 24 { ; (-24*b*t0 - 24) | 24*b^2 - 13824*b + 576 { ; t1 = 24 mod b { ; } ; } ; }
+proved | 181 1106 | slot c | depth 3 0.29s | sign of -a + d - 24 { ; (-24*b*t0 - 24) | 24*b^2 - 13824*b + 576 { ; t1 = 24 mod b { ; } ; } ; }
+proved | 181 246 | slot a | depth 2 0.05s | gap a,d { ; sign of t0 - 24 { ; } ; }
+proved | 181 246 | slot b | depth 2 0.10s | gap a,d { ; sign of t0 - 24 { ; } ; }
+proved | 181 246 | slot c | depth 2 0.06s | gap a,d { ; sign of t0 - 24 { ; } ; }
+proved | 181 468 | slot a | depth 1 0.01s | sign of -a + d - 24 { ; }
+proved | 181 246 | slot d | depth 2 0.06s | gap a,d { ; sign of t0 - 24 { ; } ; }
+proved | 181 468 | slot c | depth 1 0.01s | sign of -a + d - 24 { ; }
+proved | 181 468 | slot d | depth 1 0.01s | sign of -a + d - 24 { ; }
+proved | 181 1107 | slot d | depth 3 0.24s | sign of -a + d - 24 { ; (-24*b*t0 + 24) | -24*b^2 + 13824*b + 576 { ; t1 = 24 mod b { ; } ; } ; }
+proved | 181 647 | slot b | depth 2 0.05s | sign of -24*c + d { ; c = 0 mod a { ; } ; }
+proved | 181 647 | slot c | depth 2 0.07s | sign of -24*c + d { ; c = 0 mod a { ; } ; }
+proved | 181 647 | slot d | depth 2 0.09s | sign of -24*c + d { ; c = 0 mod a { ; } ; }
+proved | 181 711 | slot a | depth 1 0.00s | sign of -a + d - 24 { ; }
+proved | 181 711 | slot b | depth 1 0.00s | sign of -a + d - 24 { ; }
+proved | 181 711 | slot c | depth 1 0.00s | sign of -a + d - 24 { ; }
+proved | 181 711 | slot d | depth 1 0.01s | sign of -a + d - 24 { ; }
+proved | 181 735 | slot a | depth 1 0.01s | sign of -a + d - 24 { ; }
+proved | 181 735 | slot b | depth 1 0.00s | sign of -a + d - 24 { ; }
+proved | 181 735 | slot c | depth 1 0.00s | sign of -a + d - 24 { ; }
+proved | 181 735 | slot d | depth 1 0.00s | sign of -a + d - 24 { ; }
+proved | 181 744 | slot a | depth 1 0.01s | sign of -a + d - 24 { ; }
+proved | 181 1107 | slot a | depth 3 0.63s | sign of -a + d - 24 { ; (-24*b*t0 + 24) | -24*b^2 + 13824*b + 576 { ; t1 = 24 mod b { ; } ; } ; }
+proved | 181 744 | slot c | depth 1 0.01s | sign of -a + d - 24 { ; }
+proved | 181 1107 | slot c | depth 3 0.64s | sign of -a + d - 24 { ; (-24*b*t0 + 24) | -24*b^2 + 13824*b + 576 { ; t1 = 24 mod b { ; } ; } ; }
+proved | 181 753 | slot a | depth 1 0.01s | sign of -a + d - 24 { ; }
+proved | 181 753 | slot b | depth 1 0.01s | sign of -a + d - 24 { ; }
+proved | 181 753 | slot c | depth 1 0.01s | sign of -a + d - 24 { ; }
+proved | 181 744 | slot b | depth 2 0.10s | gap a,d { ; sign of t0 - 24 { ; } ; }
+proved | 181 753 | slot d | depth 2 0.03s | sign of -a + d - 24 { ; t0=1 or more { ; } ; }
+proved | 181 795 | slot a | depth 1 0.01s | sign of -a + d - 24 { ; }
+proved | 181 795 | slot c | depth 1 0.01s | sign of -a + d - 24 { ; }
+proved | 181 795 | slot b | depth 1 0.01s | sign of -a + d - 24 { ; }
+proved | 181 744 | slot d | depth 2 0.09s | gap a,d { ; sign of t0 - 24 { ; } ; }
+proved | 181 821 | slot a | depth 1 0.01s | sign of -a + d - 24 { ; }
+proved | 181 821 | slot b | depth 1 0.01s | sign of -a + d - 24 { ; }
+proved | 181 821 | slot c | depth 1 0.01s | sign of -a + d - 24 { ; }
+proved | 181 795 | slot d | depth 2 0.03s | gap a,d { ; sign of t0 - 24 { ; } ; }
+proved | 181 885 | slot a | depth 1 0.01s | sign of -a + d - 24 { ; }
+proved | 181 885 | slot b | depth 1 0.01s | sign of -a + d - 24 { ; }
+proved | 181 885 | slot c | depth 1 0.01s | sign of -a + d - 24 { ; }
+proved | 181 821 | slot d | depth 2 0.03s | sign of -a + d - 24 { ; t0=1 or more { ; } ; }
+proved | 181 984 | slot a | depth 1 0.00s | sign of a - d + 25 { ; }
+proved | 181 984 | slot c | depth 1 0.00s | sign of a - d + 25 { ; }
+open | 181 1106 | slot b | depth 4 1.00s | 
+proved | 181 984 | slot d | depth 2 0.02s | sign of a - d + 25 { ; d | 25 { ; } ; }
+open | 181 1166 | slot a | depth 3 1.00s | 
+proved | 181 984 | slot b | depth 2 0.08s | gap a,d { ; sign of t0 - 25 { ; } ; }
+proved | 181 885 | slot d | depth 2 0.09s | gap a,d { ; sign of t0 - 24 { ; } ; }
+proved | 181 881 | slot a | depth 2 0.08s | gap a,d { ; sign of t0 - 24 { ; } ; }
+proved | 181 881 | slot b | depth 2 0.08s | gap a,d { ; sign of t0 - 24 { ; } ; }
+proved | 181 881 | slot c | depth 2 0.14s | gap a,d { ; sign of t0 - 24 { ; } ; }
+proved | 181 881 | slot d | depth 2 0.12s | gap a,d { ; sign of t0 - 24 { ; } ; }
+proved | 183 1021 | slot a | depth 1 0.01s | sign of -24*a + d { ; }
+open | 181 1107 | slot b | depth 4 1.01s | 
+proved | 183 1021 | slot b | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 1021 | slot c | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 1046 | slot a | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 1021 | slot d | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 1046 | slot c | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 1046 | slot d | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 1046 | slot b | depth 2 0.02s | sign of -24*a + d { ; (25*a*t0 + t0^2 - 1) | -600 { ; } ; }
+proved | 183 1054 | slot a | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 1054 | slot b | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 1054 | slot c | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 1054 | slot d | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 1057 | slot a | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 1057 | slot b | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 1057 | slot c | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 1057 | slot d | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 1070 | slot a | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 1070 | slot b | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 1070 | slot c | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 1070 | slot d | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 1071 | slot a | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 1071 | slot b | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 1071 | slot d | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 1071 | slot c | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 1072 | slot a | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 1072 | slot b | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 1072 | slot c | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 1100 | slot a | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 1072 | slot d | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 1100 | slot b | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 1100 | slot c | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 1100 | slot d | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 1092 | slot b | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 1092 | slot a | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 1092 | slot c | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 1121 | slot a | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 1092 | slot d | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 1121 | slot b | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 1121 | slot c | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 1121 | slot d | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 1146 | slot b | depth 1 0.00s | sign of -24*a + d { ; }
+open | 181 468 | slot b | depth 3 1.00s | 
+proved | 183 1146 | slot a | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 1146 | slot c | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 182 703 | slot c | depth 3 0.31s | gap b,c { ; a | 24 { ; } ; sign of a - 24*c { ; } ; gcd a,b { ; t2 | 24 { ; } ; } ; }
+proved | 183 1148 | slot a | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 1146 | slot d | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 1148 | slot b | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 1148 | slot c | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 1157 | slot a | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 1148 | slot d | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 1157 | slot b | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 1157 | slot c | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 1161 | slot a | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 1157 | slot d | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 1161 | slot b | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 1161 | slot c | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 1161 | slot d | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 1166 | slot b | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 1166 | slot d | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 1166 | slot c | depth 1 0.01s | sign of -24*a + d { ; }
+open | 181 647 | slot a | depth 3 1.00s | 
+proved | 182 703 | slot b | depth 3 0.40s | gap b,c { ; a | 24 { ; } ; sign of a - 24*c { ; } ; gcd a,b { ; t2 | 24 { ; } ; } ; }
+proved | 182 703 | slot a | depth 3 0.42s | gap b,c { ; a | 24 { ; } ; sign of a - 24*c { ; } ; gcd a,b { ; t2 | 24 { ; } ; } ; }
+proved | 183 735 | slot a | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 735 | slot b | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 735 | slot c | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 735 | slot d | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 744 | slot a | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 744 | slot b | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 744 | slot c | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 744 | slot d | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 182 703 | slot d | depth 3 0.75s | gap b,c { ; a | 24 { ; } ; sign of a - 24*c { ; } ; gcd a,b { ; t2 | 24 { ; } ; } ; }
+proved | 183 1147 | slot a | depth 3 0.52s | gap a,b { ; d | 24 { ; } ; gcd b,d { ; t3 | 24 { ; } ; } ; sign of -24*a + d { ; } ; }
+proved | 183 1147 | slot b | depth 3 0.52s | gap a,b { ; d | 24 { ; } ; gcd b,d { ; t3 | 24 { ; } ; } ; sign of -24*a + d { ; } ; }
+proved | 183 759 | slot a | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 1106 | slot b | depth 3 0.46s | sign of -24*a + d { ; gcd a,b { ; t3 | 24 { ; } ; } ; }
+proved | 183 759 | slot b | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 759 | slot c | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 759 | slot d | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 753 | slot b | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 753 | slot a | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 753 | slot c | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 753 | slot d | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 821 | slot a | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 821 | slot b | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 821 | slot c | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 784 | slot a | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 821 | slot d | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 784 | slot b | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 784 | slot c | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 784 | slot d | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 825 | slot a | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 825 | slot b | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 825 | slot c | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 825 | slot d | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 823 | slot a | depth 2 0.01s | sign of -24*a + d { ; t0 | 24 { ; } ; }
+proved | 183 823 | slot b | depth 2 0.01s | sign of -24*a + d { ; t0 | 24 { ; } ; }
+proved | 183 823 | slot c | depth 2 0.00s | sign of -24*a + d { ; t0 | 24 { ; } ; }
+proved | 183 823 | slot d | depth 2 0.01s | sign of -24*a + d { ; t0 | 24 { ; } ; }
+proved | 183 881 | slot a | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 881 | slot b | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 881 | slot c | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 881 | slot d | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 977 | slot a | depth 1 0.00s | sign of 24*a - d + 1 { ; }
+proved | 183 977 | slot b | depth 1 0.00s | sign of 24*a - d + 1 { ; }
+proved | 183 977 | slot c | depth 1 0.00s | sign of 24*a - d + 1 { ; }
+proved | 183 977 | slot d | depth 1 0.00s | sign of 24*a - d + 1 { ; }
+proved | 183 1106 | slot a | depth 3 0.59s | sign of -24*a + d { ; gcd a,b { ; t3 | 24 { ; } ; } ; }
+proved | 183 984 | slot a | depth 1 0.00s | sign of 24*a - d + 1 { ; }
+proved | 183 984 | slot b | depth 1 0.00s | sign of 24*a - d + 1 { ; }
+proved | 183 984 | slot c | depth 1 0.00s | sign of 24*a - d + 1 { ; }
+proved | 183 984 | slot d | depth 1 0.00s | sign of 24*a - d + 1 { ; }
+proved | 183 985 | slot a | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 985 | slot b | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 985 | slot c | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 985 | slot d | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 986 | slot a | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 986 | slot b | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 986 | slot c | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 986 | slot d | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 987 | slot b | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 987 | slot a | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 987 | slot c | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 987 | slot d | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 21 245 | slot a | depth 1 0.01s | sign of a - c + 25 { ; }
+proved | 21 245 | slot b | depth 1 0.01s | sign of a - c + 25 { ; }
+proved | 21 245 | slot c | depth 1 0.01s | sign of a - c + 25 { ; }
+proved | 21 245 | slot d | depth 1 0.01s | sign of a - c + 25 { ; }
+proved | 21 247 | slot a | depth 1 0.01s | sign of 24*a - c + 1 { ; }
+proved | 21 247 | slot b | depth 1 0.01s | sign of 24*a - c + 1 { ; }
+proved | 21 247 | slot c | depth 1 0.01s | sign of 24*a - c + 1 { ; }
+proved | 21 247 | slot d | depth 1 0.01s | sign of 24*a - c + 1 { ; }
+proved | 21 81 | slot a | depth 1 0.01s | sign of a - b + 23 { ; }
+proved | 21 81 | slot b | depth 1 0.01s | sign of a - b + 23 { ; }
+proved | 21 81 | slot c | depth 1 0.01s | sign of a - b + 23 { ; }
+proved | 21 81 | slot d | depth 1 0.01s | sign of a - b + 23 { ; }
+proved | 21 83 | slot a | depth 1 0.01s | sign of 24*a - b - 1 { ; }
+proved | 21 83 | slot b | depth 1 0.01s | sign of 24*a - b - 1 { ; }
+proved | 21 83 | slot c | depth 1 0.01s | sign of 24*a - b - 1 { ; }
+proved | 21 83 | slot d | depth 1 0.01s | sign of 24*a - b - 1 { ; }
+proved | 23 247 | slot a | depth 1 0.01s | sign of 24*a - c + 1 { ; }
+proved | 23 247 | slot b | depth 1 0.00s | sign of 24*a - c + 1 { ; }
+proved | 23 247 | slot c | depth 1 0.00s | sign of 24*a - c + 1 { ; }
+proved | 23 247 | slot d | depth 1 0.01s | sign of 24*a - c + 1 { ; }
+proved | 23 313 | slot a | depth 1 0.00s | sign of a - 24*b + 1 { ; }
+proved | 23 313 | slot b | depth 1 0.00s | sign of a - 24*b + 1 { ; }
+proved | 23 313 | slot c | depth 1 0.00s | sign of a - 24*b + 1 { ; }
+proved | 23 366 | slot a | depth 1 0.00s | sign of 24*b - c { ; }
+proved | 23 366 | slot b | depth 1 0.00s | sign of 24*b - c { ; }
+proved | 23 366 | slot c | depth 1 0.00s | sign of 24*b - c { ; }
+proved | 23 366 | slot d | depth 1 0.00s | sign of 24*b - c { ; }
+proved | 23 469 | slot a | depth 1 0.00s | sign of -24*b + c { ; }
+proved | 23 469 | slot b | depth 1 0.01s | sign of -24*b + c { ; }
+proved | 23 469 | slot c | depth 1 0.00s | sign of -24*b + c { ; }
+proved | 23 469 | slot d | depth 1 0.00s | sign of -24*b + c { ; }
+proved | 23 83 | slot a | depth 1 0.01s | sign of 24*a - b - 1 { ; }
+proved | 23 83 | slot b | depth 1 0.00s | sign of 24*a - b - 1 { ; }
+proved | 23 83 | slot c | depth 1 0.01s | sign of 24*a - b - 1 { ; }
+proved | 23 487 | slot a | depth 1 0.00s | sign of a - 24*b - 1 { ; }
+proved | 23 83 | slot d | depth 1 0.01s | sign of 24*a - b - 1 { ; }
+proved | 23 487 | slot c | depth 1 0.00s | sign of a - 24*b - 1 { ; }
+proved | 23 487 | slot b | depth 1 0.01s | sign of a - 24*b - 1 { ; }
+proved | 23 487 | slot d | depth 1 0.00s | sign of a - 24*b - 1 { ; }
+proved | 183 1147 | slot d | depth 3 0.83s | gap a,b { ; d | 24 { ; } ; gcd b,d { ; t3 | 24 { ; } ; } ; sign of -24*a + d { ; } ; }
+proved | 23 868 | slot b | depth 3 0.12s | gcd a,d { ; t2 | 24 { ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; } ; }
+proved | 23 868 | slot a | depth 3 0.14s | gcd a,d { ; t2 | 24 { ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; } ; }
+open | 183 1166 | slot a | depth 4 1.00s | 
+proved | 25 685 | slot a | depth 2 0.03s | gap a,c { ; c | 24 { ; } ; sign of b - 24*c { ; } ; a = -24 mod b { ; } ; }
+open | 183 1147 | slot c | depth 3 1.00s | 
+proved | 183 1106 | slot d | depth 3 0.49s | sign of -24*a + d { ; gcd a,b { ; t3 | 24 { ; } ; } ; }
+proved | 25 963 | slot a | depth 2 0.03s | gap a,d { ; d | 24 { ; } ; sign of b - 24*d { ; } ; a = -24 mod b { ; } ; }
+proved | 25 685 | slot d | depth 2 0.05s | gap a,c { ; c | 24 { ; } ; sign of b - 24*c { ; } ; a = -24 mod b { ; } ; }
+proved | 23 868 | slot d | depth 3 0.12s | gcd a,d { ; t2 | 24 { ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; } ; }
+proved | 23 868 | slot c | depth 3 0.25s | gcd a,d { ; t2 | 24 { ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; } ; }
+proved | 25 963 | slot d | depth 2 0.03s | gap a,d { ; d | 24 { ; } ; sign of b - 24*d { ; } ; a = -24 mod b { ; } ; }
+proved | 25 963 | slot c | depth 2 0.06s | gap a,d { ; d | 24 { ; } ; sign of b - 24*d { ; } ; a = -24 mod b { ; } ; }
+proved | 25 685 | slot c | depth 3 0.18s | gap a,c { ; c | 24 { ; } ; t0=1 or more { ; c = -25 mod b { ; } ; sign of b - 24*c { ; } ; } ; t0=1 or more { ; a = -24 mod b { ; } ; a = -24 mod b { ; } ; } ; }
+open | 183 1106 | slot c | depth 3 1.01s | 
+proved | 28 481 | slot a | depth 1 0.01s | sign of a - 24*b - 1 { ; }
+proved | 28 481 | slot b | depth 1 0.01s | sign of a - 24*b - 1 { ; }
+proved | 28 481 | slot c | depth 1 0.01s | sign of a - 24*b - 1 { ; }
+proved | 28 481 | slot d | depth 1 0.01s | sign of a - 24*b - 1 { ; }
+proved | 28 653 | slot a | depth 1 0.01s | sign of 24*c - d { ; }
+proved | 28 653 | slot b | depth 2 0.02s | sign of 24*c - d { ; gap b,c { ; } ; }
+proved | 28 653 | slot c | depth 1 0.01s | sign of 24*c - d { ; }
+proved | 28 653 | slot d | depth 1 0.01s | sign of 24*c - d { ; }
+proved | 29 271 | slot a | depth 1 0.01s | sign of -24*a + b - 1 { ; }
+proved | 29 271 | slot b | depth 1 0.01s | sign of -24*a + b - 1 { ; }
+proved | 29 271 | slot c | depth 1 0.01s | sign of -24*a + b - 1 { ; }
+proved | 29 271 | slot d | depth 1 0.01s | sign of -24*a + b - 1 { ; }
+proved | 27 247 | slot d | depth 3 0.50s | sign of -24*a + c { ; gcd a,d { ; t3 | 24 { ; } ; } ; }
+open | 23 313 | slot d | depth 3 1.00s | 
+proved | 27 247 | slot a | depth 3 0.69s | sign of -24*a + c { ; gcd a,d { ; t3 | 24 { ; } ; } ; }
+open | 25 685 | slot b | depth 4 1.00s | 
+open | 25 963 | slot b | depth 4 1.00s | 
+proved | 29 313 | slot a | depth 2 0.07s | gap b,d { ; sign of a - 24*b + 1 { ; } ; }
+proved | 27 247 | slot c | depth 3 0.98s | sign of -24*a + c { ; gcd a,d { ; t3 | 24 { ; } ; } ; }
+open | 27 247 | slot b | depth 3 1.00s | 
+proved | 27 963 | slot b | depth 3 0.42s | gap a,d { ; b | 24 { ; } ; sign of b - 24*d { ; } ; gcd a,b { ; t3 | 24 { ; } ; } ; }
+proved | 29 313 | slot b | depth 2 0.07s | gap b,d { ; sign of a - 24*b + 1 { ; } ; }
+proved | 29 487 | slot b | depth 1 0.01s | sign of a - 24*b - 1 { ; }
+proved | 29 487 | slot c | depth 1 0.01s | sign of a - 24*b - 1 { ; }
+proved | 29 487 | slot a | depth 1 0.01s | sign of a - 24*b - 1 { ; }
+proved | 29 313 | slot c | depth 2 0.07s | gap b,d { ; sign of a - 24*b + 1 { ; } ; }
+proved | 29 487 | slot d | depth 1 0.01s | sign of a - 24*b - 1 { ; }
+proved | 27 963 | slot c | depth 3 0.40s | gap a,d { ; b | 24 { ; } ; sign of b - 24*d { ; } ; gcd a,b { ; t3 | 24 { ; } ; } ; }
+proved | 29 691 | slot a | depth 1 0.00s | sign of b - 24*c { ; }
+proved | 29 691 | slot b | depth 1 0.00s | sign of b - 24*c { ; }
+proved | 29 691 | slot c | depth 1 0.00s | sign of b - 24*c { ; }
+proved | 29 691 | slot d | depth 1 0.00s | sign of b - 24*c { ; }
+proved | 27 963 | slot d | depth 3 0.40s | gap a,d { ; b | 24 { ; } ; sign of b - 24*d { ; } ; gcd a,b { ; t3 | 24 { ; } ; } ; }
+proved | 29 485 | slot a | depth 2 0.11s | sign of -a - 24 { ; gcd d,t0 { ; } ; }
+proved | 29 313 | slot d | depth 2 0.14s | gap b,d { ; sign of a - 24*b + 1 { ; } ; }
+proved | 29 485 | slot d | depth 2 0.11s | sign of -a - 24 { ; gcd d,t0 { ; } ; }
+proved | 29 485 | slot c | depth 2 0.11s | sign of -a - 24 { ; gcd d,t0 { ; } ; }
+proved | 29 81 | slot a | depth 2 0.09s | sign of -a - 24 { ; gcd d,t0 { ; } ; }
+proved | 29 81 | slot b | depth 2 0.08s | sign of -a - 24 { ; gcd d,t0 { ; } ; }
+proved | 29 84 | slot a | depth 2 0.06s | sign of -a - 24 { ; gcd d,t0 { ; } ; }
+proved | 29 84 | slot b | depth 2 0.05s | sign of -a - 24 { ; gcd d,t0 { ; } ; }
+proved | 29 81 | slot c | depth 2 0.08s | sign of -a - 24 { ; gcd d,t0 { ; } ; }
+proved | 29 485 | slot b | depth 2 0.21s | sign of -a - 24 { ; gcd d,t0 { ; } ; }
+proved | 29 84 | slot c | depth 2 0.06s | sign of -a - 24 { ; gcd d,t0 { ; } ; }
+proved | 29 84 | slot d | depth 2 0.06s | sign of -a - 24 { ; gcd d,t0 { ; } ; }
+proved | 33 647 | slot a | depth 1 0.00s | sign of 24*c - d + 1 { ; }
+proved | 33 647 | slot b | depth 1 0.00s | sign of 24*c - d + 1 { ; }
+proved | 33 647 | slot c | depth 1 0.00s | sign of 24*c - d + 1 { ; }
+proved | 33 647 | slot d | depth 1 0.00s | sign of 24*c - d + 1 { ; }
+proved | 33 507 | slot a | depth 3 0.09s | gap c,d { ; sign of t0 - 25 { ; gap c,t1 { ; } ; } ; }
+proved | 33 507 | slot b | depth 3 0.09s | gap c,d { ; sign of t0 - 25 { ; gap c,t1 { ; } ; } ; }
+proved | 29 81 | slot d | depth 2 0.16s | sign of -a - 24 { ; gcd d,t0 { ; } ; }
+proved | 38 474 | slot a | depth 2 0.02s | sign of -b - 24 { ; t0 | 24 { ; } ; }
+proved | 27 963 | slot a | depth 3 0.79s | gap a,d { ; b | 24 { ; } ; sign of b - 24*d { ; } ; gcd a,b { ; t3 | 24 { ; } ; } ; }
+proved | 38 474 | slot b | depth 2 0.03s | sign of -b - 24 { ; t0 | 24 { ; } ; }
+proved | 38 474 | slot c | depth 2 0.02s | sign of -b - 24 { ; t0 | 24 { ; } ; }
+proved | 38 474 | slot d | depth 2 0.03s | sign of -b - 24 { ; t0 | 24 { ; } ; }
+proved | 43 534 | slot a | depth 1 0.03s | sign of a - 24*b { ; }
+proved | 43 534 | slot b | depth 1 0.01s | sign of a - 24*b { ; }
+proved | 43 534 | slot d | depth 1 0.01s | sign of a - 24*b { ; }
+proved | 43 534 | slot c | depth 1 0.03s | sign of a - 24*b { ; }
+proved | 33 507 | slot d | depth 3 0.22s | gap c,d { ; sign of t0 - 25 { ; gap c,t1 { ; } ; } ; }
+proved | 45 367 | slot a | depth 2 0.06s | sign of -b + c + 24 { ; gap c,t0 { ; } ; }
+proved | 45 367 | slot d | depth 2 0.06s | sign of -b + c + 24 { ; gap c,t0 { ; } ; }
+proved | 45 689 | slot a | depth 1 0.01s | sign of b - c - 24 { ; }
+proved | 45 689 | slot b | depth 1 0.01s | sign of b - c - 24 { ; }
+proved | 45 689 | slot c | depth 1 0.01s | sign of b - c - 24 { ; }
+proved | 45 689 | slot d | depth 1 0.01s | sign of b - c - 24 { ; }
+proved | 45 691 | slot a | depth 1 0.01s | sign of b - 24*c { ; }
+proved | 45 691 | slot b | depth 1 0.01s | sign of b - 24*c { ; }
+proved | 45 691 | slot c | depth 1 0.01s | sign of b - 24*c { ; }
+proved | 45 367 | slot b | depth 3 0.24s | sign of -b + c + 24 { ; t0=1 or more { ; (d*t0 - d + 24) | 24*t0 - 576 { ; } ; } ; }
+proved | 45 691 | slot d | depth 1 0.01s | sign of b - 24*c { ; }
+proved | 45 627 | slot a | depth 2 0.03s | sign of -b + 24*c { ; (24*d*t0 - d + 576) | 24*t0 { ; } ; }
+proved | 45 627 | slot c | depth 2 0.03s | sign of -b + 24*c { ; (24*d*t0 - d + 576) | 24*t0 { ; } ; }
+proved | 45 627 | slot b | depth 2 0.06s | sign of -b + 24*c { ; (24*d*t0 - d + 576) | 24*t0 { ; } ; }
+proved | 49 1004 | slot a | depth 1 0.00s | sign of a - b + 24 { ; }
+proved | 49 1004 | slot b | depth 1 0.00s | sign of a - b + 24 { ; }
+proved | 49 1004 | slot c | depth 1 0.00s | sign of a - b + 24 { ; }
+proved | 49 1004 | slot d | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 1006 | slot a | depth 1 0.00s | sign of a - b + 24 { ; }
+proved | 49 1006 | slot b | depth 2 0.02s | gap a,b { ; sign of -t0 + 24 { ; } ; }
+proved | 45 627 | slot d | depth 2 0.06s | sign of -b + 24*c { ; (24*d*t0 - d + 576) | 24*t0 { ; } ; }
+proved | 49 1006 | slot c | depth 1 0.00s | sign of a - b + 24 { ; }
+proved | 49 1021 | slot a | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 1006 | slot d | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 1021 | slot b | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 33 403 | slot a | depth 4 0.56s | gap b,d { ; (c*t0 - 24*c + t0 - 24) | -c^3 - 2*c^2 - c { ; t0=1 or more { ; gcd c,t1 { ; } ; } ; sign of t0 - 24 { ; gap b,t2 { ; } ; } ; } ; }
+proved | 49 1021 | slot d | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 33 403 | slot c | depth 4 0.53s | gap b,d { ; (c*t0 - 24*c + t0 - 24) | -c^3 - 2*c^2 - c { ; t0=1 or more { ; gcd c,t1 { ; } ; } ; sign of t0 - 24 { ; gap b,t2 { ; } ; } ; } ; }
+proved | 49 1024 | slot a | depth 1 0.00s | sign of a - b + 24 { ; }
+proved | 49 1024 | slot b | depth 1 0.00s | sign of a - b + 24 { ; }
+proved | 49 1024 | slot c | depth 1 0.00s | sign of a - b + 24 { ; }
+proved | 49 1024 | slot d | depth 1 0.00s | sign of a - b + 24 { ; }
+proved | 33 403 | slot d | depth 4 0.57s | gap b,d { ; (c*t0 - 24*c + t0 - 24) | -c^3 - 2*c^2 - c { ; t0=1 or more { ; gcd c,t1 { ; } ; } ; sign of t0 - 24 { ; gap b,t2 { ; } ; } ; } ; }
+proved | 49 1021 | slot c | depth 2 0.09s | c=1 or more { ; gap a,b { ; } ; sign of a - b + 24 { ; } ; }
+proved | 49 1056 | slot a | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 45 367 | slot c | depth 3 0.46s | sign of -b + c + 24 { ; t0=1 or more { ; (d*t0 - d + 24) | 24*t0 - 576 { ; } ; } ; }
+proved | 49 1056 | slot c | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 1056 | slot d | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 1056 | slot b | depth 2 0.03s | sign of a - b + 24 { ; t0=1 or more { ; } ; }
+proved | 49 1085 | slot a | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 1085 | slot c | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 1085 | slot d | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 1085 | slot b | depth 2 0.04s | gap a,b { ; sign of -t0 + 24 { ; } ; }
+proved | 49 1026 | slot a | depth 3 0.31s | gap a,b { ; (24*d*t0 - 576*d + 24*t0 - 576) | 24*d^2 + 24*d { ; sign of -t0 + 24 { ; } ; sign of t0 - 24 { ; } ; } ; }
+open | 33 507 | slot c | depth 4 1.00s | 
+proved | 49 1026 | slot c | depth 3 0.40s | gap a,b { ; (24*d*t0 - 576*d + 24*t0 - 576) | 24*d^2 + 24*d { ; sign of -t0 + 24 { ; } ; sign of t0 - 24 { ; } ; } ; }
+proved | 49 1110 | slot a | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 1026 | slot b | depth 3 0.42s | gap a,b { ; (24*d*t0 - 576*d + 24*t0 - 576) | 24*d^2 + 24*d { ; sign of -t0 + 24 { ; } ; sign of t0 - 24 { ; } ; } ; }
+proved | 49 1110 | slot c | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 1026 | slot d | depth 3 0.39s | gap a,b { ; (24*d*t0 - 576*d + 24*t0 - 576) | 24*d^2 + 24*d { ; sign of -t0 + 24 { ; } ; sign of t0 - 24 { ; } ; } ; }
+open | 33 403 | slot b | depth 4 1.00s | 
+proved | 49 1112 | slot a | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 1110 | slot d | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 1112 | slot c | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 1112 | slot d | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 1124 | slot a | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 1124 | slot b | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 1124 | slot c | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 1124 | slot d | depth 1 0.00s | sign of a - b + 24 { ; }
+proved | 49 1135 | slot a | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 1135 | slot b | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 1135 | slot c | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 1135 | slot d | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 1110 | slot b | depth 2 0.07s | gap a,b { ; sign of -t0 + 24 { ; } ; }
+proved | 49 1160 | slot a | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 1160 | slot c | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 1160 | slot d | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 1162 | slot a | depth 1 0.00s | sign of a - b + 24 { ; }
+proved | 49 1162 | slot c | depth 1 0.00s | sign of a - b + 24 { ; }
+proved | 49 1162 | slot d | depth 1 0.00s | sign of a - b + 24 { ; }
+proved | 49 182 | slot a | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 1031 | slot b | depth 3 0.37s | sign of a - b + 24 { ; (24*c*t0 + 24) | 24*c^2 - 13824*c - 576 { ; t1 = -24 mod c { ; } ; } ; }
+proved | 49 182 | slot c | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 182 | slot d | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 214 | slot a | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 1160 | slot b | depth 2 0.10s | b=1 or more { ; sign of a - b + 24 { ; } ; }
+proved | 49 214 | slot c | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 214 | slot d | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 225 | slot a | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 225 | slot b | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 225 | slot c | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 225 | slot d | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 1031 | slot a | depth 3 0.53s | sign of a - b + 24 { ; (24*c*t0 + 24) | 24*c^2 - 13824*c - 576 { ; t1 = -24 mod c { ; } ; } ; }
+proved | 49 1031 | slot d | depth 3 0.54s | sign of a - b + 24 { ; (24*c*t0 + 24) | 24*c^2 - 13824*c - 576 { ; t1 = -24 mod c { ; } ; } ; }
+proved | 49 181 | slot a | depth 3 0.29s | sign of a - b + 24 { ; t0=1 or more { ; (-b + 1) | 2 { ; } ; c = 0 mod b { ; } ; } ; }
+proved | 49 182 | slot b | depth 3 0.40s | gap a,b { ; sign of -t0 + 24 { ; gap a,t1 { ; } ; } ; }
+proved | 49 245 | slot a | depth 2 0.03s | sign of a - b + 24 { ; b = 0 mod c { ; } ; }
+proved | 49 214 | slot b | depth 3 0.43s | gap a,b { ; sign of -t0 + 24 { ; gap a,t1 { ; } ; } ; }
+proved | 49 245 | slot b | depth 2 0.03s | sign of a - b + 24 { ; b = 0 mod c { ; } ; }
+proved | 49 245 | slot c | depth 2 0.03s | sign of a - b + 24 { ; b = 0 mod c { ; } ; }
+proved | 49 245 | slot d | depth 2 0.03s | sign of a - b + 24 { ; b = 0 mod c { ; } ; }
+proved | 49 241 | slot a | depth 2 0.04s | sign of a - b + 24 { ; (-b*t0 - t0^2 - 1) | t0^2 + 1 { ; } ; }
+proved | 49 241 | slot b | depth 2 0.04s | sign of a - b + 24 { ; (-b*t0 - t0^2 - 1) | t0^2 + 1 { ; } ; }
+proved | 49 241 | slot c | depth 2 0.04s | sign of a - b + 24 { ; (-b*t0 - t0^2 - 1) | t0^2 + 1 { ; } ; }
+proved | 49 241 | slot d | depth 2 0.04s | sign of a - b + 24 { ; (-b*t0 - t0^2 - 1) | t0^2 + 1 { ; } ; }
+proved | 49 266 | slot a | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 266 | slot c | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 266 | slot d | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 270 | slot a | depth 1 0.00s | sign of a - b + 24 { ; }
+proved | 49 270 | slot b | depth 3 0.01s | sign of a - b + 24 { ; t0=1 or more { ; b | 1 { ; } ; b = 24 mod t0 { ; } ; } ; }
+proved | 49 270 | slot c | depth 1 0.00s | sign of a - b + 24 { ; }
+proved | 49 266 | slot b | depth 2 0.06s | sign of a - b + 24 { ; gcd b,c { ; } ; }
+proved | 49 270 | slot d | depth 1 0.00s | sign of a - b + 24 { ; }
+proved | 49 314 | slot a | depth 1 0.00s | sign of a - b + 24 { ; }
+proved | 49 314 | slot c | depth 1 0.00s | sign of a - b + 24 { ; }
+proved | 49 314 | slot d | depth 1 0.00s | sign of a - b + 24 { ; }
+proved | 49 388 | slot a | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 314 | slot b | depth 3 0.03s | gap a,b { ; sign of -t0 + 24 { ; gap a,t1 { ; } ; } ; }
+proved | 49 1162 | slot b | depth 3 0.73s | (-a*c + a + 24*c - 24) | -c^3 + 2*c^2 - c { ; sign of a - 24 { ; sign of -b + t1 + 48 { ; } ; } ; }
+proved | 49 388 | slot c | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 388 | slot d | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 435 | slot a | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 435 | slot c | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 435 | slot d | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 447 | slot a | depth 1 0.00s | sign of a - b + 24 { ; }
+proved | 49 447 | slot b | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 435 | slot b | depth 2 0.04s | gap a,b { ; sign of -t0 + 24 { ; } ; }
+proved | 49 447 | slot c | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 486 | slot a | depth 1 0.00s | sign of a - b + 24 { ; }
+proved | 49 447 | slot d | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 486 | slot c | depth 1 0.00s | sign of a - b + 24 { ; }
+proved | 49 486 | slot d | depth 1 0.00s | sign of a - b + 24 { ; }
+proved | 49 515 | slot a | depth 1 0.00s | sign of a - b + 24 { ; }
+open | 49 1031 | slot c | depth 4 1.00s | 
+proved | 49 515 | slot b | depth 1 0.00s | sign of a - b + 24 { ; }
+proved | 49 515 | slot d | depth 1 0.00s | sign of a - b + 24 { ; }
+proved | 49 537 | slot a | depth 1 0.01s | sign of a - b + 23 { ; }
+proved | 49 515 | slot c | depth 3 0.04s | sign of a - b + 24 { ; t0 | 576 { ; c | 552 { ; } ; c | 264 { ; } ; c | 168 { ; } ; c | 120 { ; } ; c | 72 { ; } ; c | 48 { ; } ; c | 40 { ; } ; c | 24 { ; } ; c | 12 { ; } ; c | 8 { ; } ; } ; }
+proved | 49 537 | slot b | depth 2 0.03s | sign of a - b + 23 { ; b | 23 { ; } ; }
+proved | 49 537 | slot c | depth 1 0.01s | sign of a - b + 23 { ; }
+proved | 49 537 | slot d | depth 1 0.01s | sign of a - b + 23 { ; }
+proved | 49 539 | slot a | depth 1 0.01s | sign of a - b + 23 { ; }
+proved | 49 539 | slot c | depth 1 0.01s | sign of a - b + 23 { ; }
+proved | 49 539 | slot d | depth 1 0.01s | sign of a - b + 23 { ; }
+proved | 49 813 | slot a | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 486 | slot b | depth 4 0.13s | sign of a - b + 24 { ; b = 0 mod t0 { ; t1 | 24 { ; t0 | 25 { ; } ; t0 | 13 { ; } ; t0 | 9 { ; } ; t0 | 7 { ; } ; t0 | 5 { ; } ; t0 | 4 { ; } ; t0 | 3 { ; } ; t0 | 2 { ; } ; } ; } ; }
+proved | 49 813 | slot c | depth 1 0.01s | sign of a - b + 24 { ; }
+open | 49 1112 | slot b | depth 3 1.00s | 
+proved | 49 813 | slot d | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 181 | slot d | depth 3 0.69s | sign of a - b + 24 { ; t0=1 or more { ; (-b + 1) | 2 { ; } ; c = 0 mod b { ; } ; } ; }
+proved | 49 181 | slot c | depth 3 0.70s | sign of a - b + 24 { ; t0=1 or more { ; (-b + 1) | 2 { ; } ; c = 0 mod b { ; } ; } ; }
+proved | 49 539 | slot b | depth 3 0.28s | sign of a - c { ; gap c,t0 { ; sign of b - t1 - 23 { ; } ; } ; }
+proved | 49 86 | slot a | depth 1 0.00s | sign of a - b + 24 { ; }
+proved | 49 86 | slot b | depth 2 0.01s | sign of a - b + 24 { ; b = 24 mod t0 { ; } ; }
+proved | 49 86 | slot c | depth 1 0.00s | sign of a - b + 24 { ; }
+proved | 49 86 | slot d | depth 1 0.00s | sign of a - b + 24 { ; }
+open | 49 181 | slot b | depth 3 1.00s | 
+proved | 49 388 | slot b | depth 3 0.52s | gap a,b { ; sign of -t0 + 24 { ; gap a,t1 { ; } ; } ; }
+proved | 49 463 | slot b | depth 3 0.37s | sign of a - b + 24 { ; (-b*t0 - 24*t0 - 1) | -t0^2 + 48*t0 + 1 { ; t1=1 or more { ; } ; t0 | 1 { ; } ; t1 = -1 mod t0 { ; } ; } ; }
+proved | 49 463 | slot a | depth 3 0.47s | sign of a - b + 24 { ; (-b*t0 - 24*t0 - 1) | -t0^2 + 48*t0 + 1 { ; t0 | 1 { ; } ; gap b,t0 { ; } ; } ; }
+proved | 49 813 | slot b | depth 3 0.70s | gap a,b { ; sign of -t0 + 24 { ; gap a,t1 { ; } ; } ; }
+proved | 49 463 | slot d | depth 3 0.50s | sign of a - b + 24 { ; (-b*t0 - 24*t0 - 1) | -t0^2 + 48*t0 + 1 { ; t0 | 1 { ; } ; gap b,t0 { ; } ; } ; }
+proved | 49 451 | slot c | depth 3 0.47s | sign of a - b + 24 { ; (-b*t0 - 24*t0 + 1) | t0^2 - 48*t0 + 1 { ; t1 = -1 mod t0 { ; } ; t0 | 1 { ; } ; } ; }
+proved | 49 451 | slot d | depth 3 0.46s | sign of a - b + 24 { ; (-b*t0 - 24*t0 + 1) | t0^2 - 48*t0 + 1 { ; gap b,t0 { ; } ; t0 | 1 { ; } ; } ; }
+proved | 49 451 | slot b | depth 3 0.71s | sign of a - b + 24 { ; (-b*t0 - 24*t0 + 1) | t0^2 - 48*t0 + 1 { ; t1 = -1 mod t0 { ; } ; t0 | 1 { ; } ; t1=1 or more { ; } ; } ; }
+proved | 49 961 | slot a | depth 3 0.14s | gap a,b { ; gap b,c { ; } ; gap c,t0 { ; gap b,t1 { ; } ; } ; sign of -t0 + 24 { ; gap a,c { ; } ; } ; }
+proved | 49 457 | slot b | depth 3 0.40s | gap a,b { ; (d*t0 - 24*d + 24*t0 - 576) | d^2 + 24*d { ; sign of -t0 + 24 { ; } ; sign of t0 - 24 { ; } ; } ; }
+proved | 49 457 | slot c | depth 3 0.40s | gap a,b { ; (d*t0 - 24*d + 24*t0 - 576) | d^2 + 24*d { ; sign of -t0 + 24 { ; } ; sign of t0 - 24 { ; } ; } ; }
+proved | 49 451 | slot a | depth 3 0.86s | sign of a - b + 24 { ; (-b*t0 - 24*t0 + 1) | t0^2 - 48*t0 + 1 { ; gap b,t0 { ; } ; t0 | 1 { ; } ; } ; }
+proved | 49 463 | slot c | depth 3 0.93s | sign of a - b + 24 { ; (-b*t0 - 24*t0 - 1) | -t0^2 + 48*t0 + 1 { ; t0 | 1 { ; } ; t1 = -1 mod t0 { ; } ; } ; }
+proved | 49 457 | slot d | depth 3 0.38s | gap a,b { ; (d*t0 - 24*d + 24*t0 - 576) | d^2 + 24*d { ; sign of -t0 + 24 { ; } ; sign of t0 - 24 { ; } ; } ; }
+proved | 49 963 | slot b | depth 2 0.06s | sign of b - 24*d { ; d = 0 mod a { ; } ; }
+proved | 49 963 | slot a | depth 2 0.07s | sign of b - 24*d { ; d = 0 mod a { ; } ; }
+proved | 49 967 | slot a | depth 2 0.01s | sign of a - b + 24 { ; gap b,c { ; } ; }
+proved | 49 967 | slot b | depth 2 0.02s | sign of a - b + 24 { ; gap b,c { ; } ; }
+proved | 49 967 | slot c | depth 2 0.01s | sign of a - b + 24 { ; gap b,c { ; } ; }
+proved | 49 972 | slot a | depth 1 0.00s | sign of a - b + 24 { ; }
+proved | 49 967 | slot d | depth 2 0.02s | sign of a - b + 24 { ; gap b,c { ; } ; }
+proved | 49 972 | slot b | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 961 | slot d | depth 3 0.14s | gap a,b { ; gap b,c { ; } ; gap c,t0 { ; gap b,t1 { ; } ; } ; sign of -t0 + 24 { ; gap a,c { ; } ; } ; }
+proved | 49 972 | slot c | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 972 | slot d | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 975 | slot a | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 975 | slot b | depth 1 0.00s | sign of a - b + 24 { ; }
+proved | 49 975 | slot c | depth 1 0.00s | sign of a - b + 24 { ; }
+proved | 49 975 | slot d | depth 1 0.00s | sign of a - b + 24 { ; }
+proved | 49 963 | slot c | depth 2 0.11s | sign of b - 24*d { ; d = 0 mod a { ; } ; }
+proved | 49 982 | slot a | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 982 | slot c | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 982 | slot d | depth 1 0.02s | sign of a - b + 24 { ; }
+proved | 49 963 | slot d | depth 2 0.11s | sign of b - 24*d { ; d = 0 mod a { ; } ; }
+open | 49 457 | slot a | depth 4 1.00s | 
+proved | 49 988 | slot a | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 988 | slot b | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 988 | slot c | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 988 | slot d | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 991 | slot a | depth 1 0.00s | sign of a - b + 24 { ; }
+proved | 49 991 | slot b | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 991 | slot c | depth 1 0.00s | sign of a - b + 24 { ; }
+proved | 49 991 | slot d | depth 1 0.00s | sign of a - b + 24 { ; }
+proved | 49 467 | slot b | depth 3 0.34s | sign of a - b + 24 { ; b = -t0 + 24 mod c { ; t1 = 0 mod t0 { ; } ; } ; }
+proved | 49 467 | slot a | depth 3 0.47s | sign of a - b + 24 { ; b = -t0 + 24 mod c { ; t1 = 0 mod t0 { ; } ; } ; }
+proved | 49 467 | slot c | depth 3 0.51s | sign of a - b + 24 { ; b = -t0 + 24 mod c { ; t1 = 0 mod t0 { ; } ; } ; }
+open | 49 961 | slot b | depth 4 1.00s | 
+proved | 5 597 | slot a | depth 1 0.01s | sign of a - 24*c + 1 { ; }
+proved | 5 597 | slot b | depth 1 0.00s | sign of a - 24*c + 1 { ; }
+proved | 5 597 | slot c | depth 1 0.01s | sign of a - 24*c + 1 { ; }
+open | 49 961 | slot c | depth 4 1.00s | 
+proved | 5 597 | slot d | depth 1 0.00s | sign of a - 24*c + 1 { ; }
+proved | 49 467 | slot d | depth 3 0.88s | sign of a - b + 24 { ; b = -t0 + 24 mod c { ; t1 = 0 mod t0 { ; } ; } ; }
+open | 49 982 | slot b | depth 3 1.00s | 
+open | 49 934 | slot a | depth 3 1.00s | 
+proved | 49 934 | slot c | depth 3 0.84s | sign of -b + 24*d { ; d = 0 mod a { ; t1 = 0 mod t0 { ; } ; } ; }
+proved | 5 691 | slot a | depth 1 0.00s | sign of b - 24*c - 1 { ; }
+proved | 5 691 | slot b | depth 1 0.01s | sign of b - 24*c - 1 { ; }
+proved | 5 691 | slot c | depth 1 0.00s | sign of b - 24*c - 1 { ; }
+proved | 5 691 | slot d | depth 1 0.01s | sign of b - 24*c - 1 { ; }
+proved | 51 1004 | slot a | depth 1 0.00s | sign of 24*a - b { ; }
+proved | 51 1004 | slot b | depth 1 0.00s | sign of 24*a - b { ; }
+proved | 51 1004 | slot c | depth 1 0.00s | sign of 24*a - b { ; }
+proved | 51 1004 | slot d | depth 1 0.00s | sign of 24*a - b { ; }
+open | 49 934 | slot b | depth 3 1.00s | 
+proved | 51 1005 | slot a | depth 1 0.00s | sign of 24*a - b { ; }
+proved | 51 1005 | slot b | depth 1 0.01s | sign of 24*a - b { ; }
+proved | 51 1005 | slot d | depth 1 0.00s | sign of 24*a - b { ; }
+proved | 51 1005 | slot c | depth 1 0.01s | sign of 24*a - b { ; }
+proved | 51 1006 | slot a | depth 1 0.00s | sign of 24*a - b { ; }
+proved | 51 1006 | slot b | depth 1 0.00s | sign of 24*a - b { ; }
+proved | 51 1006 | slot d | depth 1 0.00s | sign of 24*a - b { ; }
+proved | 51 1006 | slot c | depth 1 0.01s | sign of 24*a - b { ; }
+proved | 51 1021 | slot b | depth 1 0.01s | sign of 24*a - b { ; }
+proved | 51 1021 | slot a | depth 1 0.01s | sign of 24*a - b { ; }
+proved | 51 1021 | slot d | depth 1 0.01s | sign of 24*a - b { ; }
+proved | 51 1036 | slot b | depth 2 0.05s | gap a,c { ; sign of 24*a - b { ; } ; }
+proved | 51 1036 | slot a | depth 2 0.06s | gap a,c { ; sign of 24*a - b { ; } ; }
+proved | 49 934 | slot d | depth 3 0.92s | sign of -b + 24*d { ; d = 0 mod a { ; t1 = 0 mod t0 { ; } ; } ; }
+proved | 51 1056 | slot a | depth 1 0.01s | sign of 24*a - b { ; }
+proved | 51 1056 | slot b | depth 1 0.01s | sign of 24*a - b { ; }
+proved | 51 1056 | slot c | depth 1 0.00s | sign of 24*a - b { ; }
+proved | 51 1056 | slot d | depth 1 0.01s | sign of 24*a - b { ; }
+proved | 49 916 | slot b | depth 3 0.73s | sign of -a + 24*d { ; d = 0 mod b { ; t1 = 0 mod t0 { ; } ; } ; }
+proved | 51 1036 | slot d | depth 2 0.05s | gap a,c { ; sign of 24*a - b { ; } ; }
+proved | 51 1059 | slot a | depth 1 0.01s | sign of 24*a - b { ; }
+proved | 51 1059 | slot c | depth 1 0.00s | sign of 24*a - b { ; }
+proved | 51 1059 | slot d | depth 1 0.01s | sign of 24*a - b { ; }
+proved | 51 1059 | slot b | depth 1 0.01s | sign of 24*a - b { ; }
+proved | 51 1062 | slot b | depth 2 0.01s | sign of 24*a - b { ; t0 | 1 { ; } ; }
+proved | 51 1062 | slot a | depth 3 0.01s | sign of 24*a - b { ; t0 | 1 { ; a | 25 { ; } ; } ; }
+proved | 51 1062 | slot c | depth 2 0.01s | sign of 24*a - b { ; t0 | 1 { ; } ; }
+proved | 51 1062 | slot d | depth 2 0.00s | sign of 24*a - b { ; t0 | 1 { ; } ; }
+proved | 51 1036 | slot c | depth 2 0.10s | gap a,c { ; sign of 24*a - b { ; } ; }
+proved | 51 1069 | slot b | depth 2 0.02s | sign of 24*a - b { ; (575*t0 + 24) | -24 { ; } ; }
+proved | 51 1069 | slot a | depth 2 0.04s | sign of 24*a - b { ; (575*t0 + 24) | -24 { ; } ; }
+proved | 51 1085 | slot a | depth 1 0.01s | sign of 24*a - b { ; }
+proved | 51 1069 | slot c | depth 2 0.04s | sign of 24*a - b { ; (575*t0 + 24) | -24 { ; } ; }
+proved | 51 1085 | slot d | depth 1 0.00s | sign of 24*a - b { ; }
+proved | 51 1085 | slot b | depth 1 0.01s | sign of 24*a - b { ; }
+proved | 51 1085 | slot c | depth 1 0.01s | sign of 24*a - b { ; }
+proved | 51 1069 | slot d | depth 2 0.03s | sign of 24*a - b { ; (575*t0 + 24) | -24 { ; } ; }
+proved | 51 1087 | slot a | depth 2 0.01s | sign of 24*a - b { ; t0 | 24 { ; } ; }
+proved | 51 1087 | slot b | depth 2 0.01s | sign of 24*a - b { ; t0 | 24 { ; } ; }
+proved | 51 1087 | slot d | depth 2 0.01s | sign of 24*a - b { ; t0 | 24 { ; } ; }
+proved | 51 1087 | slot c | depth 2 0.01s | sign of 24*a - b { ; t0 | 24 { ; } ; }
+proved | 51 1110 | slot a | depth 1 0.01s | sign of 24*a - b { ; }
+proved | 51 1110 | slot b | depth 1 0.01s | sign of 24*a - b { ; }
+proved | 51 1110 | slot c | depth 1 0.01s | sign of 24*a - b { ; }
+proved | 51 1119 | slot b | depth 2 0.01s | sign of 24*a - b { ; t0 | 24 { ; } ; }
+proved | 51 1110 | slot d | depth 1 0.01s | sign of 24*a - b { ; }
+proved | 51 1119 | slot c | depth 2 0.01s | sign of 24*a - b { ; t0 | 24 { ; } ; }
+proved | 51 1119 | slot a | depth 2 0.01s | sign of 24*a - b { ; t0 | 24 { ; } ; }
+proved | 51 1119 | slot d | depth 2 0.01s | sign of 24*a - b { ; t0 | 24 { ; } ; }
+proved | 51 1124 | slot a | depth 1 0.01s | sign of 24*a - b { ; }
+proved | 51 1124 | slot b | depth 1 0.01s | sign of 24*a - b { ; }
+proved | 51 1124 | slot c | depth 1 0.01s | sign of 24*a - b { ; }
+proved | 51 1135 | slot a | depth 1 0.00s | sign of 24*a - b { ; }
+proved | 51 1135 | slot b | depth 1 0.01s | sign of 24*a - b { ; }
+proved | 51 1124 | slot d | depth 1 0.01s | sign of 24*a - b { ; }
+proved | 51 1135 | slot c | depth 1 0.00s | sign of 24*a - b { ; }
+proved | 51 1135 | slot d | depth 1 0.00s | sign of 24*a - b { ; }
+proved | 51 1136 | slot a | depth 2 0.01s | sign of 24*a - b { ; t0 | 24 { ; } ; }
+proved | 51 1136 | slot b | depth 2 0.01s | sign of 24*a - b { ; t0 | 24 { ; } ; }
+proved | 51 1136 | slot c | depth 2 0.01s | sign of 24*a - b { ; t0 | 24 { ; } ; }
+proved | 51 1136 | slot d | depth 2 0.01s | sign of 24*a - b { ; t0 | 24 { ; } ; }
+proved | 51 1137 | slot a | depth 2 0.01s | sign of 24*a - b { ; t0 | 24 { ; } ; }
+proved | 51 1137 | slot b | depth 2 0.01s | sign of 24*a - b { ; t0 | 24 { ; } ; }
+proved | 51 1137 | slot d | depth 2 0.01s | sign of 24*a - b { ; t0 | 24 { ; } ; }
+proved | 51 1162 | slot b | depth 1 0.00s | sign of 24*a - b { ; }
+proved | 51 1137 | slot c | depth 2 0.01s | sign of 24*a - b { ; t0 | 24 { ; } ; }
+proved | 51 1162 | slot c | depth 1 0.01s | sign of 24*a - b { ; }
+proved | 51 1162 | slot d | depth 1 0.00s | sign of 24*a - b { ; }
+proved | 51 1169 | slot c | depth 2 0.01s | sign of 24*a - b { ; t0 | 24 { ; } ; }
+proved | 51 1169 | slot b | depth 2 0.01s | sign of 24*a - b { ; t0 | 24 { ; } ; }
+proved | 51 1169 | slot d | depth 2 0.01s | sign of 24*a - b { ; t0 | 24 { ; } ; }
+proved | 51 225 | slot a | depth 1 0.01s | sign of 24*a - b { ; }
+proved | 51 1169 | slot a | depth 3 0.03s | sign of 24*a - b { ; t0 | 24 { ; a | 577 { ; } ; } ; }
+proved | 51 225 | slot b | depth 1 0.01s | sign of 24*a - b { ; }
+proved | 51 225 | slot c | depth 1 0.01s | sign of 24*a - b { ; }
+proved | 51 225 | slot d | depth 1 0.00s | sign of 24*a - b { ; }
+proved | 51 227 | slot b | depth 1 0.01s | sign of 24*a - b { ; }
+proved | 51 227 | slot a | depth 1 0.01s | sign of 24*a - b { ; }
+proved | 51 227 | slot c | depth 1 0.01s | sign of 24*a - b { ; }
+proved | 51 227 | slot d | depth 1 0.01s | sign of 24*a - b { ; }
+open | 49 916 | slot a | depth 3 1.00s | 
+proved | 51 266 | slot a | depth 2 0.06s | sign of 24*a - b { ; gcd a,c { ; } ; }
+proved | 51 266 | slot b | depth 2 0.06s | sign of 24*a - b { ; gcd a,c { ; } ; }
+proved | 51 268 | slot b | depth 2 0.01s | sign of 24*a - b { ; t0 | 1 { ; } ; }
+proved | 51 268 | slot c | depth 2 0.01s | sign of 24*a - b { ; t0 | 1 { ; } ; }
+proved | 51 268 | slot d | depth 2 0.00s | sign of 24*a - b { ; t0 | 1 { ; } ; }
+proved | 51 268 | slot a | depth 3 0.02s | sign of 24*a - b { ; t0 | 1 { ; a | 26 { ; } ; } ; }
+proved | 51 313 | slot a | depth 2 0.00s | sign of 24*a - b { ; t0 | 1 { ; } ; }
+proved | 51 313 | slot b | depth 2 0.01s | sign of 24*a - b { ; t0 | 1 { ; } ; }
+proved | 51 313 | slot c | depth 2 0.00s | sign of 24*a - b { ; t0 | 1 { ; } ; }
+proved | 51 313 | slot d | depth 2 0.01s | sign of 24*a - b { ; t0 | 1 { ; } ; }
+proved | 51 315 | slot a | depth 2 0.01s | sign of 24*a - b { ; t0 | 1 { ; } ; }
+proved | 51 315 | slot b | depth 2 0.01s | sign of 24*a - b { ; t0 | 1 { ; } ; }
+proved | 51 266 | slot d | depth 2 0.06s | sign of 24*a - b { ; gcd a,c { ; } ; }
+proved | 51 315 | slot c | depth 2 0.00s | sign of 24*a - b { ; t0 | 1 { ; } ; }
+proved | 51 315 | slot d | depth 2 0.00s | sign of 24*a - b { ; t0 | 1 { ; } ; }
+proved | 51 266 | slot c | depth 2 0.11s | sign of 24*a - b { ; gcd a,c { ; } ; }
+proved | 51 435 | slot a | depth 1 0.00s | sign of 24*a - b { ; }
+proved | 51 435 | slot b | depth 1 0.00s | sign of 24*a - b { ; }
+proved | 51 435 | slot c | depth 1 0.00s | sign of 24*a - b { ; }
+proved | 51 437 | slot a | depth 1 0.01s | sign of 24*a - b { ; }
+proved | 51 437 | slot b | depth 1 0.01s | sign of 24*a - b { ; }
+proved | 51 435 | slot d | depth 1 0.01s | sign of 24*a - b { ; }
+proved | 51 437 | slot d | depth 1 0.01s | sign of 24*a - b { ; }
+proved | 51 457 | slot a | depth 1 0.00s | sign of 24*a - b { ; }
+proved | 51 457 | slot b | depth 1 0.01s | sign of 24*a - b { ; }
+proved | 51 457 | slot c | depth 1 0.00s | sign of 24*a - b { ; }
+proved | 51 457 | slot d | depth 1 0.00s | sign of 24*a - b { ; }
+proved | 49 916 | slot d | depth 3 0.85s | sign of -a + 24*d { ; d = 0 mod b { ; t1 = 0 mod t0 { ; } ; } ; }
+proved | 51 487 | slot a | depth 2 0.01s | sign of 24*a - b { ; t0 | 1 { ; } ; }
+proved | 51 487 | slot d | depth 2 0.00s | sign of 24*a - b { ; t0 | 1 { ; } ; }
+proved | 51 487 | slot b | depth 2 0.01s | sign of 24*a - b { ; t0 | 1 { ; } ; }
+proved | 51 487 | slot c | depth 2 0.01s | sign of 24*a - b { ; t0 | 1 { ; } ; }
+proved | 51 509 | slot a | depth 1 0.01s | sign of 24*a - b - 1 { ; }
+proved | 51 509 | slot b | depth 1 0.01s | sign of 24*a - b - 1 { ; }
+proved | 51 509 | slot d | depth 1 0.01s | sign of 24*a - b - 1 { ; }
+proved | 51 537 | slot a | depth 1 0.01s | sign of 24*a - b - 1 { ; }
+proved | 51 537 | slot d | depth 1 0.01s | sign of 24*a - b - 1 { ; }
+proved | 51 537 | slot b | depth 1 0.01s | sign of 24*a - b - 1 { ; }
+proved | 51 437 | slot c | depth 2 0.05s | sign of 24*a - b { ; c = 0 mod a { ; } ; }
+proved | 51 539 | slot a | depth 2 0.04s | gap a,c { ; sign of 24*a - b - 1 { ; } ; }
+open | 49 916 | slot c | depth 3 1.01s | 
+proved | 51 539 | slot c | depth 2 0.04s | gap a,c { ; sign of 24*a - b - 1 { ; } ; }
+proved | 51 539 | slot b | depth 2 0.04s | gap a,c { ; sign of 24*a - b - 1 { ; } ; }
+proved | 51 545 | slot b | depth 2 0.01s | sign of 24*a - b { ; t0 | 1 { ; } ; }
+proved | 51 545 | slot a | depth 2 0.01s | sign of 24*a - b { ; t0 | 1 { ; } ; }
+proved | 51 545 | slot c | depth 2 0.01s | sign of 24*a - b { ; t0 | 1 { ; } ; }
+proved | 51 545 | slot d | depth 2 0.00s | sign of 24*a - b { ; t0 | 1 { ; } ; }
+proved | 51 549 | slot b | depth 2 0.01s | sign of 24*a - b { ; t0 | 1 { ; } ; }
+proved | 51 549 | slot a | depth 2 0.01s | sign of 24*a - b { ; t0 | 1 { ; } ; }
+proved | 51 549 | slot c | depth 2 0.00s | sign of 24*a - b { ; t0 | 1 { ; } ; }
+proved | 51 549 | slot d | depth 2 0.01s | sign of 24*a - b { ; t0 | 1 { ; } ; }
+proved | 51 539 | slot d | depth 2 0.04s | gap a,c { ; sign of 24*a - b - 1 { ; } ; }
+proved | 51 551 | slot b | depth 2 0.02s | sign of 24*a - b { ; a = 0 mod t0 { ; } ; }
+proved | 51 1162 | slot a | depth 3 0.33s | sign of 24*a - b { ; (a*c - a - 24*c + 24) | -c^2 + c { ; sign of a - 24 { ; } ; sign of -a + 24 { ; } ; } ; }
+proved | 51 551 | slot c | depth 2 0.02s | sign of 24*a - b { ; a = 0 mod t0 { ; } ; }
+proved | 51 551 | slot d | depth 2 0.02s | sign of 24*a - b { ; a = 0 mod t0 { ; } ; }
+proved | 51 551 | slot a | depth 2 0.04s | sign of 24*a - b { ; a = 0 mod t0 { ; } ; }
+proved | 51 554 | slot a | depth 2 0.03s | sign of 24*a - b { ; (575*t0 - 24) | -24 { ; } ; }
+proved | 51 554 | slot b | depth 2 0.03s | sign of 24*a - b { ; (575*t0 - 24) | -24 { ; } ; }
+proved | 51 554 | slot c | depth 2 0.04s | sign of 24*a - b { ; (575*t0 - 24) | -24 { ; } ; }
+proved | 51 554 | slot d | depth 2 0.04s | sign of 24*a - b { ; (575*t0 - 24) | -24 { ; } ; }
+proved | 51 555 | slot a | depth 2 0.02s | sign of 24*a - b { ; (577*t0 - 24) | 24 { ; } ; }
+proved | 51 555 | slot b | depth 2 0.02s | sign of 24*a - b { ; (577*t0 - 24) | 24 { ; } ; }
+proved | 51 555 | slot c | depth 2 0.02s | sign of 24*a - b { ; (577*t0 - 24) | 24 { ; } ; }
+proved | 51 555 | slot d | depth 2 0.03s | sign of 24*a - b { ; (577*t0 - 24) | 24 { ; } ; }
+open | 51 1021 | slot c | depth 3 1.00s | 
+proved | 51 247 | slot a | depth 3 0.67s | sign of 24*a - b { ; (24*c*t0 + 24) | 24*c^2 + 24 { ; t1 = 1 mod c { ; } ; } ; }
+proved | 51 247 | slot c | depth 3 0.68s | sign of 24*a - b { ; (24*c*t0 + 24) | 24*c^2 + 24 { ; t1 = 1 mod c { ; } ; } ; }
+proved | 51 247 | slot d | depth 3 0.70s | sign of 24*a - b { ; (24*c*t0 + 24) | 24*c^2 + 24 { ; t1 = 1 mod c { ; } ; } ; }
+proved | 51 247 | slot b | depth 3 0.72s | sign of 24*a - b { ; (24*c*t0 + 24) | 24*c^2 + 24 { ; t1 = 1 mod c { ; } ; } ; }
+proved | 51 740 | slot a | depth 2 0.05s | sign of 24*a - b { ; gap a,c { ; } ; }
+proved | 51 740 | slot b | depth 2 0.05s | sign of 24*a - b { ; gap a,c { ; } ; }
+proved | 51 740 | slot c | depth 2 0.05s | sign of 24*a - b { ; gap a,c { ; } ; }
+proved | 51 366 | slot a | depth 3 0.71s | sign of 24*a - b { ; a = 0 mod c { ; t1 = 0 mod t0 { ; } ; } ; }
+proved | 51 740 | slot d | depth 2 0.06s | sign of 24*a - b { ; gap a,c { ; } ; }
+open | 51 509 | slot c | depth 3 1.00s | 
+open | 51 537 | slot c | depth 3 1.00s | 
+proved | 51 366 | slot c | depth 3 0.61s | sign of 24*a - b { ; a = 0 mod c { ; t1 = 0 mod t0 { ; } ; } ; }
+open | 51 366 | slot b | depth 3 1.00s | 
+proved | 51 366 | slot d | depth 3 0.73s | sign of 24*a - b { ; a = 0 mod c { ; t1 = 0 mod t0 { ; } ; } ; }
+proved | 51 467 | slot c | depth 3 0.74s | sign of 24*a - b { ; a = 0 mod c { ; t1 = 0 mod t0 { ; } ; } ; }
+proved | 51 469 | slot a | depth 3 0.72s | sign of 24*a - b { ; a = 0 mod c { ; t1 = 0 mod t0 { ; } ; } ; }
+proved | 51 467 | slot b | depth 3 0.79s | sign of 24*a - b { ; a = 0 mod c { ; t1 = 0 mod t0 { ; } ; } ; }
+proved | 51 467 | slot a | depth 3 0.88s | sign of 24*a - b { ; a = 0 mod c { ; t1 = 0 mod t0 { ; } ; } ; }
+open | 51 467 | slot d | depth 3 1.00s | 
+proved | 51 815 | slot a | depth 2 0.05s | sign of 24*a - b { ; (24*c*t0 - c - 576) | -24*t0 { ; } ; }
+proved | 51 469 | slot b | depth 3 0.68s | sign of 24*a - b { ; a = 0 mod c { ; t1 = 0 mod t0 { ; } ; } ; }
+proved | 51 815 | slot b | depth 2 0.04s | sign of 24*a - b { ; (24*c*t0 - c - 576) | -24*t0 { ; } ; }
+proved | 51 815 | slot d | depth 2 0.05s | sign of 24*a - b { ; (24*c*t0 - c - 576) | -24*t0 { ; } ; }
+proved | 51 85 | slot a | depth 2 0.01s | sign of 24*a - b { ; t0 | 1 { ; } ; }
+proved | 51 85 | slot b | depth 2 0.01s | sign of 24*a - b { ; t0 | 1 { ; } ; }
+proved | 51 85 | slot c | depth 2 0.01s | sign of 24*a - b { ; t0 | 1 { ; } ; }
+proved | 51 85 | slot d | depth 2 0.01s | sign of 24*a - b { ; t0 | 1 { ; } ; }
+proved | 51 857 | slot a | depth 2 0.01s | sign of 24*a - b { ; (25*c*t0 - 600) | -600 { ; } ; }
+proved | 51 857 | slot b | depth 2 0.01s | sign of 24*a - b { ; (25*c*t0 - 600) | -600 { ; } ; }
+proved | 51 689 | slot b | depth 3 0.66s | sign of 24*a - b { ; a = 0 mod c { ; t1 = 0 mod t0 { ; } ; } ; }
+proved | 51 857 | slot d | depth 2 0.01s | sign of 24*a - b { ; (25*c*t0 - 600) | -600 { ; } ; }
+proved | 51 87 | slot a | depth 2 0.01s | sign of 24*a - b { ; t0 | 1 { ; } ; }
+proved | 51 87 | slot b | depth 2 0.01s | sign of 24*a - b { ; t0 | 1 { ; } ; }
+proved | 51 87 | slot c | depth 2 0.01s | sign of 24*a - b { ; t0 | 1 { ; } ; }
+proved | 51 87 | slot d | depth 2 0.01s | sign of 24*a - b { ; t0 | 1 { ; } ; }
+open | 51 469 | slot c | depth 3 1.00s | 
+open | 51 469 | slot d | depth 3 1.01s | 
+proved | 51 857 | slot c | depth 4 0.37s | sign of 24*a - b { ; (25*c*t0 - 600) | -600 { ; t1 | 24 { ; c | 48 { ; } ; c | 36 { ; } ; c | 32 { ; } ; c | 30 { ; } ; c | 28 { ; } ; c | 27 { ; } ; c | 26 { ; } ; c | 25 { ; } ; } ; t1 | 24 { ; c | 12 { ; } ; c | 16 { ; } ; c | 18 { ; } ; c | 20 { ; } ; c | 21 { ; } ; c | 22 { ; } ; c | 23 { ; } ; } ; } ; }
+proved | 51 689 | slot d | depth 3 0.74s | sign of 24*a - b { ; a = 0 mod c { ; t1 = 0 mod t0 { ; } ; } ; }
+proved | 51 880 | slot a | depth 1 0.01s | sign of 24*a - b { ; }
+proved | 51 880 | slot b | depth 1 0.01s | sign of 24*a - b { ; }
+open | 51 689 | slot a | depth 3 1.00s | 
+proved | 51 880 | slot d | depth 1 0.01s | sign of 24*a - b { ; }
+open | 51 689 | slot c | depth 3 1.00s | 
+proved | 51 872 | slot a | depth 2 0.09s | sign of 24*a - b { ; (24*c^2*t0 - c*t0 - 576) | -13824*c { ; } ; }
+proved | 51 872 | slot b | depth 2 0.10s | sign of 24*a - b { ; (24*c^2*t0 - c*t0 - 576) | -13824*c { ; } ; }
+proved | 51 872 | slot d | depth 2 0.10s | sign of 24*a - b { ; (24*c^2*t0 - c*t0 - 576) | -13824*c { ; } ; }
+proved | 51 935 | slot a | depth 1 0.01s | sign of 24*a - b { ; }
+proved | 51 935 | slot b | depth 1 0.01s | sign of 24*a - b { ; }
+proved | 51 935 | slot c | depth 1 0.01s | sign of 24*a - b { ; }
+proved | 51 935 | slot d | depth 1 0.01s | sign of 24*a - b { ; }
+proved | 51 745 | slot a | depth 3 0.63s | sign of 24*a - b { ; t0=1 or more { ; (24*c - 24) | -13248 { ; } ; gap a,c { ; } ; } ; }
+proved | 51 943 | slot a | depth 2 0.02s | sign of 24*a - b { ; (25*c*t0 + 600) | 600 { ; } ; }
+proved | 51 943 | slot b | depth 2 0.01s | sign of 24*a - b { ; (25*c*t0 + 600) | 600 { ; } ; }
+proved | 51 943 | slot d | depth 2 0.01s | sign of 24*a - b { ; (25*c*t0 + 600) | 600 { ; } ; }
+open | 51 815 | slot c | depth 4 1.00s | 
+proved | 51 943 | slot c | depth 2 0.02s | sign of 24*a - b { ; (25*c*t0 + 600) | 600 { ; } ; }
+proved | 51 947 | slot a | depth 2 0.05s | sign of 24*a - b { ; gcd a,c { ; } ; }
+proved | 51 947 | slot b | depth 2 0.05s | sign of 24*a - b { ; gcd a,c { ; } ; }
+proved | 51 947 | slot c | depth 2 0.09s | sign of 24*a - b { ; gcd a,c { ; } ; }
+proved | 51 947 | slot d | depth 2 0.05s | sign of 24*a - b { ; gcd a,c { ; } ; }
+proved | 51 963 | slot a | depth 2 0.05s | sign of 24*a - b { ; c = 0 mod a { ; } ; }
+proved | 51 963 | slot c | depth 2 0.05s | sign of 24*a - b { ; c = 0 mod a { ; } ; }
+proved | 51 963 | slot d | depth 2 0.05s | sign of 24*a - b { ; c = 0 mod a { ; } ; }
+proved | 51 975 | slot a | depth 1 0.00s | sign of 24*a - b { ; }
+proved | 51 745 | slot b | depth 3 0.74s | sign of 24*a - b { ; t0=1 or more { ; (24*c - 24) | -13248 { ; } ; gap a,c { ; } ; } ; }
+proved | 51 975 | slot b | depth 1 0.01s | sign of 24*a - b { ; }
+proved | 51 975 | slot c | depth 1 0.01s | sign of 24*a - b { ; }
+proved | 51 975 | slot d | depth 1 0.00s | sign of 24*a - b { ; }
+proved | 51 988 | slot a | depth 1 0.00s | sign of 24*a - b { ; }
+proved | 51 988 | slot b | depth 1 0.00s | sign of 24*a - b { ; }
+proved | 51 988 | slot c | depth 1 0.00s | sign of 24*a - b { ; }
+proved | 51 988 | slot d | depth 1 0.00s | sign of 24*a - b { ; }
+proved | 51 991 | slot a | depth 1 0.00s | sign of 24*a - b { ; }
+proved | 51 991 | slot b | depth 1 0.00s | sign of 24*a - b { ; }
+proved | 51 991 | slot c | depth 1 0.00s | sign of 24*a - b { ; }
+proved | 51 991 | slot d | depth 1 0.00s | sign of 24*a - b { ; }
+proved | 51 963 | slot b | depth 2 0.10s | sign of 24*a - b { ; c = 0 mod a { ; } ; }
+proved | 53 271 | slot a | depth 1 0.00s | sign of -24*a + b { ; }
+proved | 53 271 | slot b | depth 1 0.00s | sign of -24*a + b { ; }
+proved | 53 271 | slot c | depth 1 0.00s | sign of -24*a + b { ; }
+proved | 53 271 | slot d | depth 1 0.00s | sign of -24*a + b { ; }
+proved | 53 691 | slot b | depth 1 0.01s | sign of b - 24*c { ; }
+proved | 53 691 | slot c | depth 1 0.01s | sign of b - 24*c { ; }
+proved | 53 691 | slot d | depth 1 0.00s | sign of b - 24*c { ; }
+proved | 53 691 | slot a | depth 1 0.01s | sign of b - 24*c { ; }
+proved | 530 1044 | slot a | depth 1 0.02s | sign of 24*a - b { ; }
+proved | 530 1044 | slot b | depth 1 0.02s | sign of 24*a - b { ; }
+proved | 530 1044 | slot c | depth 1 0.02s | sign of 24*a - b { ; }
+proved | 54 247 | slot a | depth 1 0.01s | sign of -24*a + c { ; }
+proved | 54 247 | slot b | depth 1 0.01s | sign of -24*a + c { ; }
+proved | 54 247 | slot c | depth 1 0.01s | sign of -24*a + c { ; }
+proved | 530 1044 | slot d | depth 1 0.03s | sign of 24*a - b { ; }
+proved | 54 247 | slot d | depth 1 0.01s | sign of -24*a + c { ; }
+proved | 54 269 | slot a | depth 2 0.01s | sign of -a + b - 24 { ; b = 24 mod t0 { ; } ; }
+proved | 54 269 | slot c | depth 2 0.01s | sign of -a + b - 24 { ; b = 24 mod t0 { ; } ; }
+proved | 54 269 | slot d | depth 2 0.01s | sign of -a + b - 24 { ; b = 24 mod t0 { ; } ; }
+proved | 54 269 | slot b | depth 2 0.01s | sign of -a + b - 24 { ; b = 24 mod t0 { ; } ; }
+proved | 54 245 | slot c | depth 2 0.04s | gap a,c { ; sign of t0 - 24 { ; } ; }
+proved | 54 245 | slot b | depth 2 0.04s | gap a,c { ; sign of t0 - 24 { ; } ; }
+proved | 54 245 | slot d | depth 2 0.04s | gap a,c { ; sign of t0 - 24 { ; } ; }
+proved | 54 485 | slot a | depth 1 0.00s | sign of a - b - 24 { ; }
+proved | 54 485 | slot c | depth 1 0.00s | sign of a - b - 24 { ; }
+proved | 54 485 | slot b | depth 1 0.01s | sign of a - b - 24 { ; }
+proved | 54 485 | slot d | depth 1 0.00s | sign of a - b - 24 { ; }
+proved | 54 245 | slot a | depth 2 0.08s | gap a,c { ; sign of t0 - 24 { ; } ; }
+open | 51 745 | slot c | depth 3 1.00s | 
+open | 51 745 | slot d | depth 3 1.00s | 
+proved | 54 696 | slot a | depth 2 0.04s | sign of -c - 24 { ; t0 | 576 { ; } ; }
+open | 51 880 | slot c | depth 4 1.00s | 
+proved | 54 696 | slot b | depth 2 0.06s | sign of -c - 24 { ; t0 | 576 { ; } ; }
+proved | 54 696 | slot d | depth 2 0.03s | sign of -c - 24 { ; t0 | 576 { ; } ; }
+proved | 54 707 | slot a | depth 1 0.01s | sign of a - c - 24 { ; }
+proved | 54 707 | slot b | depth 1 0.01s | sign of a - c - 24 { ; }
+proved | 54 707 | slot d | depth 1 0.01s | sign of a - c - 24 { ; }
+proved | 54 707 | slot c | depth 1 0.01s | sign of a - c - 24 { ; }
+open | 51 872 | slot c | depth 4 1.00s | 
+proved | 54 689 | slot c | depth 3 0.59s | sign of b - c - 24 { ; gcd c,d { ; t3 | 24 { ; } ; } ; }
+proved | 54 689 | slot a | depth 3 0.62s | sign of b - c - 24 { ; gcd c,d { ; t3 | 24 { ; } ; } ; }
+proved | 7 597 | slot a | depth 1 0.00s | sign of a - 24*c + 1 { ; }
+proved | 7 597 | slot b | depth 1 0.00s | sign of a - 24*c + 1 { ; }
+proved | 7 597 | slot c | depth 1 0.00s | sign of a - 24*c + 1 { ; }
+proved | 54 971 | slot a | depth 3 0.42s | gap c,d { ; a | 24 { ; } ; sign of a - 24*d { ; } ; gcd a,c { ; t2 | 24 { ; } ; } ; }
+proved | 7 627 | slot a | depth 1 0.01s | sign of -b + 24*c { ; }
+proved | 7 627 | slot b | depth 1 0.01s | sign of -b + 24*c { ; }
+proved | 7 627 | slot c | depth 1 0.00s | sign of -b + 24*c { ; }
+proved | 7 627 | slot d | depth 1 0.00s | sign of -b + 24*c { ; }
+proved | 7 691 | slot a | depth 1 0.00s | sign of b - 24*c { ; }
+proved | 7 691 | slot b | depth 1 0.00s | sign of b - 24*c { ; }
+proved | 7 691 | slot c | depth 1 0.00s | sign of b - 24*c { ; }
+proved | 7 691 | slot d | depth 1 0.00s | sign of b - 24*c { ; }
+proved | 7 709 | slot a | depth 1 0.00s | sign of a - 24*c - 1 { ; }
+proved | 7 709 | slot b | depth 1 0.00s | sign of a - 24*c - 1 { ; }
+proved | 7 709 | slot c | depth 1 0.01s | sign of a - 24*c - 1 { ; }
+proved | 7 709 | slot d | depth 1 0.01s | sign of a - 24*c - 1 { ; }
+proved | 54 971 | slot c | depth 3 0.43s | gap c,d { ; a | 24 { ; } ; sign of a - 24*d { ; } ; gcd a,c { ; t2 | 24 { ; } ; } ; }
+proved | 7 666 | slot a | depth 3 0.13s | gcd a,c { ; t2 | 24 { ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; } ; }
+proved | 54 971 | slot d | depth 3 0.35s | gap c,d { ; a | 24 { ; } ; sign of a - 24*d { ; } ; gcd a,c { ; t2 | 24 { ; } ; } ; }
+proved | 54 689 | slot b | depth 3 1.00s | sign of b - c - 24 { ; gcd c,d { ; t3 | 24 { ; } ; } ; }
+proved | 7 666 | slot b | depth 3 0.12s | gcd a,c { ; t2 | 24 { ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; } ; }
+open | 54 689 | slot d | depth 3 1.00s | 
+proved | 7 666 | slot c | depth 3 0.12s | gcd a,c { ; t2 | 24 { ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; } ; }
+proved | 787 1020 | slot a | depth 3 0.05s | sign of 24*a - c + 1 { ; gap b,t0 { ; (25*b + 25*t1 - 25) | -25*t1 + 25 { ; } ; } ; }
+proved | 7 666 | slot d | depth 3 0.13s | gcd a,c { ; t2 | 24 { ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; sign of -24*t0 + t3 { ; } ; } ; }
+proved | 54 971 | slot b | depth 3 0.82s | gap c,d { ; a | 24 { ; } ; sign of a - 24*d { ; } ; gcd a,c { ; t2 | 24 { ; } ; } ; }
+proved | 787 1020 | slot d | depth 3 0.05s | sign of 24*a - c + 1 { ; gap b,t0 { ; (25*b + 25*t1 - 25) | -25*t1 + 25 { ; } ; } ; }
+proved | 787 1020 | slot c | depth 3 0.10s | sign of 24*a - c + 1 { ; gap b,t0 { ; (25*b + 25*t1 - 25) | -25*t1 + 25 { ; } ; } ; }
+proved | 787 1049 | slot b | depth 3 0.05s | sign of 24*b - c - 1 { ; gap a,t0 { ; (25*a + 25*t1 + 25) | 25*t1 + 25 { ; } ; } ; }
+proved | 787 1049 | slot c | depth 3 0.06s | sign of 24*b - c - 1 { ; gap a,t0 { ; (25*a + 25*t1 + 25) | 25*t1 + 25 { ; } ; } ; }
+proved | 787 1049 | slot d | depth 3 0.05s | sign of 24*b - c - 1 { ; gap a,t0 { ; (25*a + 25*t1 + 25) | 25*t1 + 25 { ; } ; } ; }
+open | 54 696 | slot c | depth 3 1.00s | 
+proved | 803 1031 | slot b | depth 3 0.11s | gcd a,b { ; sign of 24*t0 - t3 { ; (24*t1 + 24*t2^2*t4 + 24*t2) | -24*t2*t4 - 24 { ; } ; } ; }
+proved | 803 1031 | slot d | depth 3 0.10s | gcd a,b { ; sign of 24*t0 - t3 { ; (24*t1 + 24*t2^2*t4 + 24*t2) | -24*t2*t4 - 24 { ; } ; } ; }
+proved | 811 1107 | slot a | depth 2 0.07s | sign of 24*a - d { ; (576*c - 24) | -24*b + 576*t0 { ; } ; }
+proved | 811 1107 | slot b | depth 2 0.07s | sign of 24*a - d { ; (576*c - 24) | -24*b + 576*t0 { ; } ; }
+proved | 9 405 | slot a | depth 1 0.00s | sign of -24*b + d { ; }
+proved | 9 405 | slot b | depth 1 0.00s | sign of -24*b + d { ; }
+proved | 803 1031 | slot a | depth 3 0.20s | gcd a,b { ; sign of 24*t0 - t3 { ; (24*t1 + 24*t2^2*t4 + 24*t2) | -24*t2*t4 - 24 { ; } ; } ; }
+proved | 9 405 | slot c | depth 1 0.00s | sign of -24*b + d { ; }
+proved | 811 1107 | slot d | depth 2 0.07s | sign of 24*a - d { ; (576*c - 24) | -24*b + 576*t0 { ; } ; }
+proved | 9 405 | slot d | depth 1 0.00s | sign of -24*b + d { ; }
+proved | 9 685 | slot a | depth 1 0.00s | sign of b - 24*c { ; }
+proved | 9 685 | slot b | depth 1 0.00s | sign of b - 24*c { ; }
+proved | 9 685 | slot d | depth 1 0.00s | sign of b - 24*c { ; }
+proved | 9 685 | slot c | depth 1 0.01s | sign of b - 24*c { ; }
+proved | 803 1031 | slot c | depth 3 0.22s | gcd a,b { ; sign of 24*t0 - t3 { ; (24*t1 + 24*t2^2*t4 + 24*t2) | -24*t2*t4 - 24 { ; } ; } ; }
+proved | 811 1107 | slot c | depth 2 0.13s | sign of 24*a - d { ; (576*c - 24) | -24*b + 576*t0 { ; } ; }
+proved | 12 1097 | slot a | depth 2 0.11s | (24*a*d - 575*d) | -576*a^2 + 13800*a { ; a | 575 { ; } ; sign of -a + 24 { ; } ; a | 575 { ; } ; a | 575 { ; } ; }
+proved | 12 653 | slot a | depth 1 0.00s | sign of 24*c - d { ; }
+proved | 12 655 | slot a | depth 1 0.00s | sign of -24*c + d { ; }
+proved | 12 691 | slot a | depth 1 0.00s | sign of b - 24*c { ; }
+proved | 787 1020 | slot b | depth 4 0.53s | sign of 24*a - c + 1 { ; (25*t0 - 25) | 625*b { ; gcd b,t1 { ; t2 = 0 mod t5 { ; } ; } ; } ; }
+open | 7 597 | slot d | depth 3 1.00s | 
+open | 787 1049 | slot a | depth 4 1.00s | 
+open | 12 1124 | slot a | depth 4 1.00s | 
+open | 12 1125 | slot a | depth 3 1.00s | 
+open | 12 598 | slot a | depth 4 1.00s | 
+open | 12 627 | slot a | depth 3 1.00s | 
+open | 12 696 | slot a | depth 4 1.00s | 
+open | 12 705 | slot a | depth 4 1.00s | 
+open | 12 708 | slot a | depth 4 1.00s | 
+open | 12 746 | slot a | depth 3 1.00s | 
+open | 13 105 | slot b | depth 4 1.00s | 
+open | 12 747 | slot a | depth 4 1.00s | 
+open | 13 1097 | slot b | depth 3 1.00s | 
+open | 13 329 | slot a | depth 4 1.00s | 
+proved | 156 469 | slot a | depth 1 0.01s | sign of -24*b + c { ; }
+open | 15 105 | slot b | depth 4 1.00s | 
+open | 15 107 | slot b | depth 4 1.00s | 
+open | 15 1097 | slot b | depth 3 1.00s | 
+proved | 164 1011 | slot a | depth 2 0.07s | (-24*a*d + a + 576*d - 24) | 24*d^2 - d { ; sign of a - 24 { ; } ; sign of -a + 24 { ; } ; }
+proved | 164 1045 | slot a | depth 2 0.05s | sign of a - 24 { ; sign of b - c { ; } ; gap b,c { ; } ; }
+open | 15 133 | slot b | depth 4 1.00s | 
+proved | 164 1068 | slot a | depth 2 0.13s | sign of a - 24 { ; sign of b - c { ; } ; gap b,c { ; } ; }
+proved | 164 1077 | slot a | depth 2 0.12s | (-24*a*d + a + 576*d - 24) | -24*d^2 + d { ; sign of -a + 24 { ; } ; sign of a - 24 { ; } ; }
+proved | 15 47 | slot d | depth 3 0.98s | (24*b*d - 24*b) | -576*b^2 { ; gcd b,t0 { ; t3 | 24 { ; } ; } ; }
+open | 15 135 | slot b | depth 4 1.00s | 
+open | 156 247 | slot a | depth 3 1.00s | 
+open | 156 781 | slot a | depth 3 1.01s | 
+open | 156 900 | slot a | depth 4 1.00s | 
+open | 156 983 | slot a | depth 3 1.00s | 
+open | 164 1050 | slot c | depth 4 1.00s | 
+proved | 164 463 | slot a | depth 3 0.24s | sign of a - 24 { ; sign of b - c { ; (c*t1 - c + t1^2 + 23*t1 - 24) | -t1^2 - 23*t1 + 24 { ; } ; } ; gap b,c { ; (b*t1 + b + 24*t1 + 24) | t1^2 - 23*t1 - 24 { ; } ; } ; }
+proved | 164 1157 | slot a | depth 3 0.45s | sign of b - c { ; sign of a - 24 { ; (24*c*t1 - 24) | -24*t1 - 1152 { ; } ; } ; t0=1 or more { ; sign of -a + 24 { ; } ; } ; }
+proved | 164 487 | slot a | depth 3 0.38s | sign of a - 24*b { ; (-24*b*t0 - t0^2 + 24*t0 - 1) | 24*t0^2 - 576*t0 + 24 { ; gap b,t0 { ; } ; t0 | 1 { ; } ; } ; }
+open | 164 1127 | slot c | depth 4 1.00s | 
+open | 164 1143 | slot b | depth 4 1.00s | 
+open | 164 1165 | slot a | depth 3 1.01s | 
+open | 164 182 | slot a | depth 3 1.00s | 
+open | 164 270 | slot a | depth 4 1.00s | 
+proved | 164 678 | slot a | depth 3 0.21s | sign of b - c { ; (a*c + 24*a - 24*c - 577) | 23*a - 577 { ; sign of a - 24 { ; } ; a | 577 { ; } ; sign of a - 24 { ; } ; } ; t0=1 or more { ; (c*t0 + c + 24*t0 + 24) | -t0^2 - 25*t0 - 24 { ; } ; } ; }
+open | 164 484 | slot b | depth 4 1.00s | 
+open | 164 486 | slot a | depth 4 1.00s | 
+proved | 164 709 | slot a | depth 3 0.39s | sign of a - 24*c { ; (-24*c*t0 - t0^2 + 24*t0 + 1) | -24*t0^2 + 576*t0 + 24 { ; t0 | 1 { ; } ; gap c,t0 { ; } ; } ; }
+open | 164 519 | slot a | depth 4 1.00s | 
+open | 164 543 | slot b | depth 3 1.00s | 
+open | 164 543 | slot c | depth 3 1.00s | 
+open | 164 547 | slot a | depth 3 1.00s | 
+open | 164 553 | slot b | depth 3 1.00s | 
+proved | 164 785 | slot a | depth 2 0.11s | sign of a - 24 { ; sign of b - c { ; } ; gap b,c { ; } ; }
+proved | 164 782 | slot a | depth 2 0.19s | gap b,c { ; (25*c*t0 - c + 24*t0^2 - t0) | -24*t0^2 { ; } ; sign of -a + 24 { ; } ; }
+open | 164 706 | slot c | depth 4 1.00s | 
+open | 164 725 | slot a | depth 4 1.00s | 
+proved | 164 951 | slot b | depth 3 0.24s | gap a,b { ; gap b,c { ; sign of -b - t0 + 24 { ; } ; } ; gap a,c { ; sign of t0 - t1 { ; } ; } ; }
+open | 164 740 | slot a | depth 3 1.00s | 
+open | 164 745 | slot c | depth 3 1.00s | 
+open | 164 781 | slot a | depth 3 1.00s | 
+open | 164 857 | slot a | depth 3 1.00s | 
+open | 164 897 | slot a | depth 5 1.00s | 
+proved | 165 1050 | slot b | depth 1 0.00s | sign of -b + c { ; }
+open | 164 900 | slot a | depth 3 1.00s | 
+open | 164 951 | slot a | depth 4 1.00s | 
+open | 164 953 | slot b | depth 4 1.00s | 
+open | 164 953 | slot c | depth 4 1.00s | 
+open | 164 965 | slot b | depth 4 1.00s | 
+proved | 165 1116 | slot b | depth 3 0.71s | gap b,c { ; (a*b - 24*a + 25*b - 600) | -a^2 - 25*a { ; sign of b - 24 { ; } ; sign of -b + 24 { ; } ; } ; }
+open | 164 965 | slot c | depth 4 1.01s | 
+open | 164 983 | slot a | depth 3 1.00s | 
+open | 165 1108 | slot b | depth 4 1.00s | 
+open | 165 1169 | slot a | depth 3 1.00s | 
+open | 165 484 | slot b | depth 4 1.00s | 
+open | 165 486 | slot a | depth 4 1.00s | 
+open | 165 486 | slot b | depth 4 1.00s | 
+open | 165 543 | slot b | depth 3 1.00s | 
+open | 165 543 | slot c | depth 3 1.00s | 
+open | 165 706 | slot c | depth 4 1.00s | 
+open | 165 738 | slot b | depth 4 1.00s | 
+open | 165 738 | slot c | depth 4 1.00s | 
+open | 165 953 | slot b | depth 4 1.00s | 
+open | 165 953 | slot c | depth 4 1.00s | 
+open | 165 965 | slot b | depth 4 1.00s | 
+proved | 167 1050 | slot b | depth 3 0.77s | (24*a*c - 576*a - c + 24) | 24*a^2 - a { ; gap b,c { ; sign of b + t1 - 24 { ; } ; } ; }
+open | 165 965 | slot c | depth 4 1.00s | 
+proved | 173 487 | slot d | depth 1 0.01s | sign of a - 24*b { ; }
+open | 166 404 | slot d | depth 3 1.00s | 
+proved | 174 469 | slot d | depth 2 0.02s | sign of -24*b + c { ; d | 24 { ; } ; }
+proved | 174 467 | slot d | depth 3 0.10s | sign of -b + c - 24 { ; d | 24 { ; t0 | 24 { ; } ; t0 | 12 { ; } ; t0 | 8 { ; } ; t0 | 6 { ; } ; t0 | 4 { ; } ; t0 | 3 { ; } ; t0 | 2 { ; } ; t0 | 1 { ; } ; } ; }
+proved | 167 1116 | slot b | depth 3 0.66s | gap b,c { ; (24*a*b - 576*a + b - 24) | -24*a^2 - a { ; sign of b - 24 { ; } ; sign of -b + 24 { ; } ; } ; }
+proved | 181 1079 | slot b | depth 1 0.01s | sign of -a + d - 24 { ; }
+open | 167 1108 | slot b | depth 3 1.00s | 
+proved | 181 1103 | slot a | depth 3 0.45s | gap a,d { ; (24*c*t0 - 576*c - 24*t0 + 576) | 24*c^2 - 24*c { ; sign of -t0 + 24 { ; } ; sign of t0 - 24 { ; } ; } ; }
+open | 167 1169 | slot a | depth 3 1.00s | 
+open | 167 655 | slot b | depth 3 1.00s | 
+open | 167 892 | slot a | depth 3 1.00s | 
+open | 173 1020 | slot c | depth 3 1.00s | 
+open | 180 261 | slot a | depth 4 1.00s | 
+open | 181 1084 | slot b | depth 3 1.00s | 
+proved | 181 1103 | slot d | depth 3 0.58s | gap a,d { ; (24*c*t0 - 576*c - 24*t0 + 576) | 24*c^2 - 24*c { ; sign of -t0 + 24 { ; } ; sign of t0 - 24 { ; } ; } ; }
+open | 181 1103 | slot b | depth 4 1.00s | 
+proved | 181 263 | slot b | depth 3 0.39s | sign of -24*a + b { ; (-24*a*t0 - t0^2 + 1) | -24*t0^2 + 13824*t0 + 24 { ; t0 | 1 { ; } ; gap a,t0 { ; } ; } ; }
+open | 181 1114 | slot b | depth 3 1.00s | 
+open | 181 519 | slot d | depth 4 1.00s | 
+open | 182 1001 | slot d | depth 4 1.00s | 
+open | 182 1002 | slot d | depth 2 1.00s | 
+open | 182 1003 | slot d | depth 2 1.00s | 
+open | 182 1077 | slot d | depth 4 1.00s | 
+open | 182 1111 | slot d | depth 3 1.00s | 
+open | 182 1115 | slot d | depth 3 1.00s | 
+proved | 182 1118 | slot b | depth 3 0.79s | gcd a,b { ; (24*d*t0^2*t2 - 24*t0*t2*t3) | -576*t0*t2*t3 { ; t1 | 24 { ; } ; t1 | 24 { ; } ; } ; }
+proved | 182 1118 | slot c | depth 3 0.80s | gcd a,b { ; (24*d*t0^2*t2 - 24*t0*t2*t3) | -576*t0*t2*t3 { ; t1 | 24 { ; } ; t1 | 24 { ; } ; } ; }
+open | 182 1118 | slot d | depth 3 1.00s | 
+open | 182 1121 | slot d | depth 4 1.00s | 
+open | 182 1147 | slot d | depth 3 1.00s | 
+open | 182 1156 | slot d | depth 3 1.00s | 
+open | 182 534 | slot c | depth 2 1.00s | 
+open | 182 708 | slot a | depth 3 1.00s | 
+proved | 183 1042 | slot b | depth 3 0.14s | sign of -24*a + d { ; (24*a*t0 + t0^2 - 1) | t0^2 - 577 { ; t0 | 577 { ; } ; } ; }
+proved | 183 1079 | slot b | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 1090 | slot b | depth 1 0.00s | sign of -24*a + d { ; }
+proved | 183 1102 | slot b | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 1109 | slot a | depth 1 0.01s | sign of -24*a + d { ; }
+open | 182 770 | slot d | depth 3 1.00s | 
+proved | 183 841 | slot a | depth 2 0.09s | a=1 or more { ; sign of -24*a + d { ; } ; }
+proved | 183 841 | slot b | depth 2 0.05s | b=1 or more { ; (-24*a + 1) | 14400 { ; } ; sign of -24*a + d { ; } ; }
+proved | 183 885 | slot d | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 182 903 | slot c | depth 3 0.56s | gcd a,b { ; (-24*d*t0^2 + 24*t0*t3) | 576*t0^2 { ; t1 | 24 { ; } ; t1 | 24 { ; } ; } ; }
+proved | 183 889 | slot a | depth 1 0.01s | sign of -24*a + d { ; }
+proved | 183 889 | slot b | depth 1 0.01s | sign of -24*a + d { ; }
+open | 182 805 | slot c | depth 4 1.00s | 
+proved | 22 469 | slot d | depth 2 0.01s | sign of -24*b + c { ; d | 24 { ; } ; }
+proved | 22 366 | slot d | depth 3 0.04s | sign of 24*b - c { ; d | 24 { ; t0 | 24 { ; } ; t0 | 12 { ; } ; t0 | 8 { ; } ; t0 | 6 { ; } ; t0 | 4 { ; } ; t0 | 3 { ; } ; t0 | 2 { ; } ; t0 | 1 { ; } ; } ; }
+open | 182 813 | slot a | depth 3 1.00s | 
+open | 182 843 | slot d | depth 3 1.00s | 
+open | 182 851 | slot d | depth 3 1.01s | 
+open | 182 903 | slot d | depth 3 1.01s | 
+proved | 25 1046 | slot c | depth 3 0.67s | (-b*c + 24*b - c + 24) | b^3 + 2*b^2 + b { ; sign of -c + 24 { ; sign of d - t1 - 24 { ; } ; } ; t0=1 or more { ; gcd b,t0 { ; } ; } ; }
+open | 183 1109 | slot b | depth 3 1.00s | 
+proved | 22 535 | slot a | depth 3 0.87s | sign of 24*c - d { ; a | 24 { ; t0=1 or more { ; } ; } ; }
+open | 22 534 | slot a | depth 3 1.00s | 
+proved | 25 1074 | slot b | depth 4 0.94s | sign of -c + d { ; b = -576 mod t0 { ; t1 | 13800 { ; t0 | 13801 { ; } ; t0 | 6901 { ; } ; t0 | 4601 { ; } ; t0 | 3451 { ; } ; t0 | 2761 { ; } ; t0 | 767 { ; } ; t0 | 863 { ; } ; t0 | 1381 { ; } ; t0 | 1151 { ; } ; t0 | 307 { ; } ; t0 | 691 { ; } ; t0 | 601 { ; } ; t0 | 553 { ; } ; t0 | 461 { ; } ; t0 | 173 { ; } ; t0 | 301 { ; } ; t0 | 277 { ; } ; t0 | 77 { ; } ; t0 | 67 { ; } ; t0 | 185 { ; } ; t0 | 151 { ; } ; t0 | 139 { ; } ; t0 | 121 { ; } ; t0 | 29 { ; } ; t0 | 101 { ; } ; t0 | 31 { ; } ; t0 | 19 { ; } ; t0 | 35 { ; } ; t0 | 61 { ; } ; t0 | 17 { ; } ; t0 | 47 { ; } ; t0 | 41 { ; } ; t0 | 31 { ; } ; t0 | 13 { ; } ; t0 | 25 { ; } ; } ; } ; }
+open | 25 1093 | slot c | depth 4 1.00s | 
+open | 25 1093 | slot d | depth 4 1.00s | 
+open | 25 1118 | slot b | depth 3 1.00s | 
+open | 25 143 | slot d | depth 4 1.00s | 
+open | 25 165 | slot b | depth 3 1.00s | 
+open | 25 167 | slot b | depth 4 1.00s | 
+open | 25 191 | slot c | depth 4 1.00s | 
+open | 25 193 | slot c | depth 3 1.00s | 
+open | 25 195 | slot c | depth 4 1.00s | 
+open | 25 199 | slot c | depth 3 1.00s | 
+open | 25 231 | slot b | depth 3 1.00s | 
+open | 25 243 | slot b | depth 4 1.00s | 
+open | 25 243 | slot d | depth 4 1.00s | 
+open | 25 247 | slot d | depth 4 1.00s | 
+open | 25 598 | slot b | depth 4 1.00s | 
+proved | 27 313 | slot d | depth 1 0.01s | sign of -a + 24*b { ; }
+proved | 27 487 | slot d | depth 1 0.01s | sign of a - 24*b { ; }
+proved | 27 81 | slot b | depth 2 0.04s | sign of a - b + 24 { ; t0=1 or more { ; } ; }
+proved | 27 81 | slot c | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 27 81 | slot d | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 27 84 | slot d | depth 1 0.01s | sign of -a + b + 24 { ; }
+open | 25 666 | slot b | depth 7 1.00s | 
+open | 25 679 | slot c | depth 3 1.00s | 
+open | 25 687 | slot b | depth 3 1.00s | 
+open | 25 687 | slot c | depth 3 1.00s | 
+open | 25 740 | slot d | depth 4 1.00s | 
+open | 27 1021 | slot d | depth 3 1.00s | 
+proved | 28 971 | slot a | depth 1 0.01s | sign of a - 24*d { ; }
+open | 27 1047 | slot d | depth 3 1.00s | 
+open | 27 841 | slot c | depth 3 1.00s | 
+proved | 29 143 | slot d | depth 1 0.01s | sign of 24*a - c { ; }
+proved | 29 247 | slot d | depth 1 0.01s | sign of -24*a + c { ; }
+open | 27 869 | slot c | depth 3 1.00s | 
+proved | 29 366 | slot d | depth 1 0.00s | sign of 24*b - c { ; }
+proved | 29 469 | slot d | depth 1 0.00s | sign of -24*b + c { ; }
+proved | 29 269 | slot c | depth 2 0.06s | sign of -a - 24 { ; gcd d,t0 { ; } ; }
+open | 28 479 | slot a | depth 3 1.01s | 
+open | 28 482 | slot b | depth 5 1.00s | 
+open | 28 696 | slot a | depth 3 1.01s | 
+open | 28 705 | slot a | depth 4 1.00s | 
+proved | 33 685 | slot a | depth 1 0.00s | sign of b - 24*c { ; }
+open | 29 1097 | slot b | depth 3 1.00s | 
+open | 29 1165 | slot a | depth 3 1.00s | 
+open | 29 880 | slot b | depth 4 1.00s | 
+open | 31 1097 | slot b | depth 3 1.00s | 
+open | 31 1115 | slot b | depth 3 1.00s | 
+open | 33 683 | slot a | depth 4 1.00s | 
+proved | 38 511 | slot b | depth 3 0.11s | sign of -c + d - 24 { ; b | 24 { ; t0 | 24 { ; } ; t0 | 12 { ; } ; t0 | 8 { ; } ; t0 | 6 { ; } ; t0 | 4 { ; } ; t0 | 3 { ; } ; t0 | 2 { ; } ; t0 | 1 { ; } ; } ; }
+open | 33 683 | slot b | depth 4 1.00s | 
+proved | 38 653 | slot b | depth 3 0.10s | sign of 24*c - d { ; b | 24 { ; t0 | 24 { ; } ; t0 | 12 { ; } ; t0 | 8 { ; } ; t0 | 6 { ; } ; t0 | 4 { ; } ; t0 | 3 { ; } ; t0 | 2 { ; } ; t0 | 1 { ; } ; } ; }
+open | 35 191 | slot c | depth 3 1.00s | 
+open | 35 387 | slot c | depth 4 1.00s | 
+open | 35 387 | slot d | depth 4 1.00s | 
+open | 35 654 | slot c | depth 3 1.00s | 
+open | 35 654 | slot d | depth 3 1.00s | 
+proved | 44 511 | slot a | depth 2 0.06s | gap c,d { ; sign of t0 - 24 { ; } ; }
+open | 37 189 | slot c | depth 4 1.00s | 
+proved | 44 655 | slot a | depth 1 0.01s | sign of -24*c + d { ; }
+proved | 44 691 | slot a | depth 1 0.01s | sign of b - 24*c { ; }
+proved | 39 167 | slot c | depth 3 0.85s | d = 0 mod a { ; (24*a*t0 - 24) | 24*t0^2 - 13824 { ; gap a,t0 { ; } ; } ; }
+proved | 44 747 | slot a | depth 2 0.08s | sign of -b + 24*d { ; gcd d,t0 { ; } ; }
+open | 39 191 | slot c | depth 3 1.00s | 
+open | 39 347 | slot c | depth 3 1.00s | 
+open | 39 387 | slot c | depth 4 1.00s | 
+open | 39 387 | slot d | depth 4 1.00s | 
+open | 39 891 | slot d | depth 3 1.00s | 
+open | 44 535 | slot a | depth 3 1.00s | 
+proved | 49 1013 | slot c | depth 1 0.01s | sign of a - b + 24 { ; }
+proved | 49 1013 | slot d | depth 1 0.01s | sign of a - b + 24 { ; }
+open | 44 708 | slot a | depth 3 1.00s | 
+open | 45 811 | slot a | depth 3 1.00s | 
+proved | 49 1047 | slot a | depth 3 0.34s | gap a,b { ; (24*d*t0 - 576*d - 24*t0 + 576) | -24*d^2 + 24*d { ; sign of t0 - 24 { ; } ; sign of -t0 + 24 { ; } ; } ; }
+open | 45 879 | slot a | depth 3 1.00s | 
+open | 45 879 | slot b | depth 3 1.00s | 
+open | 47 598 | slot a | depth 3 1.00s | 
+proved | 49 1047 | slot b | depth 3 0.44s | gap a,b { ; (24*d*t0 - 576*d - 24*t0 + 576) | -24*d^2 + 24*d { ; sign of t0 - 24 { ; } ; sign of -t0 + 24 { ; } ; } ; }
+proved | 49 970 | slot b | depth 2 0.01s | sign of a - b + 24 { ; gap b,c { ; } ; }
+proved | 49 970 | slot c | depth 2 0.01s | sign of a - b + 24 { ; gap b,c { ; } ; }
+open | 47 686 | slot c | depth 3 1.00s | 
+proved | 51 1026 | slot c | depth 1 0.00s | sign of 24*a - b { ; }
+proved | 51 1034 | slot c | depth 3 0.04s | sign of 24*a - b { ; c | 24 { ; t0 | 23 { ; } ; t0 | 11 { ; } ; t0 | 7 { ; } ; t0 | 5 { ; } ; t0 | 3 { ; } ; t0 | 2 { ; } ; t0 | 1 { ; } ; } ; }
+proved | 49 247 | slot c | depth 3 0.33s | sign of -24*a + c { ; (-24*a*t0 - t0^2 - 1) | 24*t0^2 - 13824*t0 + 24 { ; gap a,t0 { ; } ; t0 | 1 { ; } ; } ; }
+proved | 51 1093 | slot a | depth 2 0.02s | sign of 24*a - b { ; a=1 or more { ; } ; }
+proved | 51 1093 | slot c | depth 2 0.10s | c=1 or more { ; (-24*a - 1) | -13248 { ; } ; sign of 24*a - b { ; } ; }
+open | 47 690 | slot b | depth 3 1.00s | 
+proved | 49 215 | slot d | depth 3 0.62s | gcd b,d { ; (-24*a*t0 - t0^2*t2) | -24*a*t0*t3 { ; t1 | 1 { ; } ; } ; }
+proved | 51 1113 | slot a | depth 1 0.01s | sign of 24*a - b { ; }
+proved | 51 1113 | slot c | depth 1 0.01s | sign of 24*a - b { ; }
+open | 49 143 | slot c | depth 3 1.00s | 
+open | 49 725 | slot b | depth 4 1.00s | 
+open | 49 763 | slot a | depth 4 1.00s | 
+open | 51 1013 | slot c | depth 3 1.00s | 
+open | 51 1047 | slot c | depth 3 1.00s | 
+proved | 51 455 | slot c | depth 1 0.00s | sign of 24*a - b { ; }
+open | 51 1108 | slot b | depth 3 1.00s | 
+open | 51 1112 | slot b | depth 3 1.00s | 
+open | 51 1163 | slot b | depth 3 1.00s | 
+proved | 51 224 | slot a | depth 3 0.63s | sign of 24*a - b { ; (a*c - a - 24*c + 24) | c^2 - c { ; sign of -a + 24 { ; } ; sign of a - 24 { ; } ; } ; }
+proved | 51 856 | slot d | depth 2 0.02s | sign of 24*a - b { ; (25*c*t0 - 600) | 600 { ; } ; }
+open | 51 181 | slot b | depth 3 1.00s | 
+open | 51 213 | slot b | depth 3 1.00s | 
+open | 51 450 | slot b | depth 3 1.00s | 
+open | 51 462 | slot b | depth 3 1.00s | 
+open | 51 817 | slot c | depth 4 1.00s | 
+open | 51 817 | slot d | depth 4 1.00s | 
+open | 51 833 | slot c | depth 3 1.00s | 
+open | 51 896 | slot b | depth 4 1.00s | 
+open | 51 896 | slot c | depth 4 1.00s | 
+open | 51 897 | slot b | depth 4 1.00s | 
+open | 51 897 | slot c | depth 4 1.00s | 
+open | 51 919 | slot d | depth 4 1.00s | 
+proved | 53 247 | slot c | depth 1 0.01s | sign of -24*a + c { ; }
+open | 51 967 | slot b | depth 4 1.00s | 
+open | 51 967 | slot c | depth 4 1.00s | 
+open | 51 970 | slot b | depth 4 1.00s | 
+open | 51 970 | slot c | depth 4 1.00s | 
+open | 517 891 | slot a | depth 3 1.00s | 
+open | 519 1155 | slot d | depth 4 1.00s | 
+proved | 530 1040 | slot a | depth 3 0.66s | gcd a,b { ; t2 | 24 { ; t1=1 or more { ; } ; } ; }
+open | 519 901 | slot d | depth 4 1.00s | 
+open | 53 812 | slot a | depth 4 1.00s | 
+open | 531 805 | slot b | depth 3 1.00s | 
+open | 54 1045 | slot b | depth 3 1.00s | 
+open | 54 1098 | slot b | depth 3 1.00s | 
+open | 54 1117 | slot d | depth 4 1.00s | 
+open | 54 1169 | slot b | depth 3 1.00s | 
+open | 54 370 | slot b | depth 4 1.00s | 
+open | 54 389 | slot b | depth 3 1.00s | 
+open | 54 462 | slot b | depth 3 1.00s | 
+open | 54 466 | slot b | depth 4 1.00s | 
+open | 54 470 | slot b | depth 3 1.00s | 
+proved | 54 861 | slot d | depth 2 0.06s | sign of -d + 24 { ; sign of a - b { ; } ; gap a,b { ; } ; }
+open | 54 482 | slot b | depth 4 1.00s | 
+open | 54 534 | slot b | depth 2 1.00s | 
+proved | 6 653 | slot b | depth 3 0.09s | sign of 24*c - d { ; b | 24 { ; t0 | 24 { ; } ; t0 | 12 { ; } ; t0 | 8 { ; } ; t0 | 6 { ; } ; t0 | 4 { ; } ; t0 | 3 { ; } ; t0 | 2 { ; } ; t0 | 1 { ; } ; } ; }
+proved | 6 655 | slot b | depth 2 0.02s | sign of -24*c + d { ; b | 24 { ; } ; }
+open | 54 629 | slot b | depth 4 1.00s | 
+open | 54 630 | slot c | depth 3 1.00s | 
+open | 54 631 | slot b | depth 3 1.00s | 
+open | 54 780 | slot b | depth 4 1.00s | 
+open | 55 890 | slot b | depth 4 1.00s | 
+open | 55 900 | slot a | depth 3 1.00s | 
+open | 60 1031 | slot a | depth 4 1.00s | 
+open | 60 1049 | slot a | depth 3 1.00s | 
+proved | 811 1106 | slot d | depth 2 0.11s | sign of 24*a - d { ; (576*c + 24) | 24*b - 576*t0 { ; } ; }
+open | 61 868 | slot c | depth 3 1.00s | 
+open | 793 1033 | slot d | depth 4 1.00s | 
+open | 805 1038 | slot c | depth 3 1.00s | 
+open | 805 1039 | slot c | depth 3 1.00s | 
+open | 805 1139 | slot a | depth 4 1.00s | 
+open | 809 849 | slot b | depth 3 1.00s | 
+proved | 9 645 | slot a | depth 3 0.08s | sign of 24*c - d { ; a | 24 { ; t0 | 25 { ; } ; t0 | 13 { ; } ; t0 | 9 { ; } ; t0 | 7 { ; } ; t0 | 5 { ; } ; t0 | 4 { ; } ; t0 | 3 { ; } ; t0 | 2 { ; } ; } ; }
+proved | 9 647 | slot a | depth 1 0.01s | sign of -24*c + d { ; }
+open | 811 1167 | slot d | depth 3 1.00s | 
+proved | 9 507 | slot b | depth 4 0.28s | gap c,d { ; (2*b*t0 - 48*b) | -4*b^3 { ; t0=1 or more { ; gcd b,t1 { ; } ; } ; sign of t0 - 24 { ; gap c,t2 { ; } ; } ; } ; }
+open | 811 881 | slot a | depth 3 1.00s | 
+open | 813 1089 | slot b | depth 3 1.00s | 
+open | 813 893 | slot b | depth 3 1.00s | 
+open | 857 1116 | slot b | depth 3 1.00s | 
+open | 865 1107 | slot b | depth 3 1.00s | 

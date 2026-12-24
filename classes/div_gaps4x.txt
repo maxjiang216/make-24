@@ -1,0 +1,450 @@
+open | 3 420 | slot x | depth 3 1.00s | 
+open | 7 672 | slot x | depth 4 1.00s | 
+open | 9 403 | slot x | depth 4 1.00s | 
+open | 9 683 | slot x | depth 4 1.03s | 
+open | 9 530 | slot x | depth 3 1.03s | 
+open | 9 531 | slot x | depth 4 1.03s | 
+open | 9 617 | slot x | depth 4 1.06s | 
+open | 7 690 | slot x | depth 3 1.08s | 
+open | 9 731 | slot x | depth 3 1.00s | 
+open | 9 743 | slot x | depth 4 1.00s | 
+open | 9 744 | slot x | depth 4 1.00s | 
+open | 9 1094 | slot x | depth 4 1.00s | 
+open | 9 1105 | slot x | depth 4 1.00s | 
+open | 13 197 | slot x | depth 4 1.00s | 
+open | 13 358 | slot x | depth 4 1.00s | 
+open | 9 869 | slot x | depth 4 1.20s | 
+open | 13 582 | slot x | depth 3 1.00s | 
+open | 13 598 | slot x | depth 3 1.00s | 
+open | 13 627 | slot x | depth 3 1.00s | 
+open | 13 646 | slot x | depth 4 1.00s | 
+open | 13 654 | slot x | depth 4 1.00s | 
+open | 13 666 | slot x | depth 4 1.00s | 
+open | 13 672 | slot x | depth 4 1.00s | 
+open | 13 702 | slot x | depth 3 1.00s | 
+open | 13 746 | slot x | depth 3 1.00s | 
+open | 13 708 | slot x | depth 3 1.00s | 
+open | 13 747 | slot x | depth 4 1.02s | 
+open | 13 785 | slot x | depth 3 1.00s | 
+open | 13 1157 | slot x | depth 4 1.00s | 
+open | 15 199 | slot x | depth 4 1.00s | 
+open | 15 582 | slot x | depth 4 1.00s | 
+open | 15 646 | slot x | depth 4 1.00s | 
+open | 15 666 | slot x | depth 4 1.00s | 
+open | 15 684 | slot x | depth 4 1.00s | 
+open | 15 690 | slot x | depth 3 1.00s | 
+open | 15 733 | slot x | depth 3 1.00s | 
+open | 15 746 | slot x | depth 3 1.01s | 
+open | 15 747 | slot x | depth 3 1.00s | 
+open | 15 823 | slot x | depth 3 1.13s | 
+open | 15 893 | slot x | depth 3 1.01s | 
+open | 15 1107 | slot x | depth 3 1.00s | 
+open | 23 850 | slot x | depth 3 1.00s | 
+open | 24 541 | slot x | depth 7 1.00s | 
+open | 24 812 | slot x | depth 4 1.00s | 
+open | 25 506 | slot x | depth 6 1.00s | 
+open | 25 617 | slot x | depth 4 1.10s | 
+open | 25 702 | slot x | depth 4 1.00s | 
+open | 25 737 | slot x | depth 4 1.00s | 
+open | 25 770 | slot x | depth 3 1.00s | 
+open | 25 903 | slot x | depth 3 1.00s | 
+open | 25 934 | slot x | depth 3 1.00s | 
+open | 25 1104 | slot x | depth 4 1.00s | 
+open | 25 999 | slot x | depth 4 1.06s | 
+open | 25 1105 | slot x | depth 4 1.00s | 
+open | 25 1109 | slot x | depth 3 1.00s | 
+open | 27 167 | slot x | depth 3 1.00s | 
+proved | 27 530 | slot x | depth 3 0.70s | gcd a,b { ; t2 | 24 { ; squeeze d<601 { ; } ; squeeze d<601 { ; } ; squeeze d<601 { ; } ; squeeze d<601 { ; } ; squeeze d<601 { ; } ; squeeze d<601 { ; } ; squeeze d<601 { ; } ; squeeze d<601 { ; } ; } ; }
+open | 27 195 | slot x | depth 3 1.01s | 
+open | 27 617 | slot x | depth 3 1.00s | 
+open | 27 770 | slot x | depth 3 1.00s | 
+open | 27 934 | slot x | depth 3 1.00s | 
+open | 27 1104 | slot x | depth 3 1.00s | 
+open | 28 785 | slot x | depth 3 1.00s | 
+open | 28 1156 | slot x | depth 4 1.00s | 
+open | 29 83 | slot x | depth 3 1.02s | 
+open | 29 627 | slot x | depth 3 1.02s | 
+open | 29 784 | slot x | depth 3 1.00s | 
+open | 29 746 | slot x | depth 4 1.03s | 
+open | 29 987 | slot x | depth 3 1.00s | 
+open | 29 1003 | slot x | depth 4 1.00s | 
+open | 31 81 | slot x | depth 3 1.00s | 
+open | 31 269 | slot x | depth 3 1.00s | 
+open | 31 271 | slot x | depth 3 1.00s | 
+open | 31 746 | slot x | depth 3 1.00s | 
+open | 31 987 | slot x | depth 3 1.00s | 
+open | 33 730 | slot x | depth 4 1.00s | 
+open | 33 731 | slot x | depth 4 1.00s | 
+open | 33 744 | slot x | depth 3 1.00s | 
+open | 33 891 | slot x | depth 4 1.00s | 
+open | 35 255 | slot x | depth 3 1.00s | 
+open | 35 389 | slot x | depth 3 1.00s | 
+open | 35 413 | slot x | depth 3 1.00s | 
+open | 35 420 | slot x | depth 4 1.00s | 
+open | 35 690 | slot x | depth 3 1.00s | 
+open | 35 731 | slot x | depth 3 1.00s | 
+open | 35 797 | slot x | depth 4 1.00s | 
+open | 35 819 | slot x | depth 4 1.00s | 
+open | 37 54 | slot x | depth 5 1.01s | 
+open | 37 730 | slot x | depth 3 1.00s | 
+open | 37 731 | slot x | depth 3 1.00s | 
+open | 37 891 | slot x | depth 4 1.00s | 
+open | 39 123 | slot x | depth 3 1.00s | 
+open | 39 389 | slot x | depth 4 1.00s | 
+open | 39 413 | slot x | depth 4 1.00s | 
+open | 39 730 | slot x | depth 3 1.01s | 
+open | 39 797 | slot x | depth 4 1.00s | 
+open | 39 819 | slot x | depth 4 1.00s | 
+open | 39 901 | slot x | depth 3 1.01s | 
+open | 41 345 | slot x | depth 4 1.00s | 
+open | 41 347 | slot x | depth 5 1.00s | 
+open | 41 403 | slot x | depth 4 1.00s | 
+open | 41 530 | slot x | depth 4 1.00s | 
+open | 45 347 | slot x | depth 3 1.00s | 
+open | 41 869 | slot x | depth 4 1.02s | 
+proved | 45 901 | slot x | depth 3 0.54s | gcd b,c { ; t1 | 24 { ; squeeze a<601 { ; } ; squeeze a<601 { ; } ; squeeze a<601 { ; } ; squeeze a<601 { ; } ; squeeze a<601 { ; } ; squeeze a<601 { ; } ; squeeze a<601 { ; } ; squeeze a<601 { ; } ; } ; }
+open | 45 730 | slot x | depth 3 1.00s | 
+open | 45 891 | slot x | depth 3 1.00s | 
+open | 47 730 | slot x | depth 3 1.00s | 
+open | 47 731 | slot x | depth 3 1.00s | 
+open | 47 746 | slot x | depth 3 1.00s | 
+open | 47 747 | slot x | depth 3 1.00s | 
+open | 47 811 | slot x | depth 3 1.00s | 
+proved | 49 549 | slot x | depth 1 0.01s | squeeze b<601 { ; }
+open | 49 231 | slot x | depth 3 1.00s | 
+open | 49 235 | slot x | depth 3 1.00s | 
+proved | 49 449 | slot x | depth 3 0.56s | gcd b,d { ; (-24*a*t0 - 24*t0^2*t2) | -24*a*t0*t3 { ; t1 | 1 { ; } ; } ; }
+open | 49 420 | slot x | depth 3 1.00s | 
+open | 49 444 | slot x | depth 3 1.00s | 
+open | 49 243 | slot x | depth 3 1.08s | 
+open | 49 817 | slot x | depth 4 1.00s | 
+open | 49 844 | slot x | depth 4 1.00s | 
+open | 49 890 | slot x | depth 4 1.00s | 
+open | 49 947 | slot x | depth 3 1.00s | 
+open | 49 983 | slot x | depth 3 1.00s | 
+open | 49 999 | slot x | depth 3 1.00s | 
+proved | 49 1062 | slot x | depth 1 0.01s | squeeze b<601 { ; }
+open | 49 1010 | slot x | depth 4 1.00s | 
+open | 49 1011 | slot x | depth 3 1.00s | 
+open | 49 1012 | slot x | depth 4 1.00s | 
+open | 49 1020 | slot x | depth 4 1.01s | 
+open | 49 1036 | slot x | depth 3 1.00s | 
+open | 49 1053 | slot x | depth 3 1.00s | 
+open | 49 1027 | slot x | depth 4 1.18s | 
+proved | 49 1155 | slot x | depth 3 0.83s | sign of a - b + 24 { ; gcd b,c { ; t2 | 24 { ; } ; } ; }
+open | 49 1104 | slot x | depth 3 1.03s | 
+open | 49 1105 | slot x | depth 3 1.00s | 
+open | 49 1154 | slot x | depth 3 1.00s | 
+open | 51 182 | slot x | depth 4 1.00s | 
+open | 51 183 | slot x | depth 3 1.00s | 
+open | 51 214 | slot x | depth 4 1.00s | 
+open | 51 243 | slot x | depth 3 1.00s | 
+open | 51 420 | slot x | depth 3 1.00s | 
+open | 51 444 | slot x | depth 3 1.00s | 
+open | 51 453 | slot x | depth 3 1.00s | 
+open | 51 691 | slot x | depth 3 1.00s | 
+open | 51 744 | slot x | depth 3 1.00s | 
+open | 51 769 | slot x | depth 3 1.00s | 
+open | 51 781 | slot x | depth 3 1.00s | 
+open | 51 782 | slot x | depth 3 1.00s | 
+open | 51 811 | slot x | depth 3 1.00s | 
+open | 51 812 | slot x | depth 4 1.00s | 
+open | 51 890 | slot x | depth 3 1.01s | 
+open | 51 901 | slot x | depth 3 1.00s | 
+open | 51 982 | slot x | depth 3 1.00s | 
+open | 51 983 | slot x | depth 3 1.00s | 
+open | 51 999 | slot x | depth 3 1.00s | 
+open | 51 1020 | slot x | depth 3 1.00s | 
+open | 51 1031 | slot x | depth 3 1.00s | 
+open | 51 1024 | slot x | depth 3 1.00s | 
+proved | 53 550 | slot x | depth 1 0.01s | squeeze b<601 { ; }
+open | 51 1049 | slot x | depth 3 1.00s | 
+open | 51 1053 | slot x | depth 3 1.00s | 
+open | 51 1097 | slot x | depth 3 1.01s | 
+open | 51 1154 | slot x | depth 3 1.00s | 
+open | 51 1155 | slot x | depth 3 1.01s | 
+proved | 53 1065 | slot x | depth 1 0.01s | squeeze b<601 { ; }
+proved | 53 1086 | slot x | depth 1 0.01s | squeeze b<601 { ; }
+proved | 53 1119 | slot x | depth 1 0.01s | squeeze b<601 { ; }
+open | 51 1160 | slot x | depth 3 1.01s | 
+open | 53 245 | slot x | depth 3 1.00s | 
+open | 53 689 | slot x | depth 4 1.00s | 
+open | 53 743 | slot x | depth 3 1.00s | 
+open | 53 983 | slot x | depth 3 1.00s | 
+open | 53 1020 | slot x | depth 4 1.00s | 
+open | 54 197 | slot x | depth 3 1.00s | 
+open | 54 256 | slot x | depth 4 1.00s | 
+open | 54 471 | slot x | depth 4 1.00s | 
+open | 54 687 | slot x | depth 4 1.00s | 
+open | 54 688 | slot x | depth 3 1.00s | 
+open | 54 691 | slot x | depth 3 1.00s | 
+open | 54 693 | slot x | depth 4 1.00s | 
+open | 54 700 | slot x | depth 3 1.00s | 
+open | 54 773 | slot x | depth 4 1.00s | 
+open | 54 781 | slot x | depth 2 1.00s | 
+open | 54 875 | slot x | depth 4 1.15s | 
+open | 54 959 | slot x | depth 4 1.00s | 
+open | 54 966 | slot x | depth 4 1.00s | 
+open | 54 968 | slot x | depth 4 1.00s | 
+open | 54 974 | slot x | depth 3 1.00s | 
+open | 54 977 | slot x | depth 3 1.00s | 
+proved | 54 1068 | slot x | depth 3 0.62s | gcd a,c { ; t1 | 24 { ; squeeze b<601 { ; } ; squeeze b<601 { ; } ; squeeze b<601 { ; } ; squeeze b<601 { ; } ; squeeze b<601 { ; } ; squeeze b<601 { ; } ; squeeze b<601 { ; } ; squeeze b<601 { ; } ; } ; }
+open | 54 989 | slot x | depth 4 1.00s | 
+open | 54 1000 | slot x | depth 4 1.00s | 
+open | 54 993 | slot x | depth 3 1.23s | 
+open | 54 1042 | slot x | depth 4 1.00s | 
+open | 54 1049 | slot x | depth 3 1.00s | 
+open | 54 1050 | slot x | depth 4 1.00s | 
+open | 54 1071 | slot x | depth 3 1.00s | 
+proved | 54 1088 | slot x | depth 3 0.74s | gcd a,c { ; t1 | 24 { ; squeeze b<601 { ; } ; squeeze b<601 { ; } ; squeeze b<601 { ; } ; squeeze b<601 { ; } ; squeeze b<601 { ; } ; squeeze b<601 { ; } ; squeeze b<601 { ; } ; squeeze b<601 { ; } ; } ; }
+open | 54 1075 | slot x | depth 3 1.00s | 
+open | 54 1096 | slot x | depth 3 1.00s | 
+open | 54 1097 | slot x | depth 3 1.00s | 
+proved | 54 1132 | slot x | depth 3 0.75s | gcd a,c { ; t1 | 24 { ; squeeze b<601 { ; } ; squeeze b<601 { ; } ; squeeze b<601 { ; } ; squeeze b<601 { ; } ; squeeze b<601 { ; } ; squeeze b<601 { ; } ; squeeze b<601 { ; } ; squeeze b<601 { ; } ; } ; }
+open | 54 1108 | slot x | depth 4 1.00s | 
+open | 54 1116 | slot x | depth 4 1.00s | 
+proved | 55 271 | slot x | depth 1 0.01s | squeeze b<601 { ; }
+open | 54 1126 | slot x | depth 4 1.00s | 
+open | 54 1140 | slot x | depth 4 1.00s | 
+proved | 55 487 | slot x | depth 1 0.01s | squeeze b<601 { ; }
+proved | 55 550 | slot x | depth 1 0.01s | squeeze b<601 { ; }
+proved | 55 554 | slot x | depth 1 0.01s | squeeze b<601 { ; }
+open | 54 1142 | slot x | depth 4 1.00s | 
+open | 54 1150 | slot x | depth 4 1.00s | 
+open | 54 1152 | slot x | depth 4 1.00s | 
+open | 55 245 | slot x | depth 3 1.00s | 
+open | 55 247 | slot x | depth 3 1.00s | 
+open | 55 467 | slot x | depth 3 1.00s | 
+open | 55 469 | slot x | depth 4 1.00s | 
+open | 55 689 | slot x | depth 3 1.00s | 
+open | 55 691 | slot x | depth 4 1.00s | 
+open | 55 707 | slot x | depth 3 1.01s | 
+open | 55 709 | slot x | depth 3 1.00s | 
+open | 55 743 | slot x | depth 3 1.00s | 
+proved | 55 1065 | slot x | depth 1 0.01s | squeeze b<601 { ; }
+proved | 55 1069 | slot x | depth 1 0.01s | squeeze b<601 { ; }
+proved | 55 1086 | slot x | depth 1 0.01s | squeeze b<601 { ; }
+open | 55 781 | slot x | depth 3 1.00s | 
+open | 55 868 | slot x | depth 4 1.00s | 
+open | 55 983 | slot x | depth 3 1.00s | 
+proved | 55 1136 | slot x | depth 1 0.01s | squeeze b<601 { ; }
+proved | 55 1119 | slot x | depth 1 0.01s | squeeze b<601 { ; }
+proved | 55 1169 | slot x | depth 1 0.01s | squeeze b<601 { ; }
+open | 55 999 | slot x | depth 3 1.00s | 
+open | 55 1020 | slot x | depth 3 1.00s | 
+open | 55 1031 | slot x | depth 3 1.00s | 
+open | 55 1049 | slot x | depth 4 1.00s | 
+open | 55 1097 | slot x | depth 3 1.01s | 
+open | 55 1115 | slot x | depth 3 1.00s | 
+open | 61 467 | slot x | depth 4 1.00s | 
+open | 61 469 | slot x | depth 4 1.00s | 
+open | 61 1031 | slot x | depth 3 1.00s | 
+open | 157 550 | slot x | depth 3 1.00s | 
+open | 157 554 | slot x | depth 3 1.00s | 
+open | 157 781 | slot x | depth 3 1.00s | 
+open | 157 868 | slot x | depth 4 1.00s | 
+open | 157 872 | slot x | depth 4 1.00s | 
+open | 157 900 | slot x | depth 4 1.00s | 
+open | 157 983 | slot x | depth 3 1.03s | 
+open | 157 999 | slot x | depth 3 1.00s | 
+open | 157 1003 | slot x | depth 3 1.00s | 
+proved | 159 469 | slot x | depth 1 0.01s | squeeze c<601 { ; }
+open | 157 1031 | slot x | depth 4 1.01s | 
+proved | 159 781 | slot x | depth 1 0.01s | squeeze c<601 { ; }
+proved | 159 983 | slot x | depth 1 0.01s | squeeze c<601 { ; }
+open | 157 1020 | slot x | depth 4 1.09s | 
+proved | 159 1031 | slot x | depth 1 0.01s | squeeze c<601 { ; }
+proved | 159 1049 | slot x | depth 1 0.01s | squeeze c<601 { ; }
+open | 157 1049 | slot x | depth 4 1.00s | 
+open | 157 1053 | slot x | depth 4 1.00s | 
+open | 157 1136 | slot x | depth 4 1.00s | 
+open | 157 1165 | slot x | depth 4 1.00s | 
+open | 158 534 | slot x | depth 3 1.00s | 
+open | 159 554 | slot x | depth 3 1.00s | 
+open | 159 1003 | slot x | depth 3 1.00s | 
+open | 164 555 | slot x | depth 3 1.00s | 
+open | 164 746 | slot x | depth 3 1.00s | 
+open | 164 784 | slot x | depth 3 1.00s | 
+open | 164 987 | slot x | depth 3 1.01s | 
+open | 164 1136 | slot x | depth 4 1.00s | 
+open | 165 269 | slot x | depth 3 1.00s | 
+open | 165 404 | slot x | depth 4 1.00s | 
+open | 165 646 | slot x | depth 3 1.00s | 
+open | 165 747 | slot x | depth 3 1.01s | 
+open | 165 781 | slot x | depth 3 1.00s | 
+open | 165 872 | slot x | depth 4 1.00s | 
+open | 165 983 | slot x | depth 3 1.00s | 
+open | 165 1003 | slot x | depth 3 1.00s | 
+proved | 167 245 | slot x | depth 3 0.96s | gap b,c { ; b = 0 mod a { ; t1=1 or more { ; } ; } ; }
+open | 167 269 | slot x | depth 3 1.00s | 
+open | 167 404 | slot x | depth 4 1.00s | 
+open | 167 486 | slot x | depth 3 1.00s | 
+open | 167 535 | slot x | depth 3 1.00s | 
+open | 167 271 | slot x | depth 3 1.11s | 
+open | 167 554 | slot x | depth 3 1.00s | 
+open | 167 732 | slot x | depth 3 1.00s | 
+open | 167 747 | slot x | depth 3 1.00s | 
+open | 167 1003 | slot x | depth 3 1.00s | 
+open | 167 1040 | slot x | depth 3 1.00s | 
+open | 167 1041 | slot x | depth 3 1.00s | 
+open | 167 1069 | slot x | depth 3 1.00s | 
+open | 167 1106 | slot x | depth 3 1.00s | 
+open | 167 1107 | slot x | depth 3 1.00s | 
+open | 172 182 | slot x | depth 5 1.00s | 
+open | 172 550 | slot x | depth 4 1.00s | 
+open | 172 551 | slot x | depth 4 1.08s | 
+open | 173 467 | slot x | depth 3 1.00s | 
+open | 173 550 | slot x | depth 4 1.02s | 
+open | 173 999 | slot x | depth 4 1.00s | 
+open | 175 245 | slot x | depth 4 1.00s | 
+open | 175 247 | slot x | depth 3 1.00s | 
+open | 175 467 | slot x | depth 3 1.00s | 
+open | 175 469 | slot x | depth 3 1.00s | 
+open | 175 487 | slot x | depth 3 1.00s | 
+open | 175 550 | slot x | depth 3 1.01s | 
+open | 175 554 | slot x | depth 3 1.00s | 
+open | 175 868 | slot x | depth 3 1.01s | 
+open | 175 999 | slot x | depth 3 1.01s | 
+open | 175 1003 | slot x | depth 3 1.00s | 
+proved | 180 770 | slot x | depth 1 0.01s | squeeze d<601 { ; }
+proved | 180 771 | slot x | depth 1 0.01s | squeeze d<601 { ; }
+proved | 180 903 | slot x | depth 1 0.01s | squeeze d<601 { ; }
+proved | 180 823 | slot x | depth 1 0.01s | squeeze d<601 { ; }
+open | 175 1020 | slot x | depth 4 1.00s | 
+open | 175 1031 | slot x | depth 3 1.00s | 
+open | 175 1049 | slot x | depth 3 1.00s | 
+open | 180 419 | slot x | depth 4 1.00s | 
+open | 180 530 | slot x | depth 3 1.00s | 
+proved | 181 765 | slot x | depth 1 0.01s | squeeze d<601 { ; }
+open | 180 747 | slot x | depth 3 1.00s | 
+open | 180 1107 | slot x | depth 4 1.00s | 
+proved | 181 985 | slot x | depth 1 0.01s | squeeze d<601 { ; }
+open | 181 530 | slot x | depth 3 1.00s | 
+open | 181 238 | slot x | depth 3 1.05s | 
+open | 181 646 | slot x | depth 4 1.00s | 
+open | 181 742 | slot x | depth 4 1.00s | 
+open | 181 747 | slot x | depth 3 1.00s | 
+open | 181 867 | slot x | depth 3 1.00s | 
+open | 181 996 | slot x | depth 4 1.00s | 
+open | 181 1003 | slot x | depth 3 1.00s | 
+open | 181 1023 | slot x | depth 4 1.00s | 
+open | 181 869 | slot x | depth 3 1.12s | 
+open | 181 1064 | slot x | depth 3 1.00s | 
+open | 181 1076 | slot x | depth 4 1.00s | 
+open | 181 1077 | slot x | depth 3 1.00s | 
+open | 181 1092 | slot x | depth 3 1.00s | 
+open | 181 1109 | slot x | depth 4 1.00s | 
+open | 181 1147 | slot x | depth 3 1.00s | 
+open | 181 1165 | slot x | depth 3 1.00s | 
+open | 181 1078 | slot x | depth 4 1.25s | 
+open | 182 530 | slot x | depth 3 1.00s | 
+proved | 182 782 | slot x | depth 3 0.64s | gcd a,b { ; t1 | 24 { ; squeeze d<601 { ; } ; squeeze d<601 { ; } ; squeeze d<601 { ; } ; squeeze d<601 { ; } ; squeeze d<601 { ; } ; squeeze d<601 { ; } ; squeeze d<601 { ; } ; squeeze d<601 { ; } ; } ; }
+open | 182 721 | slot x | depth 4 1.00s | 
+open | 182 732 | slot x | depth 3 1.00s | 
+open | 182 751 | slot x | depth 4 1.00s | 
+open | 182 784 | slot x | depth 3 1.02s | 
+open | 182 785 | slot x | depth 2 1.01s | 
+open | 182 797 | slot x | depth 3 1.00s | 
+open | 182 819 | slot x | depth 3 1.00s | 
+open | 182 847 | slot x | depth 3 1.00s | 
+open | 182 849 | slot x | depth 3 1.00s | 
+open | 182 865 | slot x | depth 3 1.00s | 
+open | 182 875 | slot x | depth 4 1.00s | 
+open | 182 893 | slot x | depth 3 1.00s | 
+open | 182 895 | slot x | depth 3 1.00s | 
+open | 182 1000 | slot x | depth 4 1.00s | 
+open | 182 1054 | slot x | depth 4 1.00s | 
+open | 182 1056 | slot x | depth 4 1.00s | 
+proved | 182 1085 | slot x | depth 4 0.76s | gap a,c { ; gap d,t0 { ; gcd a,t1 { ; t3 | 576 { ; } ; } ; } ; }
+open | 182 1066 | slot x | depth 4 1.00s | 
+open | 182 1087 | slot x | depth 3 1.00s | 
+open | 182 1091 | slot x | depth 4 1.00s | 
+open | 182 1099 | slot x | depth 4 1.00s | 
+open | 182 1113 | slot x | depth 3 1.00s | 
+open | 182 1126 | slot x | depth 3 1.00s | 
+open | 182 1142 | slot x | depth 4 1.00s | 
+open | 182 1152 | slot x | depth 5 1.00s | 
+open | 182 1159 | slot x | depth 5 1.00s | 
+open | 183 530 | slot x | depth 3 1.00s | 
+open | 183 730 | slot x | depth 3 1.00s | 
+open | 183 743 | slot x | depth 3 1.00s | 
+open | 183 746 | slot x | depth 3 1.00s | 
+open | 183 747 | slot x | depth 3 1.00s | 
+open | 183 869 | slot x | depth 3 1.00s | 
+open | 183 1003 | slot x | depth 3 1.00s | 
+open | 183 1053 | slot x | depth 3 1.02s | 
+proved | 183 1107 | slot x | depth 3 0.79s | sign of -24*a + d { ; gcd a,b { ; t3 | 24 { ; } ; } ; }
+proved | 519 871 | slot x | depth 1 0.13s | squeeze d<1202 { ; }
+proved | 519 873 | slot x | depth 1 0.07s | squeeze d<1202 { ; }
+proved | 183 1165 | slot x | depth 3 0.91s | gap a,b { ; d | 24 { ; } ; gcd b,d { ; t3 | 24 { ; } ; } ; t0=1 or more { ; squeeze d<1202 { ; } ; sign of -24*a + d { ; } ; } ; }
+open | 183 1118 | slot x | depth 3 1.00s | 
+proved | 529 1086 | slot x | depth 1 0.13s | squeeze b<1202 { ; }
+open | 489 1107 | slot x | depth 4 1.00s | 
+proved | 529 1119 | slot x | depth 1 0.06s | squeeze b<1202 { ; }
+open | 502 903 | slot x | depth 3 1.00s | 
+open | 517 730 | slot x | depth 3 1.00s | 
+open | 519 732 | slot x | depth 4 1.00s | 
+open | 529 743 | slot x | depth 3 1.00s | 
+open | 529 983 | slot x | depth 4 1.00s | 
+open | 529 1020 | slot x | depth 4 1.23s | 
+open | 529 1097 | slot x | depth 4 1.03s | 
+open | 530 551 | slot x | depth 2 1.00s | 
+open | 530 554 | slot x | depth 2 1.00s | 
+open | 530 555 | slot x | depth 3 1.00s | 
+open | 530 781 | slot x | depth 3 1.00s | 
+open | 530 782 | slot x | depth 3 1.00s | 
+open | 530 815 | slot x | depth 3 1.00s | 
+open | 530 833 | slot x | depth 3 1.00s | 
+open | 530 857 | slot x | depth 3 1.00s | 
+open | 530 895 | slot x | depth 3 1.00s | 
+open | 530 1006 | slot x | depth 3 1.06s | 
+open | 530 1010 | slot x | depth 3 1.00s | 
+open | 530 1011 | slot x | depth 3 1.00s | 
+open | 530 1012 | slot x | depth 4 1.00s | 
+open | 530 1024 | slot x | depth 4 1.00s | 
+open | 530 1026 | slot x | depth 3 1.00s | 
+open | 530 1034 | slot x | depth 4 1.00s | 
+open | 530 1041 | slot x | depth 3 1.00s | 
+open | 530 1049 | slot x | depth 3 1.00s | 
+open | 530 1051 | slot x | depth 3 1.00s | 
+open | 531 782 | slot x | depth 3 1.00s | 
+open | 531 833 | slot x | depth 3 1.00s | 
+open | 531 895 | slot x | depth 3 1.00s | 
+open | 531 1011 | slot x | depth 3 1.00s | 
+open | 531 1031 | slot x | depth 3 1.00s | 
+open | 531 1049 | slot x | depth 3 1.00s | 
+open | 531 1051 | slot x | depth 3 1.00s | 
+open | 531 1065 | slot x | depth 3 1.00s | 
+open | 531 1069 | slot x | depth 3 1.00s | 
+open | 531 1108 | slot x | depth 3 1.00s | 
+open | 531 1116 | slot x | depth 3 1.00s | 
+open | 531 1122 | slot x | depth 4 1.00s | 
+open | 531 1128 | slot x | depth 4 1.00s | 
+open | 531 1140 | slot x | depth 3 1.01s | 
+open | 531 1142 | slot x | depth 3 1.00s | 
+open | 531 1143 | slot x | depth 3 1.00s | 
+open | 531 1150 | slot x | depth 3 1.00s | 
+open | 531 1152 | slot x | depth 3 1.00s | 
+open | 531 1154 | slot x | depth 3 1.00s | 
+open | 531 1159 | slot x | depth 3 1.00s | 
+open | 531 1168 | slot x | depth 3 1.00s | 
+open | 791 1031 | slot x | depth 4 1.00s | 
+open | 791 1049 | slot x | depth 4 1.00s | 
+open | 791 1136 | slot x | depth 4 1.00s | 
+open | 793 873 | slot x | depth 4 1.00s | 
+open | 793 1159 | slot x | depth 3 1.00s | 
+open | 803 1020 | slot x | depth 4 1.00s | 
+open | 803 1049 | slot x | depth 3 1.00s | 
+open | 803 1053 | slot x | depth 3 1.00s | 
+open | 803 1136 | slot x | depth 4 1.00s | 
+open | 803 1165 | slot x | depth 4 1.00s | 
+open | 805 1020 | slot x | depth 3 1.00s | 
+open | 805 1053 | slot x | depth 3 1.00s | 
+open | 805 1138 | slot x | depth 3 1.00s | 
+proved | 809 873 | slot x | depth 3 0.75s | gcd a,b { ; t2 | 24 { ; squeeze c<601 { ; } ; squeeze c<601 { ; } ; squeeze c<601 { ; } ; squeeze c<601 { ; } ; squeeze c<601 { ; } ; squeeze c<601 { ; } ; squeeze c<601 { ; } ; squeeze c<601 { ; } ; } ; }
+open | 807 1020 | slot x | depth 4 1.21s | 
+open | 811 1165 | slot x | depth 3 1.01s | 
+open | 813 1107 | slot x | depth 3 1.00s | 
+open | 817 1118 | slot x | depth 4 1.00s | 
+open | 869 1049 | slot x | depth 3 1.00s | 
+open | 869 1169 | slot x | depth 3 1.01s | 
