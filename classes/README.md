@@ -1,7 +1,27 @@
-# Handoff (2026-12-24, updated morning) -- read this first
+# Handoff (2026-12-24, updated afternoon) -- read this first
 
 **Goal.** Classify 4-number 24 puzzles by their whole solution set up to relabeling (definition fixed, see below).
 Current sub-goal: prove the division-free count, **2,079 classes**, then carry the method to division.
+
+**Afternoon summary (division pairs).** 51 open this morning -> **33 open** (2,415 impossible, 18 solvable).
+Records of everything settled by hand or by the new tools: `div_gaps_hand.txt` (read by `divstatus.py`).
+- Proofs: Lemma L (Jacobi symbols mod n = 24t - 1 type; `lemmaL_check.py`), Vieta descent (`hard530.py`, `hard45.py`),
+  integrality + case split + bound (`hard164.py`, `hard1165.py`), constant resultant (`hard166.py`), hand Jacobi
+  (`hard51_check.py`). All for all positive integers; none in Lean yet.
+- Witnesses (often huge, from Pell/conic families): `conwit.py` + `pell.py` + `pellc.cpp`.
+- Every open pair has an integer solution with zeros/negatives, so no fixed-modulus argument can work: proofs must
+  use positivity (signs, sizes, descent, variable moduli).
+- **Order split (user's idea), `orders.py`:** of the 75 weak orders of a,b,c,d, most die by coefficient signs;
+  `165/747`, `167/747`, `167/1003` keep a single order. `ordrun.py` runs `gaps3` on each surviving order with order
+  side conditions and lower bounds (smallest 1, others 601): tested on those three at handoff, result not seen.
+- **Running at handoff:** `conwit3` (witness search, the 31 pairs `conwit2-2` did not finish, t < 50; results append
+  to `div_conwit2.txt`): check `grep ^witness div_conwit2.txt`, verify, add to `div_gaps_hand.txt`, `divstatus.py`.
+- **Next:** (1) `ordrun.py 120 8 div_ord1.txt` on all 33 (~350 order jobs); (2) `164/746` case c < b (Egyptian
+  fraction 1/j + 1/j' = (24k-1)/(k(k+24)), depends on k mod 577); (3) homogeneous `530/781`, `530/782`, `531/782`:
+  elliptic curves (no PARI here); (4) a `divattack.py` driver + one table per pair x method.
+- **Speed ideas not done:** dedupe conic plans by canonical (Delta(t), K(t)) before solving (141-316 plans per pair,
+  many equivalent); move square roots mod prime powers + CRT into `pellc` (one request per t); cache plan generation
+  (sympy, ~12%) to disk; in `ordrun.py`, share work between orders of one pair (same eliminations).
 
 **Division-free status.**
 - Two smallest numbers <= 600: done (exact search + `shared.cpp` curve check).
@@ -32,8 +52,9 @@ divisibility. `radical.py`, `satur.py`: rule proofs. `split.py`: recursive case 
 coprime, linear divisibility, pseudo-remainder, positivity).
 
 **Division pairs (2026-12-24, after midnight).** The 2,466 formula pairs of `c_open4.txt`: does any solution in
-positive integers exist? `div_status.txt` (`python3 divstatus.py`): **2,403 impossible, 12 solvable, 51 open**
-(at midnight: 1,837 / 4 / 625). All 12 witnesses re-checked with exact fractions. Every solution of a pair has three
+positive integers exist? `div_status.txt` (`python3 divstatus.py`): **2,415 impossible, 18 solvable, 33 open**
+(at midnight: 1,837 / 4 / 625; `51/781`, `51/769`, `166/404`, `530/815` (`hard530.py`, Vieta jumping) impossible and `51/983` solvable by hand, `div_gaps_hand.txt`,
+not in Lean). All 12 witnesses re-checked with exact fractions. Every solution of a pair has three
 numbers >= 601 (`bounded2.cpp`), so a pair is impossible when its four slots are proved.
 - `lpdead.py`: a case is dead if multipliers of its equations and side conditions sum to <= -1 coefficientwise in the
   shifted variables (an LP proposes, exact rationals verify). This is what made the difference.
@@ -44,9 +65,34 @@ numbers >= 601 (`bounded2.cpp`), so a pair is impossible when its four slots are
 - Runs: `divrun2.sh 10 20 6`, `divrun3.sh 10 120 7` (gaps2), `divrun3.sh 5 60 8` (gaps3; same file name, the script
   was regenerated to call gaps3). The old `divnight` run was stopped as obsolete.
 
-**NEXT (division).** The 51 open: mostly surfaces in 3-4 variables with no useful factorisation
-(e.g. `1053`, `1097`, `181/*`, `183/*`, `51/*`); perhaps Pell-type families or missing modular/descent moves. Try:
-longer `gaps3.py` runs, a bigger witness search on these 51, two-level eliminations, then triples and exact sets.
+**NEXT (division).** The 50 open, by shape (formulas cleared of denominators, each = 24):
+- Both equations homogeneous of degree 2 (`530/781`, `530/782`, `531/782`): two quadrics in P^3 meet in a genus-1
+  curve, so this is a rational point question on an elliptic curve. Rank 0 means a finite check; rank > 0 likely
+  means a (huge) solution. Needs PARI/Sage (not installed).
+- Formula 51, d = c(24a-b), other equation a conic (`51/*`, 5 left): eliminate d and a, get a quadratic in one
+  variable. `51/781` and `51/769` fell to a Jacobi symbol obstruction modulo a modulus that depends on a variable
+  (below), which no fixed-modulus residue check can see: a candidate move for `gaps3.py`. `51/983` is solvable, but
+  its smallest witness found has d = 4,586,485,248 (Vieta jumping on the quadratic gives the family x = m, y = 24m,
+  24 | m): searches bounded in size cannot settle such pairs, so look for families. Left: `744`, `811`, `901`, `999`,
+  `1097` (discriminant a square for small values, but 24 | b+x fails): maybe families with large witnesses too.
+- Denominator c-b (`164/*`, `165/*`, `167/*`): d = 24a(c-b) etc., cubic discriminants, again elliptic-looking.
+- One or two slots left (`54/974`, `54/977`, `54/1049`, `182/1113`, `182/1115`, `164/784`, `164/1165`, `166/404`,
+  `158/534`, `51/1053`, `183/1053`): probably the easiest; e.g. `166/404` slot d gives 23bc - 24b^2 = 24a, so b | 24a.
+Then triples and exact sets.
+
+**New tools (2026-12-24, day).** `survey48.py` (eliminations of the open pairs), `divsearch.py`/`divsearch2.py`
+(S w + T = 0 with S linear in u: S | prem(T, S, u)(t), so a divisor search complete for each t; `166/404` had a
+constant resultant: finite, `hard166.py`), `jactest.py` (Jacobi test on monomial resultants: no hit in original
+variables; `769` needed x = 24a - b), `conics.py` (Hilbert symbols per t: these conics have rational points, the
+obstructions are integral ones, cf. Bright-Loughran on Erdos-Straus), `pell.py` (exact integer points of conics:
+LMM + units; recovers the `983` witness), `conwit.py` (for every pair and plan, also after p = (q+x)/k, fix t and take
+the conic's integer points). Run: `run-exp conwit1 ... conwit.py 100 6 div_conwit1.txt` (t in [1,100), x in +-100):
+check `grep ^witness div_conwit1.txt`, add witness lines to `div_gaps_hand.txt`, rerun `divstatus.py`.
+Speed: the continued fractions are in C++ (`pellc.cpp`, GMP; build `g++ -O2 -o pellc pellc.cpp -lgmpxx -lgmp`),
+requests batched, square roots mod m cached per prime power, Pell results memoised: 6.4x on `51/983` (90 s -> 14 s).
+`conwit1` (slow version) was stopped after 6 pairs (`runs/div_conwit1_partial.txt`): witnesses for `49/999` and
+`51/744`. **Running:** `run-exp conwit2 ... conwit.py 1 50 8 div_conwit2.txt` (run name `conwit2-2`) (first try at T=100 was OOM-killed by its cap: root cache; fixed) (all open pairs; extend later with
+`conwit.py 100 300 ...`).
 
 **Lean.** `lean24/` (Lean 4 + Mathlib; `~/.elan/bin` on PATH; `.lake/` is not in git, `lake exe cache get` restores it).
 `leanexp.py IN OUT.lean` replays gaps.py proofs step by step (subst, mul_eq_zero, rcases case splits, sign proofs by
@@ -62,8 +108,11 @@ example `Div/Pilot2.lean`. Bulk output (`Div/Gen*`) is not in git: regenerate. `
 each `lean` run in a 9 GB scope, splitting failing files; a theorem counts only with exactly propext,
 Classical.choice, Quot.sound; verified names go to `runs/lean_verified.txt` (resumable).
 Verified at handoff: **2374 division pairs in all four slots** (of 2,403 proved impossible; 9576 slot theorems)
-and **3537 of 3,871 division-free impossible sets**. A pair also needs `bounded2` (two numbers <= 600), not in Lean.
-**Running at handoff:** `run-exp leanfinal ./leanfinal.sh` (rest of `GenND`, then re-export of failed or timed-out
+and **3537 of 3,871 division-free impossible sets**.
+**After `leanfinal` (done, 3h32m): 3,847 of 3,871 division-free sets** (GenND 3,833 of 3,848, GenND2 re-export 114 of
+114; 23 sets never exported, 1 fails); division slots unchanged (Gen 9,416/9,418, Gen2 160/170, Gen3 0/12: the four
+pairs `5/718`, `5/720` (8 `Expected type must not contain free variables`) and `49/1020`, `49/1053` (heartbeats)). A pair also needs `bounded2` (two numbers <= 600), not in Lean.
+**Ran:** `run-exp leanfinal ./leanfinal.sh` (rest of `GenND`, then re-export of failed or timed-out
 sets to `GenND2` and check). Check `grep TOTAL runs/leanfinal.log`, then update the counts above.
 Unchecked: why some theorems still fail (`Gen2` 10 of 170, `Gen3` 12 of 12 hardest ones). Never run two Lean checks
 at once: three were OOM-killed by their own caps (huge case-enumeration proofs add up across a file).
@@ -76,6 +125,44 @@ the pieces (never-alone rules from `apply.py`/`imply.cpp` beyond the 86 are not 
 **Division-free leftovers.** The 20 classes still "open" (finite or infinite?) in `nd_classes.txt`, perhaps
 Pell-type; the 30 classes whose minimum is only an upper bound ("<=").
 Notes on literature are at the end of this file.
+
+## Lemma L: one argument for a whole class (`jactest2.py` finds plans, `lemmaL_check.py` re-derives them)
+
+**Lemma L.** Let t >= 1 and n = A t^e - 1 with 24 | A, A > 0. Then (-1|n) = -1 and (p|n) = 1 for every prime p | 6t.
+(n = -1 mod 8 gives (2|n) = 1; n = -1 mod 3, n = 3 mod 4 give (3|n) = -(n|3) = 1; for odd q | t, n = -1 mod q and
+reciprocity give (q|n) = 1.) This is where 24 matters: every unit squared is 1 mod 24 (Carmichael lambda(24) = 2).
+
+**Scheme.** E1 linear in v with a monomial coefficient; v eliminated: F = S w + T with S = s1(t) u + s0(t). As
+w = -T/S > 0 and T has coefficients of one sign, sign(S) is forced; S | Res(t) = prem(T, S, u). If s1 = +-(A t^e - 1),
+Res = K t^k and s0 = c t^j with K, c products of 2 and 3, then S = s0 (mod n) and gcd(S, n) = 1 give
+sign(S) = (S|n) = (s0|n) = sign(c). So the pair is impossible whenever sign(S) != sign(c).
+Proved this way (all positive integers, no slot conditions): `39/730`, `167/535`, `167/554`, `182/1113`, `183/530`
+(and again `51/769`, `51/781`). Candidates needing x > 0 after a substitution, `183/747` (x = 24d - b) and `167/1003` (x = 24c - a), are dead ends:
+positivity forces x < 0 there (b > 24d, resp. a > 24c).
+Integrality (user's remark): formula 164, d/(c-b) + a = 24, forces d/(c-b) = 24 - a, so a <= 23 when c > b:
+finite cases for `164/*`. `164/784` done this way (`hard164.py`: c > b impossible by sign, c < b bounded to m <= 654 and searched); `164/1165` the same way (`hard1165.py`, k <= 14,977); `164/746` next.
+`45/730` (user's idea): c * (730) minus (45) eliminates b and d: a^2 - 24ac + c^2 + 24a = 0, Vieta jumping
+(`hard45.py`). `elim2.py` looks for such two-variable equations in every open pair (Groebner, zero variables and
+denominators excluded): only `45/730` has one.
+
+## Pairs 51/781, 51/769, 51/983 by hand (`hard51_check.py` checks the algebra, the symbols on 599 values of y, and small cases)
+
+Claim: (d/c + b)/a = 24 and a/d + c/b = 24 have no common solution in positive integers.
+The first gives d = cx with x = 24a - b >= 1. Then the second is ab = cxy with y = 24b - c >= 1. Put a = (b+x)/24 and
+c = 24b - y: b^2 + (x - 576xy)b + 24xy^2 = 0. So D = x(p^2 x - M) must be a square, with p = 576y - 1, M = 96y^2
+(D > 0). Let g = gcd(x, p^2 x - M) = gcd(x, M). The two factors over g are coprime with square product, so
+x = gu^2 and p^2 x - M = gv^2, hence g(p^2 u^2 - v^2) = M. Modulo p, 576y = 1, so M = 96/576^2 and
+-3456 g v^2 = 1 (mod p), with 3456 = 6 * 24^2: -6g is a square modulo every prime factor of p, and the Jacobi symbol
+(-6g | p) = 1. But p = -1 (mod 24) gives (-1|p) = -1, (2|p) = 1, (3|p) = -(p|3) = 1; and for an odd prime q | y,
+p = -1 (mod q), so (q|p) = (-1|q)(-1)^((q-1)/2) = 1. As g | 96y^2, (g|p) = 1 and (-6g|p) = -1. Contradiction.
+
+**51/769**, d/a - c/b = 24: with d = cx, a = (b+x)/24 it becomes cq = 24b(b+x), q = (24x-1)b - x > 0. Modulo q,
+(24x-1)b = x, so (24x-1)^2 * 24b(b+x) = 576x^3 and q | 576x^3. Let n = 24x - 1 (coprime to 576x^3). Then
+q = -x (mod n), so (q|n) = (-1|n)(x|n) = -(x|n), as n = 3 (mod 4). Every prime r | 576x^3 has (r|n) = 1 (r = 2, 3 as
+above since n = -1 mod 24; odd r | x since n = -1 mod r). So (q|n) = 1 and (x|n) = 1: contradiction.
+
+**51/983**, c/b - a/d = 24, is solvable: (a,b,c,d) = (331777, 7962624, 191103552, 4586485248); in general x = m,
+y = c - 24b = 24m, b = 13824m^2, for 24 | m (from Vieta jumping: b b' = -24xy^2, the other root degenerate).
 
 ## The last three pairs, by hand (`hard3_check.py` checks the algebra and brute-forces b,d <= 2600)
 

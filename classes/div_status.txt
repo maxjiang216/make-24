@@ -695,7 +695,7 @@ impossible | 39 389 |
 impossible | 39 403 | 
 impossible | 39 413 | 
 impossible | 39 672 | 
-open | 39 730 | a b c d
+impossible | 39 730 | 
 impossible | 39 797 | 
 impossible | 39 819 | 
 impossible | 39 891 | 
@@ -755,7 +755,7 @@ impossible | 45 705 |
 impossible | 45 706 | 
 impossible | 45 707 | 
 impossible | 45 709 | 
-open | 45 730 | a b c d
+impossible | 45 730 | 
 impossible | 45 757 | 
 impossible | 45 811 | 
 impossible | 45 879 | 
@@ -917,7 +917,7 @@ impossible | 49 988 |
 impossible | 49 991 | 
 impossible | 49 994 | 
 impossible | 49 997 | 
-open | 49 999 | a b c d
+witness | 49 999 | 13248 13271 318504 318504
 impossible | 49 1004 | 
 impossible | 49 1005 | 
 impossible | 49 1006 | 
@@ -1057,15 +1057,15 @@ impossible | 51 691 |
 impossible | 51 723 | 
 impossible | 51 725 | 
 impossible | 51 740 | 
-open | 51 744 | a b c d
+witness | 51 744 | 332929 7990272 13848 332352
 impossible | 51 745 | 
 impossible | 51 756 | 
 impossible | 51 758 | 
 impossible | 51 763 | 
-open | 51 769 | a b c d
+impossible | 51 769 | 
 impossible | 51 775 | 
 impossible | 51 778 | 
-open | 51 781 | a b c d
+impossible | 51 781 | 
 witness | 51 782 | 331777 7962624 576 13824
 impossible | 51 783 | 
 impossible | 51 785 | 
@@ -1106,12 +1106,12 @@ impossible | 51 975 |
 impossible | 51 976 | 
 impossible | 51 981 | 
 impossible | 51 982 | 
-open | 51 983 | a b c d
+witness | 51 983 | 331777 7962624 191103552 4586485248
 impossible | 51 988 | 
 impossible | 51 991 | 
 impossible | 51 994 | 
 impossible | 51 997 | 
-open | 51 999 | a b c d
+witness | 51 999 | 332929 7990272 8004144 192099456
 impossible | 51 1004 | 
 impossible | 51 1005 | 
 impossible | 51 1006 | 
@@ -1266,8 +1266,8 @@ impossible | 54 966 |
 impossible | 54 968 | 
 impossible | 54 969 | 
 impossible | 54 971 | 
-open | 54 974 | b
-open | 54 977 | b
+witness | 54 974 | 13272 1 12719 12742
+witness | 54 977 | 13224 1 12673 12696
 impossible | 54 987 | 
 impossible | 54 989 | 
 impossible | 54 993 | 
@@ -1552,7 +1552,7 @@ impossible | 164 780 |
 impossible | 164 781 | 
 impossible | 164 782 | 
 impossible | 164 783 | 
-open | 164 784 | a
+impossible | 164 784 | 
 impossible | 164 785 | 
 impossible | 164 817 | 
 impossible | 164 829 | 
@@ -1604,7 +1604,7 @@ impossible | 164 1152 |
 impossible | 164 1154 | 
 impossible | 164 1156 | 
 impossible | 164 1157 | 
-open | 164 1165 | a
+impossible | 164 1165 | 
 impossible | 165 181 | 
 impossible | 165 197 | 
 impossible | 165 199 | 
@@ -1752,7 +1752,7 @@ impossible | 165 1165 |
 impossible | 165 1169 | 
 impossible | 166 197 | 
 impossible | 166 199 | 
-open | 166 404 | d
+impossible | 166 404 | 
 impossible | 166 413 | 
 impossible | 166 419 | 
 impossible | 166 421 | 
@@ -1800,11 +1800,11 @@ impossible | 167 509 |
 impossible | 167 511 | 
 impossible | 167 517 | 
 impossible | 167 523 | 
-open | 167 535 | a b c d
+impossible | 167 535 | 
 impossible | 167 543 | 
 impossible | 167 551 | 
 impossible | 167 553 | 
-open | 167 554 | a b c d
+impossible | 167 554 | 
 impossible | 167 654 | 
 impossible | 167 655 | 
 impossible | 167 684 | 
@@ -2148,7 +2148,7 @@ impossible | 182 1087 |
 impossible | 182 1091 | 
 impossible | 182 1099 | 
 impossible | 182 1111 | 
-open | 182 1113 | d
+impossible | 182 1113 | 
 open | 182 1115 | d
 impossible | 182 1118 | 
 impossible | 182 1120 | 
@@ -2164,7 +2164,7 @@ impossible | 182 1154 |
 impossible | 182 1156 | 
 impossible | 182 1159 | 
 impossible | 183 469 | 
-open | 183 530 | a b c d
+impossible | 183 530 | 
 impossible | 183 691 | 
 impossible | 183 709 | 
 impossible | 183 711 | 
@@ -2326,7 +2326,7 @@ impossible | 530 554 |
 impossible | 530 555 | 
 open | 530 781 | a b c d
 open | 530 782 | a b c d
-open | 530 815 | a b c d
+impossible | 530 815 | 
 impossible | 530 817 | 
 open | 530 833 | a b c d
 impossible | 530 851 | 
