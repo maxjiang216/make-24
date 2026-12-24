@@ -1,16 +1,35 @@
-# Handoff (2026-12-24, updated afternoon) -- read this first
+# Handoff (2026-12-24, updated late evening) -- read this first
 
 **Goal.** Classify 4-number 24 puzzles by their whole solution set up to relabeling (definition fixed, see below).
 Current sub-goal: prove the division-free count, **2,079 classes**, then carry the method to division.
 
-**Update (evening).** `conwit3` never searched: each worker has a 400 MB address-space limit (`WORKER_MB`), and
-OpenBLAS reserved buffers for 20 threads at numpy import, so the workers died at start and the pool hung. Fixed in
-`conwit.py` (`OPENBLAS_NUM_THREADS=1` before imports); a pair at t < 20 now takes ~12 s, 116 MB. So "a few pairs
-dominate" was wrong: time went to dead workers. First rerun found **`181/747` solvable** (8323200 200103600 200103600
-8323225, exact check): **32 open** (2,415 impossible, 19 solvable). Rerun `conwit.py 1 50 8 div_conwit2.txt` on the open
-pairs (it reads `div_status.txt`) before the speed ideas below; they matter less than thought.
-- **CI:** `./run_checks.sh` (~1 min: exact check of all witnesses by `check_witnesses.py`, the 8 hand-proof checkers,
-  `gaps.py` re-proving the 86 never-alone rules) runs on every PR touching `classes/` (`.github/workflows/classes-checks.yml`).
+**Update (late evening, 2026-12-24).** Division pairs: **16 open** (2,425 impossible, 25 solvable; 33 at the last commit).
+- **Found:** `conwit3` never searched (OpenBLAS reserved buffers for 20 threads under the 400 MB `RLIMIT_AS`, workers died
+  at start; fixed with `OPENBLAS_NUM_THREADS=1`). `pell.py` crashed on parabolas, which `conwit` silently skipped (fixed:
+  a parabola branch, sampled, `NPARA`). Both bugs only lost witnesses.
+- **Witnesses (7 new):** `eqwit.py` (two variables equal or in ratio 2, 24, 1/2, 1/24: one equation in two unknowns,
+  exact conic points) found `181/747`, `181/1003`, `181/1064`, `183/747`, `183/1003`, `167/747`, `167/1003`. `eqwit2.py`:
+  one-parameter relations p = mq + k, mq^2 + k, mqr + k (k symbolic, conic per k), tested, not yet run on all.
+- **Hand proofs (each with a checker, all in `run_checks.sh`/CI):** `hard35.py` (24d-1 | c^2+576, Jacobi), `hard182.py`
+  (24b-1 | a^2+24, Jacobi), `hard158.py` (gcd split -> (1/al+1/de)(1/B+1/C)=1), `hard1118.py` (k=c/b, j=24a-b:
+  jkb=24(j+k+b)), `hard1097.py` (k=d/c, m=24a/d: c=(m+k)/(mk-24)), `hard181.py` (k=c/b: conic, Vieta jumping),
+  `hard37.py` (gcd split, 24AB ga de-(ga+de)(A+B)=576), `hard27.py` (k=d-c: Vieta jumping, b<=3). Most came from the
+  user's observations: integral ratios (c/b = d - 24a), gcd splits of p/q +- r/s, ratio bounds of positive sums.
+- **New tools:** `divred.py` (eliminate two linear variables: M | N; factor f = al x - be: Jacobi test or slice-finite),
+  `gaps4.py` = gaps3 + JACOBI (variable modulus) + RATIO split + VIETA descent (just added, testing on 27/770, 181/530,
+  25/770), `termsplit.py` (formula-level starts for gaps4: gcd rewrite, floor splits of positive terms, integral ratios),
+  `gcdbrute.py` (all 6 gcd splits with derived divisibilities + coprime-aware residues; `--gaps` runs gaps4 on each).
+  gaps4 with all bounds 1 proved `51/1053`, `183/1053`, `37/730` with gaps3 moves only (`div_gaps4_b1.txt`).
+- **gaps4 is not validated** (controls stopped at user's request: validate each new proof by an independent check).
+  Proofs using JACOBI/RATIO/VIETA need a recheck before they count; so far every recorded proof is a hand checker or gaps3 moves.
+- **Bounds experiment:** raising 601 to 5,000 / 10^6 kills only 4 / 3 slots (51/1053, 183/1053, 182/1115): bigger
+  brute force does not help much; the open pairs have real solutions at infinity.
+- **Running at handoff:** `tsrun` (termsplit starts on the open pairs: gcd done, nothing; then intratio, gcd+floor) ->
+  `div_ts_*.txt`. **Next:** (1) `gcdbrute.py --gaps 120 8 div_gcdbrute.txt` on all open pairs; (2) Vieta move results;
+  (3) `25/770`: k = d - c gives a conic per k, none positive for k <= 3000; relaxed Vieta (X = kb) bounds c per k, a
+  uniform argument is missing (maybe a third jump in k); (4) Lean: one generic lemma for the Jacobi proofs (Mathlib
+  `jacobiSym`); (5) reorganize `classes/` into src/ scripts/ checks/ data/ (agreed, not done: runs write here).
+- **CI:** `./run_checks.sh` (~1.5 min) runs on every PR touching `classes/`.
 
 **Afternoon summary (division pairs).** 51 open this morning -> 33 open (2,415 impossible, 18 solvable).
 Records of everything settled by hand or by the new tools: `div_gaps_hand.txt` (read by `divstatus.py`).

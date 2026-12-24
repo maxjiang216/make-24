@@ -53,3 +53,53 @@ proved | 164 1165 | slot b | hand | integrality d/(c-b)=24-a, case split, bound 
 proved | 164 1165 | slot c | hand | integrality d/(c-b)=24-a, case split, bound k<=14977 + complete search: hard1165.py
 proved | 164 1165 | slot d | hand | integrality d/(c-b)=24-a, case split, bound k<=14977 + complete search: hard1165.py
 witness | 181 747 | slot x | conwit | 8323200 200103600 200103600 8323225
+witness | 181 1003 | slot x | eqwit | 8323200 346200 346200 8323225
+witness | 181 1064 | slot x | eqwit | 14400 346200 346200 14425
+witness | 183 747 | slot x | eqwit | 7963776 4587466800 4587466800 191130625
+witness | 183 1003 | slot x | eqwit | 7963776 331800 331800 191130625
+witness | 167 747 | slot x | eqwit | 331800 191130624 191130625 7963200
+witness | 167 1003 | slot x | eqwit | 4587466800 191130624 191130625 110099203200
+proved | 35 690 | slot a | hand | 24d-1 | c^2+576, Jacobi (-1|24d-1)=-1, all positive integers: hard35.py
+proved | 158 534 | slot a | hand | gcd split: (1/al+1/de)(1/B+1/C)=1, 24 | al+de, finite: hard158.py
+proved | 35 690 | slot b | hand | 24d-1 | c^2+576, Jacobi (-1|24d-1)=-1, all positive integers: hard35.py
+proved | 158 534 | slot b | hand | gcd split: (1/al+1/de)(1/B+1/C)=1, 24 | al+de, finite: hard158.py
+proved | 35 690 | slot c | hand | 24d-1 | c^2+576, Jacobi (-1|24d-1)=-1, all positive integers: hard35.py
+proved | 158 534 | slot c | hand | gcd split: (1/al+1/de)(1/B+1/C)=1, 24 | al+de, finite: hard158.py
+proved | 35 690 | slot d | hand | 24d-1 | c^2+576, Jacobi (-1|24d-1)=-1, all positive integers: hard35.py
+proved | 158 534 | slot d | hand | gcd split: (1/al+1/de)(1/B+1/C)=1, 24 | al+de, finite: hard158.py
+proved | 182 865 | slot a | hand | 24b-1 | a^2+24, Jacobi (-6|24b-1)=-1, all positive integers: hard182.py
+proved | 182 865 | slot b | hand | 24b-1 | a^2+24, Jacobi (-6|24b-1)=-1, all positive integers: hard182.py
+proved | 182 865 | slot c | hand | 24b-1 | a^2+24, Jacobi (-6|24b-1)=-1, all positive integers: hard182.py
+proved | 182 865 | slot d | hand | 24b-1 | a^2+24, Jacobi (-6|24b-1)=-1, all positive integers: hard182.py
+proved | 183 1118 | slot a | hand | k=c/b, j=24a-b: jkb=24(j+k+b), finite, none with 24|b+j: hard1118.py
+proved | 51 1097 | slot a | hand | k=d/c, m=24a/d: c=(m+k)/(mk-24), finite: hard1097.py
+proved | 183 1118 | slot b | hand | k=c/b, j=24a-b: jkb=24(j+k+b), finite, none with 24|b+j: hard1118.py
+proved | 51 1097 | slot b | hand | k=d/c, m=24a/d: c=(m+k)/(mk-24), finite: hard1097.py
+proved | 183 1118 | slot c | hand | k=c/b, j=24a-b: jkb=24(j+k+b), finite, none with 24|b+j: hard1118.py
+proved | 51 1097 | slot c | hand | k=d/c, m=24a/d: c=(m+k)/(mk-24), finite: hard1097.py
+proved | 183 1118 | slot d | hand | k=c/b, j=24a-b: jkb=24(j+k+b), finite, none with 24|b+j: hard1118.py
+proved | 51 1097 | slot d | hand | k=d/c, m=24a/d: c=(m+k)/(mk-24), finite: hard1097.py
+proved | 181 530 | slot a | hand | k=c/b: conic a^2-24kab+kb^2+(k+24)a=0, Vieta jumping, finite: hard181.py
+proved | 181 530 | slot b | hand | k=c/b: conic a^2-24kab+kb^2+(k+24)a=0, Vieta jumping, finite: hard181.py
+proved | 181 530 | slot c | hand | k=c/b: conic a^2-24kab+kb^2+(k+24)a=0, Vieta jumping, finite: hard181.py
+proved | 181 530 | slot d | hand | k=c/b: conic a^2-24kab+kb^2+(k+24)a=0, Vieta jumping, finite: hard181.py
+proved | 37 730 | slot a | hand | gcd split: 24AB ga de-(ga+de)(A+B)=576, AB ga de<=28: hard37.py
+proved | 37 730 | slot b | hand | gcd split: 24AB ga de-(ga+de)(A+B)=576, AB ga de<=28: hard37.py
+proved | 37 730 | slot c | hand | gcd split: 24AB ga de-(ga+de)(A+B)=576, AB ga de<=28: hard37.py
+proved | 37 730 | slot d | hand | gcd split: 24AB ga de-(ga+de)(A+B)=576, AB ga de<=28: hard37.py
+proved | 51 1053 | slot a | gaps4 all bounds 1 | whole pair, gaps3 moves only (no jacobi/ratio): div_gaps4_b1.txt
+proved | 51 1053 | slot b | gaps4 all bounds 1 | whole pair, gaps3 moves only (no jacobi/ratio): div_gaps4_b1.txt
+proved | 51 1053 | slot c | gaps4 all bounds 1 | whole pair, gaps3 moves only (no jacobi/ratio): div_gaps4_b1.txt
+proved | 51 1053 | slot d | gaps4 all bounds 1 | whole pair, gaps3 moves only (no jacobi/ratio): div_gaps4_b1.txt
+proved | 183 1053 | slot a | gaps4 all bounds 1 | whole pair, gaps3 moves only (no jacobi/ratio): div_gaps4_b1.txt
+proved | 183 1053 | slot b | gaps4 all bounds 1 | whole pair, gaps3 moves only (no jacobi/ratio): div_gaps4_b1.txt
+proved | 183 1053 | slot c | gaps4 all bounds 1 | whole pair, gaps3 moves only (no jacobi/ratio): div_gaps4_b1.txt
+proved | 183 1053 | slot d | gaps4 all bounds 1 | whole pair, gaps3 moves only (no jacobi/ratio): div_gaps4_b1.txt
+proved | 37 730 | slot a | gaps4 all bounds 1 | whole pair, gaps3 moves only (no jacobi/ratio): div_gaps4_b1.txt
+proved | 37 730 | slot b | gaps4 all bounds 1 | whole pair, gaps3 moves only (no jacobi/ratio): div_gaps4_b1.txt
+proved | 37 730 | slot c | gaps4 all bounds 1 | whole pair, gaps3 moves only (no jacobi/ratio): div_gaps4_b1.txt
+proved | 37 730 | slot d | gaps4 all bounds 1 | whole pair, gaps3 moves only (no jacobi/ratio): div_gaps4_b1.txt
+proved | 27 770 | slot a | hand | k=d-c: kb^2-24kbc+24c^2+24kc=0, Vieta jumping, b<=3: hard27.py
+proved | 27 770 | slot b | hand | k=d-c: kb^2-24kbc+24c^2+24kc=0, Vieta jumping, b<=3: hard27.py
+proved | 27 770 | slot c | hand | k=d-c: kb^2-24kbc+24c^2+24kc=0, Vieta jumping, b<=3: hard27.py
+proved | 27 770 | slot d | hand | k=d-c: kb^2-24kbc+24c^2+24kc=0, Vieta jumping, b<=3: hard27.py

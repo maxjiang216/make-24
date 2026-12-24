@@ -115,6 +115,7 @@ def sqrt_roots(D, am):
     return rs
 
 CHUNK = 400
+NPARA = int(os.environ.get("NPARA", "3000"))   # parabola: steps per residue class (a sample, not complete)
 @lru_cache(maxsize=5000)
 def _pell_fund_cached(D, N):
     sols = set(); p = _pellc(); reqs = []
@@ -176,6 +177,19 @@ def conic_points(A, B, C, D, E, F, K=40, limit=None):
                 for Y in {isqrt(Y2), -isqrt(Y2)}:
                     r = back(X, Y)
                     if r: pts.add(r)
+        return pts
+    if Dl == 0:     # parabola: with X = 2Au + Bw + D, 4A*Q = X^2 - L w - c, L = 2BD - 4AE, c = D^2 - 4AF
+        L, c0 = 2*B*D - 4*A*E, D*D - 4*A*F
+        if L == 0:  # X^2 = c0: X constant, w free: lines (or nothing)
+            return {'line'} if c0 >= 0 and isqrt(c0)**2 == c0 else pts
+        # w = (X^2 - c0)/L: X runs over the roots of X^2 = c0 mod |L|; take |n| <= NPARA steps of each class
+        rs = [0] if abs(L) == 1 else sqrt_roots(c0 % abs(L), abs(L))
+        if rs is None: SKIPPED[0] += 1; return pts
+        for r in rs:
+            for n in range(-NPARA, NPARA + 1):
+                X = r + abs(L)*n; w = (X*X - c0)//L
+                if (X - B*w - D) % (2*A) == 0:
+                    u = (X - B*w - D)//(2*A); pts.add((w, u) if swap else (u, w))
         return pts
     s = isqrt(Dl)
     if s*s == Dl:   # (Y - sX)(Y + sX) = Kc
