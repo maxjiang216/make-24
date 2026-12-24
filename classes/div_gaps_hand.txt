@@ -52,3 +52,4 @@ proved | 164 1165 | slot a | hand | integrality d/(c-b)=24-a, case split, bound 
 proved | 164 1165 | slot b | hand | integrality d/(c-b)=24-a, case split, bound k<=14977 + complete search: hard1165.py
 proved | 164 1165 | slot c | hand | integrality d/(c-b)=24-a, case split, bound k<=14977 + complete search: hard1165.py
 proved | 164 1165 | slot d | hand | integrality d/(c-b)=24-a, case split, bound k<=14977 + complete search: hard1165.py
+witness | 181 747 | slot x | conwit | 8323200 200103600 200103600 8323225

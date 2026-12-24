@@ -2,7 +2,9 @@
 # is a conic in (u, w), take its integer points (pell.py: exact; all points for ellipses and degenerate conics, the
 # smallest ones for hyperbolas) and check every candidate exactly against both formulas.
 # usage: python conwit.py T0 T WORKERS OUT [pairs...]   (t in [T0, T), and x in (-T, -T0] too: incremental reruns)
-import sys, os, itertools, multiprocessing as mp
+import os
+for _v in ('OPENBLAS_NUM_THREADS', 'OMP_NUM_THREADS', 'MKL_NUM_THREADS'): os.environ.setdefault(_v, '1')
+import sys, itertools, multiprocessing as mp
 import sympy as sp
 from survey48 import nm, V, eqs
 from divsearch import check

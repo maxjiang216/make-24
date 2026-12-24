@@ -3,7 +3,16 @@
 **Goal.** Classify 4-number 24 puzzles by their whole solution set up to relabeling (definition fixed, see below).
 Current sub-goal: prove the division-free count, **2,079 classes**, then carry the method to division.
 
-**Afternoon summary (division pairs).** 51 open this morning -> **33 open** (2,415 impossible, 18 solvable).
+**Update (evening).** `conwit3` never searched: each worker has a 400 MB address-space limit (`WORKER_MB`), and
+OpenBLAS reserved buffers for 20 threads at numpy import, so the workers died at start and the pool hung. Fixed in
+`conwit.py` (`OPENBLAS_NUM_THREADS=1` before imports); a pair at t < 20 now takes ~12 s, 116 MB. So "a few pairs
+dominate" was wrong: time went to dead workers. First rerun found **`181/747` solvable** (8323200 200103600 200103600
+8323225, exact check): **32 open** (2,415 impossible, 19 solvable). Rerun `conwit.py 1 50 8 div_conwit2.txt` on the open
+pairs (it reads `div_status.txt`) before the speed ideas below; they matter less than thought.
+- **CI:** `./run_checks.sh` (~1 min: exact check of all witnesses by `check_witnesses.py`, the 8 hand-proof checkers,
+  `gaps.py` re-proving the 86 never-alone rules) runs on every PR touching `classes/` (`.github/workflows/classes-checks.yml`).
+
+**Afternoon summary (division pairs).** 51 open this morning -> 33 open (2,415 impossible, 18 solvable).
 Records of everything settled by hand or by the new tools: `div_gaps_hand.txt` (read by `divstatus.py`).
 - Proofs: Lemma L (Jacobi symbols mod n = 24t - 1 type; `lemmaL_check.py`), Vieta descent (`hard530.py`, `hard45.py`),
   integrality + case split + bound (`hard164.py`, `hard1165.py`), constant resultant (`hard166.py`), hand Jacobi

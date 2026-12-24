@@ -28,4 +28,5 @@ for q in sp.divisors(K):
             if C_ != B_ and A_ and F(D_, C_ - B_)*A_ == 24 and (D_ - F(C_, A_))*B_ == 24: sols.append((A_, B_, C_, D_))
 # S = 0 is impossible: 23bd = 576 has no solution (576 = 2^6 3^2, 23 does not divide it)
 assert 576 % 23
+assert not sols, sols
 print('cases', cases, 'solutions', sols)

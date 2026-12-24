@@ -77,7 +77,7 @@ exact fractions); some claims also have Lean proofs.
 - **Without division:** proven, as a computer-assisted proof, that there are **2,079
   classes**. Every impossibility claim was re-proved by a second, independent program.
 - **With division:** of the 2,466 formula pairs left to decide, 2,415 are proved
-  impossible, 18 have explicit witnesses (some with numbers in the billions), and 33 are
+  impossible, 19 have explicit witnesses (some with numbers in the billions), and 32 are
   open.
 
 Start with the handoff at the top of `classes/README.md`: current state, how to run
