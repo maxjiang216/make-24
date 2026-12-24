@@ -4,22 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Make 24</title>
+<meta name="description" content="Make 24 card game: practice, deck runs, solver, online play.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
   <h1>Make 24</h1>
   <nav>
-    <button id="tab-single" class="tab active">Single</button>
+    <button id="tab-single" class="tab">Single</button>
     <button id="tab-deck" class="tab">Deck</button>
-    <button id="tab-solve" class="tab">Solver</button>
+    <button id="tab-solve" class="tab active">Solver</button>
+    <a class="tab" href="train.html">Train</a>
+    <a class="tab" href="survey.html">Survey</a>
     <a id="tab-online" class="tab" href="multiplayer/index.html">Play Online</a>
   </nav>
 </header>
 
 <main>
   <!-- ================= SINGLE ================= -->
-  <section id="single" class="mode">
+  <section id="single" class="mode hidden">
     <div class="bar">
       <span>uniform over the 1362 solvable sets</span>
       <span class="timer" id="s-timer">0.00</span>
@@ -78,10 +81,14 @@
     </div>
   </section>
   <!-- ================= SOLVER ================= -->
-  <section id="solve" class="mode hidden">
-    <div class="bar"><span>enter four cards — A J Q K or 1..13, any separator</span></div>
+  <section id="solve" class="mode">
+    <div class="bar">
+      <button id="v-mode-check" class="tab active">solvable?</button>
+      <button id="v-mode-all" class="tab">all solutions</button>
+      <span>1 2 3 4 · 1,2,3,4 · 1234 — 0 = 10, J Q K = 11 12 13</span>
+    </div>
     <input id="v-input" class="answer" autocomplete="off" spellcheck="false"
-           placeholder="e.g.  1 5 5 5   or   A K Q 2" value="1 5 5 5">
+           placeholder="e.g.  1555   or   j0q3   or   1 12 13 2" value="1555">
     <div class="msg" id="v-msg"></div>
     <div id="v-cards" class="cards"></div>
     <div id="v-strategy" class="result"></div>
@@ -103,6 +110,7 @@
 
 <script src="solutions.js"></script>
 <script src="canonical.js"></script>
+<script src="common.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

@@ -1,186 +1,5 @@
 'use strict';
 
-/* ---------------- exact rational arithmetic ---------------- */
-const gcd = (a, b) => (b ? gcd(b, a % b) : Math.abs(a));
-function rat(n, d = 1) {
-  if (d === 0) return null;
-  if (d < 0) { n = -n; d = -d; }
-  const g = gcd(n, d) || 1;
-  return { n: n / g, d: d / g };
-}
-const R = {
-  add: (a, b) => rat(a.n * b.d + b.n * a.d, a.d * b.d),
-  sub: (a, b) => rat(a.n * b.d - b.n * a.d, a.d * b.d),
-  mul: (a, b) => rat(a.n * b.n, a.d * b.d),
-  div: (a, b) => (b.n === 0 ? null : rat(a.n * b.d, a.d * b.n)),
-};
-
-/* ---------------- expression parser ---------------- */
-// Grammar: expr := term (('+'|'-') term)* ; term := unary (('*'|'/') unary)*
-// unary := '-'? factor ; factor := number | '(' expr ')'
-// Returns { value, cards: [ints used] } or throws Error(message).
-function parseExpr(src) {
-  const text = src.toUpperCase().replace(/\s+/g, '')
-    .replace(/[×✕]/g, '*').replace(/[÷]/g, '/')
-    .replace(/[\[\{]/g, '(').replace(/[\]\}]/g, ')');
-  let i = 0;
-  const cards = [];
-  const peek = () => text[i];
-  const fail = (m) => { throw new Error(m); };
-
-  function number() {
-    // Multi-digit ranks first: 10..13 must not tokenize as 1 followed by a stray digit.
-    const m = /^1[0-3]/.exec(text.slice(i, i + 2));
-    if (m) { i += 2; return +m[0]; }
-    const c = peek();
-    if (c === 'A') { i++; return 1; }
-    if (c === 'T') { i++; return 10; }
-    if (c === 'J') { i++; return 11; }
-    if (c === 'Q') { i++; return 12; }
-    if (c === 'K') { i++; return 13; }
-    if (c >= '1' && c <= '9') { i++; return +c; }
-    return null;
-  }
-  function factor() {
-    if (peek() === '(') {
-      i++;
-      const v = expr();
-      if (peek() !== ')') fail('missing )');
-      i++;
-      return v;
-    }
-    const n = number();
-    if (n === null) fail(peek() ? `unexpected "${peek()}"` : 'unexpected end');
-    cards.push(n);
-    return rat(n);
-  }
-  function unary() {
-    if (peek() === '-') { i++; const v = unary(); return R.sub(rat(0), v); }
-    if (peek() === '+') { i++; return unary(); }
-    return factor();
-  }
-  function term() {
-    let v = unary();
-    while (peek() === '*' || peek() === '/') {
-      const op = text[i++];
-      const r = unary();
-      const nv = op === '*' ? R.mul(v, r) : R.div(v, r);
-      if (nv === null) fail('division by zero');
-      v = nv;
-    }
-    return v;
-  }
-  function expr() {
-    let v = term();
-    while (peek() === '+' || peek() === '-') {
-      const op = text[i++];
-      v = op === '+' ? R.add(v, term()) : R.sub(v, term());
-    }
-    return v;
-  }
-  if (!text) fail('empty');
-  const value = expr();
-  if (i < text.length) fail(`unexpected "${text[i]}"`);
-  return { value, cards };
-}
-
-// Validate an answer against the dealt card values. Returns null on success, else message.
-function checkAnswer(src, want) {
-  let r;
-  try { r = parseExpr(src); } catch (e) { return e.message; }
-  const a = [...r.cards].sort((x, y) => x - y).join(',');
-  const b = [...want].sort((x, y) => x - y).join(',');
-  if (a !== b) return `must use each card once (you used ${a || 'nothing'})`;
-  if (!(r.value.d === 1 && r.value.n === 24)) {
-    return `that is ${r.value.d === 1 ? r.value.n : r.value.n + '/' + r.value.d}, not 24`;
-  }
-  return null;
-}
-
-/* ---------------- cards ---------------- */
-const SUITS = ['♠', '♥', '♦', '♣'];
-const LABEL = [, 'A', '2', '3', '4', '5', '6', '7', '8', '9', '10', 'J', 'Q', 'K'];
-const key4 = (vals) => [...vals].sort((a, b) => a - b).join('-');
-const solutionFor = (vals) => SOLUTIONS[key4(vals)];
-const isSolvable = (vals) => solutionFor(vals) !== null;
-
-function renderCards(el, cards) {
-  el.innerHTML = '';
-  for (const c of cards) {
-    const d = document.createElement('div');
-    d.className = 'card' + (c.suit === '♥' || c.suit === '♦' ? ' red' : '');
-    d.innerHTML = `<span class="pip">${LABEL[c.v]}${c.suit}</span>` +
-      `<span>${LABEL[c.v]}</span>` +
-      `<span class="pip br">${LABEL[c.v]}${c.suit}</span>`;
-    el.appendChild(d);
-  }
-}
-function fullDeck() {
-  const d = [];
-  for (const s of SUITS) for (let v = 1; v <= 13; v++) d.push({ v, suit: s });
-  return d;
-}
-function shuffle(a) {
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [a[i], a[j]] = [a[j], a[i]];
-  }
-  return a;
-}
-// Every solvable multiset, for uniform sampling in single mode.
-const SOLVABLE_KEYS = Object.keys(SOLUTIONS).filter((k) => SOLUTIONS[k] !== null);
-
-// Uniform over solvable multisets; suits assigned at random, distinct per repeated rank.
-function randSolvableCards() {
-  const vals = SOLVABLE_KEYS[Math.floor(Math.random() * SOLVABLE_KEYS.length)]
-    .split('-').map(Number);
-  const used = {};
-  return vals.map((v) => {
-    const free = SUITS.filter((s) => !(used[v] || []).includes(s));
-    const suit = free[Math.floor(Math.random() * free.length)];
-    (used[v] = used[v] || []).push(suit);
-    return { v, suit };
-  });
-}
-
-/* ---------------- timing helpers ---------------- */
-const fmt = (ms) => (ms == null ? 'DNF' : (ms / 1000).toFixed(2));
-function makeTimer(el) {
-  let t0 = 0, raf = 0;
-  const tick = () => {
-    el.textContent = ((performance.now() - t0) / 1000).toFixed(2);
-    raf = requestAnimationFrame(tick);
-  };
-  return {
-    start() { t0 = performance.now(); cancelAnimationFrame(raf); tick(); },
-    stop() { cancelAnimationFrame(raf); const e = performance.now() - t0; el.textContent = (e / 1000).toFixed(2); return e; },
-    reset() { cancelAnimationFrame(raf); el.textContent = '0.00'; },
-  };
-}
-
-/* ---------------- averages (DNF = null) ---------------- */
-function mean(list) {
-  if (list.some((x) => x == null)) return null;
-  return list.reduce((a, b) => a + b, 0) / list.length;
-}
-function olympic(list) {
-  const dnfs = list.filter((x) => x == null).length;
-  if (dnfs > 1) return null;
-  const finite = list.filter((x) => x != null).sort((a, b) => a - b);
-  const trimmed = dnfs === 1 ? finite.slice(1) : finite.slice(1, -1);
-  if (!trimmed.length) return null;
-  return trimmed.reduce((a, b) => a + b, 0) / trimmed.length;
-}
-// Best value of a rolling stat over the whole history.
-function bestRolling(times, n, fn) {
-  let best = null;
-  for (let i = n; i <= times.length; i++) {
-    const v = fn(times.slice(i - n, i));
-    if (v != null && (best == null || v < best)) best = v;
-  }
-  return best;
-}
-
 /* ================= SINGLE MODE ================= */
 const S = {
   cards: [], times: JSON.parse(localStorage.getItem('make24.times') || '[]'),
@@ -409,112 +228,88 @@ function show(which) {
   }
   document.getElementById(MODES[which] + '-input').focus();
   if (which === 'solve') runSolver();
+  // Deal the first Single set on first visit, so its timer doesn't run in the background.
+  if (which === 'single' && !S.cards.length) sDeal();
 }
 for (const m in MODES) document.getElementById('tab-' + m).addEventListener('click', () => show(m));
 
 
 /* ================= SOLVER MODE ================= */
-// Enumerate every distinct way to make 24, keeping all intermediates non-negative.
-// Expressions are deduped by a canonical key: + and * are flattened to sorted n-ary
-// lists, so (1+2)+3, 3+(2+1) and 1+(3+2) all collapse to one solution.
-const PREC = { '+': 1, '-': 1, '*': 2, '/': 2 };
-
-// Canonical key: two solutions are the same when their trees agree up to commutativity,
-// associativity and inverses. Additive nodes normalise to a (positive, negative) multiset
-// of terms, multiplicative nodes to a (numerator, denominator) multiset of factors — so
-// 2*3*4/1, 2/1*3*4 and 3*2*(4/1) collapse to one, as do 6*6-6-6 and 6*6-(6+6).
-const addParts = (n) => (n.op === '+' || n.op === '-' ? [n.pos, n.neg] : [[n.key], []]);
-const mulParts = (n) => (n.op === '*' || n.op === '/' ? [n.num, n.den] : [[n.key], []]);
-const bag = (tag, a, b) => `${tag}[${[...a].sort()}|${[...b].sort()}]`;
-
-function leaf(n) {
-  return { v: rat(n), op: null, disp: String(n), key: 'L' + n };
-}
-function join(a, b, op) {
-  let v;
-  if (op === '+') v = R.add(a.v, b.v);
-  else if (op === '-') v = R.sub(a.v, b.v);
-  else if (op === '*') v = R.mul(a.v, b.v);
-  else v = R.div(a.v, b.v);
-  if (v === null || v.n < 0) return null; // no negative intermediates
-
-  const side = (c) => (c.op && PREC[c.op] < PREC[op] ? `(${c.disp})` : c.disp);
-  // right operand needs parens at equal precedence for the non-commutative ops: 8-(3-1)
-  const rhs = (c) =>
-    c.op && PREC[c.op] <= PREC[op] && (op === '-' || op === '/') ? `(${c.disp})` : side(c);
-
-  const node = { v, op, disp: `${side(a)}${op}${rhs(b)}` };
-  if (op === '+' || op === '-') {
-    const [ap, an] = addParts(a), [bp, bn] = addParts(b);
-    node.pos = op === '+' ? [...ap, ...bp] : [...ap, ...bn];
-    node.neg = op === '+' ? [...an, ...bn] : [...an, ...bp];
-    node.key = bag('A', node.pos, node.neg);
-  } else {
-    const [an2, ad] = mulParts(a), [bn2, bd] = mulParts(b);
-    node.num = op === '*' ? [...an2, ...bn2] : [...an2, ...bd];
-    node.den = op === '*' ? [...ad, ...bd] : [...ad, ...bn2];
-    node.key = bag('M', node.num, node.den);
-  }
-  return node;
-}
-function solveAll(values, cap = 400) {
-  const out = new Map();
-  const walk = (nodes) => {
-    if (out.size >= cap) return;
-    if (nodes.length === 1) {
-      const n = nodes[0];
-      if (n.v.d === 1 && n.v.n === 24 && !out.has(n.key)) out.set(n.key, n.disp);
-      return;
-    }
-    for (let i = 0; i < nodes.length; i++) {
-      for (let j = i + 1; j < nodes.length; j++) {
-        const rest = nodes.filter((_, k) => k !== i && k !== j);
-        for (const op of ['+', '-', '*', '/']) {
-          for (const [a, b] of [[nodes[i], nodes[j]], [nodes[j], nodes[i]]]) {
-            const m = join(a, b, op);
-            if (m) walk([...rest, m]);
-            if (op === '+' || op === '*') break; // commutative, one order is enough
-          }
-        }
-      }
-    }
-  };
-  walk(values.map(leaf));
-  return [...out.values()].sort((a, b) => a.length - b.length || a.localeCompare(b));
-}
 
 const vInput = document.getElementById('v-input');
 const vMsg = document.getElementById('v-msg');
+let vMode = 'check';
 function runSolver() {
-  const raw = vInput.value.toUpperCase().match(/10|1[0-3]|[1-9]|[AJQKT]/g) || [];
-  const map = { A: 1, T: 10, J: 11, Q: 12, K: 13 };
-  const vals = raw.map((t) => map[t] ?? +t);
+  const { vals, err } = parseCards(vInput.value);
   const list = document.getElementById('v-list');
   const strat = document.getElementById('v-strategy');
   list.innerHTML = '';
   strat.textContent = '';
-  if (vals.length !== 4) {
-    vMsg.textContent = `need exactly 4 cards, got ${vals.length}`;
+  if (err) {
+    vMsg.textContent = err;
     vMsg.className = 'msg bad';
     document.getElementById('v-cards').innerHTML = '';
     return;
   }
   vMsg.textContent = '';
   renderCards(document.getElementById('v-cards'), vals.map((v, i) => ({ v, suit: SUITS[i] })));
-  const sols = solveAll(vals);
-  const key = key4(vals);
-  const canon = typeof CANONICAL !== 'undefined' ? CANONICAL[key] : null;
-  if (!sols.length) {
+
+  if (vMode === 'check') {
+    strat.innerHTML = isSolvable(vals)
+      ? '<span style="color:var(--ok)">solvable</span>'
+      : '<span style="color:var(--bad)">unsolvable</span>';
+    return;
+  }
+
+  const ordered = solveClasses(vals);
+  const classes = ordered.map((c) => c.forms);
+  if (!classes.length) {
     strat.innerHTML = '<span style="color:var(--bad)">unsolvable</span>';
     return;
   }
-  strat.innerHTML = `<span style="color:var(--ok)">${sols.length} distinct solution${sols.length === 1 ? '' : 's'}</span>` +
-    (canon ? `  ·  canonical strategy: <b>${canon}</b>` : '');
-  for (const s of sols) {
+  const canon = typeof CANONICAL !== 'undefined' ? CANONICAL[key4(vals)] : null;
+  const total = classes.reduce((t, c) => t + c.length, 0);
+  strat.innerHTML = `<span style="color:var(--ok)">${classes.length} distinct solution${classes.length === 1 ? '' : 's'}</span>` +
+    ` (${total} written forms)` + (canon ? `  ·  canonical strategy: <b>${canon}</b>` : '');
+  // Bar on the left: bright between classes that differ by a small change, fading as
+  // the change touches more cards, absent between unrelated classes.
+  const strength = (dd) => (dd <= 2 ? 1 : dd === 3 ? 0.35 : 0);
+  let prev = UNRELATED;
+  for (const { forms, next } of ordered) {
     const li = document.createElement('li');
-    li.textContent = s;
+    li.style.setProperty('--up', strength(prev));
+    li.style.setProperty('--down', strength(next));
+    if (next >= UNRELATED) li.classList.add('gap-after');
+    prev = next;
+    if (forms.length === 1) {
+      li.textContent = forms[0];
+    } else {
+      const det = document.createElement('details');
+      const sum = document.createElement('summary');
+      sum.innerHTML = `<b></b> <span class="dim">+${forms.length - 1} equivalent</span>`;
+      sum.firstChild.textContent = forms[0];
+      det.appendChild(sum);
+      const ul = document.createElement('ul');
+      ul.className = 'equiv';
+      for (const f of forms.slice(1)) {
+        const e = document.createElement('li');
+        e.textContent = f;
+        ul.appendChild(e);
+      }
+      det.appendChild(ul);
+      li.appendChild(det);
+    }
     list.appendChild(li);
   }
+}
+for (const m of ['check', 'all']) {
+  document.getElementById('v-mode-' + m).addEventListener('click', () => {
+    vMode = m;
+    document.getElementById('v-mode-check').classList.toggle('active', m === 'check');
+    document.getElementById('v-mode-all').classList.toggle('active', m === 'all');
+    runSolver();
+    vInput.focus();
+  });
 }
 vInput.addEventListener('keydown', (e) => { if (e.key === 'Enter') runSolver(); });
 vInput.addEventListener('input', runSolver);
@@ -522,4 +317,4 @@ vInput.addEventListener('input', runSolver);
 /* boot */
 sRender();
 dRenderStats();
-sDeal();
+show('solve');
