@@ -1,7 +1,27 @@
-# Handoff (2026-12-24, updated late evening) -- read this first
+# Handoff (2026-12-24, updated night) -- read this first
 
 **Goal.** Classify 4-number 24 puzzles by their whole solution set up to relabeling (definition fixed, see below).
 Current sub-goal: prove the division-free count, **2,079 classes**, then carry the method to division.
+
+**Update (night, 2026-12-24).** Division pairs: **13 open** (2,427 impossible, 26 solvable). User is thinking about the
+long ones (25/770, 183/730, 165/747, the three genus-1 pairs, slot c of 51/811 and 51/901).
+- **Hand (user's substitutions, checkers in CI):** `530/833` impossible (`hard833.py`: j = d-24, k = 24c-d, a = c^2/(jk-c),
+  E = c^2+ac+aj^2+24aj-24acj, Vieta in c and j with a fixed, root has a < 1). `530/1049` impossible (`hard1049.py`:
+  m = 24a/d = 24b-c, E = c^2+mc+md^2-24mcd, root gives d < 1). `531/1154` **solvable**: m = 24c/b = a-24d, n = d-24c give
+  mb^2-576mnb-576n^2-24mn = 0 with 24 | mb; Vieta products negative (Pell type), m=1, n=24: (332929, 13848, 577, 13872).
+- **Pattern:** two linear substitutions (u - s v - q, s in {1,24}, q in {0,24}) + eliminate one linear variable -> one
+  equation E in 3 variables. Both Vieta products positive -> descent, root system finite/empty. Negative -> search small
+  parameter for points, test dropped divisibility. `vieta.py` (automating this, both branches) is planned, not
+  written yet. Test set: 27/770, 530/833, 530/1049 (proofs), 531/1154 (witness); controls ctl/div601.txt.
+- **`bounded3.cpp`:** bounded2 without overflow (int128 + checked int256), no root cap, `M0` to extend a run. Controls: same
+  as bounded2 on all 2,466 pairs at 600, finds all 917 control witnesses at 700. Speed ~ M^2: 10^4 in 135 s for 16 pairs
+  (8 threads), 10^5 ~ 15 min/pair. Done: 10^4 on the 16 open, nothing (`div_b3_10000.txt`); bounded2 overflows past ~4000.
+- **Bounds experiment (`bndexp.sh`, gaps3, `div_bnd_slots.txt`):** others >= 10^4 proves 51/811 b, 51/901 a b d
+  (recorded). Others >= 10^5 (partial at handoff) also proves 51/811 a d and **54/1049 b** (its last slot): counts only
+  after `b3big` (`queue3.sh`: bounded3 10^4 -> 10^5 on 51/811, 51/901, 54/1049, 182/1115 -> `div_b3_100000.txt`). If it
+  finds nothing, add the 10^5 slot proofs to `div_gaps_hand.txt` (54/1049 then impossible).
+- **Next (quick):** `531/1031`, `531/1049`: m = 24a/d as in 530/1049 (signs flip: descent or witness family);
+  `164/746` (a < 24: 23 cases); genus-1 pairs need PARI/GP (`apt install pari-gp`, not installed, user not asked yet).
 
 **Update (late evening, 2026-12-24).** Division pairs: **16 open** (2,425 impossible, 25 solvable; 33 at the last commit).
 - **Found:** `conwit3` never searched (OpenBLAS reserved buffers for 20 threads under the 400 MB `RLIMIT_AS`, workers died

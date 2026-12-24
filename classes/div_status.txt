@@ -1069,7 +1069,7 @@ impossible | 51 781 |
 witness | 51 782 | 331777 7962624 576 13824
 impossible | 51 783 | 
 impossible | 51 785 | 
-open | 51 811 | a b c d
+open | 51 811 | a c d
 impossible | 51 812 | 
 impossible | 51 815 | 
 impossible | 51 817 | 
@@ -1086,7 +1086,7 @@ impossible | 51 890 |
 impossible | 51 892 | 
 impossible | 51 896 | 
 impossible | 51 897 | 
-open | 51 901 | a b c d
+open | 51 901 | c
 impossible | 51 917 | 
 impossible | 51 919 | 
 impossible | 51 935 | 
@@ -2328,7 +2328,7 @@ open | 530 781 | a b c d
 open | 530 782 | a b c d
 impossible | 530 815 | 
 impossible | 530 817 | 
-open | 530 833 | a b c d
+impossible | 530 833 | 
 impossible | 530 851 | 
 impossible | 530 853 | 
 impossible | 530 857 | 
@@ -2349,7 +2349,7 @@ impossible | 530 1040 |
 impossible | 530 1041 | 
 impossible | 530 1044 | 
 impossible | 530 1045 | 
-open | 530 1049 | a b c d
+impossible | 530 1049 | 
 impossible | 530 1051 | 
 open | 531 782 | a b c d
 impossible | 531 805 | 
@@ -2385,7 +2385,7 @@ impossible | 531 1142 |
 impossible | 531 1143 | 
 impossible | 531 1150 | 
 impossible | 531 1152 | 
-open | 531 1154 | a b c d
+witness | 531 1154 | 332929 13848 577 13872
 impossible | 531 1159 | 
 impossible | 531 1168 | 
 impossible | 531 1169 | 

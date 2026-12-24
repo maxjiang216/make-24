@@ -103,3 +103,16 @@ proved | 27 770 | slot a | hand | k=d-c: kb^2-24kbc+24c^2+24kc=0, Vieta jumping,
 proved | 27 770 | slot b | hand | k=d-c: kb^2-24kbc+24c^2+24kc=0, Vieta jumping, b<=3: hard27.py
 proved | 27 770 | slot c | hand | k=d-c: kb^2-24kbc+24c^2+24kc=0, Vieta jumping, b<=3: hard27.py
 proved | 27 770 | slot d | hand | k=d-c: kb^2-24kbc+24c^2+24kc=0, Vieta jumping, b<=3: hard27.py
+proved | 530 833 | slot a | hand | j=d-24, k=24c-d, a=c^2/(jk-c): c^2+ac+aj^2+24aj-24acj=0, Vieta jumping (a fixed): hard833.py
+proved | 530 833 | slot b | hand | j=d-24, k=24c-d, a=c^2/(jk-c): c^2+ac+aj^2+24aj-24acj=0, Vieta jumping (a fixed): hard833.py
+proved | 530 833 | slot c | hand | j=d-24, k=24c-d, a=c^2/(jk-c): c^2+ac+aj^2+24aj-24acj=0, Vieta jumping (a fixed): hard833.py
+proved | 530 833 | slot d | hand | j=d-24, k=24c-d, a=c^2/(jk-c): c^2+ac+aj^2+24aj-24acj=0, Vieta jumping (a fixed): hard833.py
+proved | 530 1049 | slot a | hand | m=24a/d=24b-c: c^2+mc+md^2-24mcd=0, Vieta jumping (m fixed), d<1: hard1049.py
+proved | 530 1049 | slot b | hand | m=24a/d=24b-c: c^2+mc+md^2-24mcd=0, Vieta jumping (m fixed), d<1: hard1049.py
+proved | 530 1049 | slot c | hand | m=24a/d=24b-c: c^2+mc+md^2-24mcd=0, Vieta jumping (m fixed), d<1: hard1049.py
+proved | 530 1049 | slot d | hand | m=24a/d=24b-c: c^2+mc+md^2-24mcd=0, Vieta jumping (m fixed), d<1: hard1049.py
+witness | 531 1154 | slot x | hand | 332929 13848 577 13872
+proved | 51 811 | slot b | gaps3 others >= 10000 | with bounded3 10000 (no solution with two numbers <= 10^4): div_bnd_10000.txt, div_b3_10000.txt
+proved | 51 901 | slot a | gaps3 others >= 10000 | with bounded3 10000: div_bnd_10000.txt, div_b3_10000.txt
+proved | 51 901 | slot b | gaps3 others >= 10000 | with bounded3 10000: div_bnd_10000.txt, div_b3_10000.txt
+proved | 51 901 | slot d | gaps3 others >= 10000 | with bounded3 10000: div_bnd_10000.txt, div_b3_10000.txt
