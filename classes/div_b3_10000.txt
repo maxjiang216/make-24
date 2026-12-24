@@ -1,0 +1,2 @@
+# ./bounded3 10000 <16 open pairs of c_open4.txt> 8   (2026-12-24, 135 s)
+M 10000 (from 0), pairs 16, witnesses 0, shared-component points 0 (not searched), 256-bit cases 0, pairs without witness 16

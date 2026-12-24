@@ -66,3 +66,21 @@ exact, so `(5-1/5)*5` is accepted.
 Import the repo in Vercel with the default settings (framework preset "Other", no build
 command, root directory = repo root). `vercel.json` rewrites `/` and every path to `web/`,
 so the app is served at the site root and `multiplayer/` can still load `/shared/`.
+
+## Classification research (`classes/`)
+
+Ongoing math research: classify 4-number puzzles (any positive integers, not just cards)
+by their whole solution set up to relabeling, and count the classes. Everything is exact
+(integer and rational arithmetic, exact Gröbner bases, LP certificates rechecked with
+exact fractions); some claims also have Lean proofs.
+
+- **Without division:** proven, as a computer-assisted proof, that there are **2,079
+  classes**. Every impossibility claim was re-proved by a second, independent program.
+- **With division:** of the 2,466 formula pairs left to decide, 2,425 are proved
+  impossible, 25 have explicit witnesses (some with numbers in the billions), and 16 are
+  open.
+
+Start with the handoff at the top of `classes/README.md`: current state, how to run
+each tool, machine limits, and next steps. Python tools use `classes/.venv` (sympy,
+numpy, scipy, python-flint); build commands for the C++ helpers (some need GMP) are
+in that file.

@@ -1,0 +1,3503 @@
+candidate | 0 |
+candidate | 2 |
+candidate | 8 |
+candidate | 10 |
+candidate | 26 |
+candidate | 32 |
+candidate | 34 |
+candidate | 40 |
+candidate | 42 |
+candidate | 272 |
+candidate | 274 |
+candidate | 276 |
+candidate | 280 |
+candidate | 282 |
+candidate | 288 |
+candidate | 290 |
+candidate | 292 |
+candidate | 320 |
+candidate | 322 |
+candidate | 330 |
+candidate | 336 |
+candidate | 338 |
+candidate | 342 |
+candidate | 353 |
+candidate | 357 |
+candidate | 396 |
+candidate | 477 |
+candidate | 488 |
+candidate | 490 |
+candidate | 496 |
+candidate | 500 |
+candidate | 516 |
+candidate | 1 4 |
+candidate | 1 5 |
+candidate | 1 6 |
+candidate | 1 9 |
+candidate | 1 20 |
+candidate | 1 21 |
+candidate | 1 22 |
+candidate | 1 33 |
+candidate | 1 36 |
+candidate | 1 38 |
+candidate | 1 41 |
+candidate | 1 173 |
+candidate | 1 174 |
+candidate | 1 277 |
+candidate | 1 284 |
+candidate | 1 285 |
+candidate | 1 293 |
+candidate | 1 321 |
+candidate | 1 328 |
+candidate | 1 329 |
+candidate | 1 337 |
+candidate | 1 341 |
+candidate | 1 352 |
+candidate | 1 355 |
+candidate | 1 356 |
+candidate | 1 394 |
+candidate | 1 395 |
+candidate | 1 476 |
+candidate | 1 502 |
+candidate | 1 791 |
+candidate | 1 807 |
+candidate | 1 831 |
+candidate | 1 1122 |
+candidate | 1 1128 |
+candidate | 4 5 |
+candidate | 4 6 |
+candidate | 4 9 |
+candidate | 4 16 |
+candidate | 4 17 |
+candidate | 4 18 |
+candidate | 4 20 |
+candidate | 4 21 |
+candidate | 4 22 |
+candidate | 4 25 |
+candidate | 4 33 |
+candidate | 4 36 |
+candidate | 4 38 |
+candidate | 4 41 |
+candidate | 4 97 |
+candidate | 4 104 |
+candidate | 4 105 |
+candidate | 4 113 |
+candidate | 4 116 |
+candidate | 4 117 |
+candidate | 4 118 |
+candidate | 4 129 |
+candidate | 4 130 |
+candidate | 4 132 |
+candidate | 4 133 |
+candidate | 4 172 |
+candidate | 4 173 |
+candidate | 4 174 |
+candidate | 4 257 |
+candidate | 4 258 |
+candidate | 4 277 |
+candidate | 4 293 |
+candidate | 4 321 |
+candidate | 4 337 |
+candidate | 4 340 |
+candidate | 4 352 |
+candidate | 4 395 |
+candidate | 4 476 |
+candidate | 4 493 |
+candidate | 4 502 |
+candidate | 4 504 |
+candidate | 4 505 |
+candidate | 4 561 |
+candidate | 4 568 |
+candidate | 4 569 |
+candidate | 4 577 |
+candidate | 4 592 |
+candidate | 4 593 |
+candidate | 4 605 |
+candidate | 4 608 |
+candidate | 4 609 |
+candidate | 4 622 |
+candidate | 4 623 |
+candidate | 4 633 |
+candidate | 4 636 |
+candidate | 4 637 |
+candidate | 4 648 |
+candidate | 4 649 |
+candidate | 4 662 |
+candidate | 4 680 |
+candidate | 4 698 |
+candidate | 4 718 |
+candidate | 4 720 |
+candidate | 4 791 |
+candidate | 4 807 |
+candidate | 4 831 |
+candidate | 4 855 |
+candidate | 4 1072 |
+candidate | 4 1078 |
+candidate | 4 1090 |
+candidate | 4 1122 |
+candidate | 4 1128 |
+candidate | 4 1140 |
+candidate | 5 6 |
+candidate | 5 9 |
+candidate | 5 18 |
+candidate | 5 21 |
+candidate | 5 22 |
+candidate | 5 33 |
+candidate | 5 36 |
+candidate | 5 37 |
+candidate | 5 38 |
+candidate | 5 41 |
+candidate | 5 97 |
+candidate | 5 104 |
+candidate | 5 105 |
+candidate | 5 113 |
+candidate | 5 116 |
+candidate | 5 118 |
+candidate | 5 128 |
+candidate | 5 129 |
+candidate | 5 130 |
+candidate | 5 132 |
+candidate | 5 133 |
+candidate | 5 173 |
+candidate | 5 174 |
+candidate | 5 256 |
+candidate | 5 257 |
+candidate | 5 258 |
+candidate | 5 277 |
+candidate | 5 293 |
+candidate | 5 321 |
+candidate | 5 328 |
+candidate | 5 329 |
+candidate | 5 337 |
+candidate | 5 340 |
+candidate | 5 352 |
+candidate | 5 355 |
+candidate | 5 356 |
+candidate | 5 395 |
+candidate | 5 476 |
+candidate | 5 493 |
+candidate | 5 504 |
+candidate | 5 505 |
+candidate | 5 561 |
+candidate | 5 568 |
+candidate | 5 569 |
+candidate | 5 577 |
+candidate | 5 592 |
+candidate | 5 593 |
+candidate | 5 605 |
+candidate | 5 608 |
+candidate | 5 609 |
+candidate | 5 622 |
+candidate | 5 623 |
+candidate | 5 633 |
+candidate | 5 662 |
+candidate | 5 680 |
+candidate | 5 698 |
+candidate | 5 718 |
+candidate | 5 720 |
+candidate | 5 791 |
+candidate | 5 807 |
+candidate | 5 831 |
+candidate | 5 855 |
+candidate | 5 1072 |
+candidate | 5 1078 |
+candidate | 5 1090 |
+candidate | 5 1122 |
+candidate | 5 1128 |
+candidate | 5 1140 |
+candidate | 6 9 |
+candidate | 6 18 |
+candidate | 6 20 |
+candidate | 6 21 |
+candidate | 6 22 |
+candidate | 6 25 |
+candidate | 6 33 |
+candidate | 6 36 |
+candidate | 6 37 |
+candidate | 6 38 |
+candidate | 6 41 |
+candidate | 6 97 |
+candidate | 6 104 |
+candidate | 6 105 |
+candidate | 6 113 |
+candidate | 6 116 |
+candidate | 6 117 |
+candidate | 6 118 |
+candidate | 6 128 |
+candidate | 6 129 |
+candidate | 6 130 |
+candidate | 6 132 |
+candidate | 6 133 |
+candidate | 6 172 |
+candidate | 6 173 |
+candidate | 6 174 |
+candidate | 6 256 |
+candidate | 6 257 |
+candidate | 6 258 |
+candidate | 6 293 |
+candidate | 6 321 |
+candidate | 6 328 |
+candidate | 6 329 |
+candidate | 6 340 |
+candidate | 6 352 |
+candidate | 6 355 |
+candidate | 6 356 |
+candidate | 6 395 |
+candidate | 6 476 |
+candidate | 6 502 |
+candidate | 6 504 |
+candidate | 6 505 |
+candidate | 6 517 |
+candidate | 6 561 |
+candidate | 6 569 |
+candidate | 6 577 |
+candidate | 6 592 |
+candidate | 6 593 |
+candidate | 6 605 |
+candidate | 6 608 |
+candidate | 6 609 |
+candidate | 6 622 |
+candidate | 6 623 |
+candidate | 6 633 |
+candidate | 6 636 |
+candidate | 6 637 |
+candidate | 6 648 |
+candidate | 6 649 |
+candidate | 6 662 |
+candidate | 6 680 |
+candidate | 6 698 |
+candidate | 6 718 |
+candidate | 6 720 |
+candidate | 6 723 |
+candidate | 6 761 |
+candidate | 6 791 |
+candidate | 6 807 |
+candidate | 6 831 |
+candidate | 6 855 |
+candidate | 6 1060 |
+candidate | 6 1072 |
+candidate | 6 1078 |
+candidate | 6 1090 |
+candidate | 6 1122 |
+candidate | 6 1128 |
+candidate | 6 1140 |
+candidate | 9 20 |
+candidate | 9 21 |
+candidate | 9 22 |
+candidate | 9 24 |
+candidate | 9 25 |
+candidate | 9 36 |
+candidate | 9 38 |
+candidate | 9 41 |
+candidate | 9 104 |
+candidate | 9 113 |
+candidate | 9 116 |
+candidate | 9 117 |
+candidate | 9 118 |
+candidate | 9 128 |
+candidate | 9 129 |
+candidate | 9 130 |
+candidate | 9 133 |
+candidate | 9 172 |
+candidate | 9 173 |
+candidate | 9 174 |
+candidate | 9 257 |
+candidate | 9 258 |
+candidate | 9 277 |
+candidate | 9 284 |
+candidate | 9 285 |
+candidate | 9 293 |
+candidate | 9 321 |
+candidate | 9 328 |
+candidate | 9 329 |
+candidate | 9 337 |
+candidate | 9 340 |
+candidate | 9 341 |
+candidate | 9 352 |
+candidate | 9 355 |
+candidate | 9 356 |
+candidate | 9 394 |
+candidate | 9 395 |
+candidate | 9 493 |
+candidate | 9 502 |
+candidate | 9 504 |
+candidate | 9 505 |
+candidate | 9 561 |
+candidate | 9 568 |
+candidate | 9 569 |
+candidate | 9 577 |
+candidate | 9 592 |
+candidate | 9 593 |
+candidate | 9 605 |
+candidate | 9 608 |
+candidate | 9 609 |
+candidate | 9 622 |
+candidate | 9 623 |
+candidate | 9 633 |
+candidate | 9 636 |
+candidate | 9 637 |
+candidate | 9 648 |
+candidate | 9 649 |
+candidate | 9 662 |
+candidate | 9 680 |
+candidate | 9 698 |
+candidate | 9 718 |
+candidate | 9 720 |
+candidate | 9 723 |
+candidate | 9 761 |
+candidate | 9 791 |
+candidate | 9 807 |
+candidate | 9 831 |
+candidate | 9 855 |
+candidate | 9 1072 |
+candidate | 9 1078 |
+candidate | 9 1090 |
+candidate | 9 1122 |
+candidate | 9 1128 |
+candidate | 9 1140 |
+candidate | 20 21 |
+candidate | 20 22 |
+candidate | 20 24 |
+candidate | 20 25 |
+candidate | 20 33 |
+candidate | 20 36 |
+candidate | 20 38 |
+candidate | 20 41 |
+candidate | 20 69 |
+candidate | 20 70 |
+candidate | 20 72 |
+candidate | 20 73 |
+candidate | 20 169 |
+candidate | 20 172 |
+candidate | 20 173 |
+candidate | 20 174 |
+candidate | 20 208 |
+candidate | 20 209 |
+candidate | 20 210 |
+candidate | 20 233 |
+candidate | 20 234 |
+candidate | 20 277 |
+candidate | 20 284 |
+candidate | 20 285 |
+candidate | 20 293 |
+candidate | 20 308 |
+candidate | 20 309 |
+candidate | 20 321 |
+candidate | 20 337 |
+candidate | 20 341 |
+candidate | 20 352 |
+candidate | 20 375 |
+candidate | 20 382 |
+candidate | 20 383 |
+candidate | 20 391 |
+candidate | 20 395 |
+candidate | 20 406 |
+candidate | 20 407 |
+candidate | 20 430 |
+candidate | 20 454 |
+candidate | 20 455 |
+candidate | 20 476 |
+candidate | 20 502 |
+candidate | 20 508 |
+candidate | 20 539 |
+candidate | 20 774 |
+candidate | 20 791 |
+candidate | 20 807 |
+candidate | 20 831 |
+candidate | 20 834 |
+candidate | 20 835 |
+candidate | 20 906 |
+candidate | 20 914 |
+candidate | 20 928 |
+candidate | 20 930 |
+candidate | 20 937 |
+candidate | 20 1006 |
+candidate | 20 1012 |
+candidate | 20 1024 |
+candidate | 20 1034 |
+candidate | 20 1122 |
+candidate | 20 1128 |
+candidate | 20 1150 |
+candidate | 21 22 |
+candidate | 21 24 |
+candidate | 21 25 |
+candidate | 21 33 |
+candidate | 21 36 |
+candidate | 21 37 |
+candidate | 21 38 |
+candidate | 21 41 |
+candidate | 21 69 |
+candidate | 21 70 |
+candidate | 21 72 |
+candidate | 21 73 |
+candidate | 21 161 |
+candidate | 21 169 |
+candidate | 21 173 |
+candidate | 21 174 |
+candidate | 21 208 |
+candidate | 21 210 |
+candidate | 21 232 |
+candidate | 21 233 |
+candidate | 21 234 |
+candidate | 21 277 |
+candidate | 21 284 |
+candidate | 21 285 |
+candidate | 21 293 |
+candidate | 21 308 |
+candidate | 21 309 |
+candidate | 21 321 |
+candidate | 21 328 |
+candidate | 21 329 |
+candidate | 21 337 |
+candidate | 21 341 |
+candidate | 21 352 |
+candidate | 21 355 |
+candidate | 21 356 |
+candidate | 21 375 |
+candidate | 21 382 |
+candidate | 21 383 |
+candidate | 21 391 |
+candidate | 21 395 |
+candidate | 21 406 |
+candidate | 21 407 |
+candidate | 21 430 |
+candidate | 21 454 |
+candidate | 21 455 |
+candidate | 21 476 |
+candidate | 21 502 |
+candidate | 21 508 |
+candidate | 21 539 |
+candidate | 21 756 |
+candidate | 21 774 |
+candidate | 21 791 |
+candidate | 21 807 |
+candidate | 21 831 |
+candidate | 21 906 |
+candidate | 21 914 |
+candidate | 21 928 |
+candidate | 21 1006 |
+candidate | 21 1012 |
+candidate | 21 1024 |
+candidate | 21 1034 |
+candidate | 21 1122 |
+candidate | 21 1128 |
+candidate | 21 1150 |
+candidate | 22 24 |
+candidate | 22 25 |
+candidate | 22 33 |
+candidate | 22 36 |
+candidate | 22 37 |
+candidate | 22 38 |
+candidate | 22 41 |
+candidate | 22 70 |
+candidate | 22 72 |
+candidate | 22 73 |
+candidate | 22 161 |
+candidate | 22 169 |
+candidate | 22 172 |
+candidate | 22 173 |
+candidate | 22 174 |
+candidate | 22 208 |
+candidate | 22 209 |
+candidate | 22 210 |
+candidate | 22 232 |
+candidate | 22 233 |
+candidate | 22 234 |
+candidate | 22 277 |
+candidate | 22 284 |
+candidate | 22 293 |
+candidate | 22 308 |
+candidate | 22 309 |
+candidate | 22 321 |
+candidate | 22 328 |
+candidate | 22 329 |
+candidate | 22 337 |
+candidate | 22 352 |
+candidate | 22 355 |
+candidate | 22 356 |
+candidate | 22 375 |
+candidate | 22 382 |
+candidate | 22 383 |
+candidate | 22 391 |
+candidate | 22 406 |
+candidate | 22 407 |
+candidate | 22 430 |
+candidate | 22 454 |
+candidate | 22 455 |
+candidate | 22 476 |
+candidate | 22 502 |
+candidate | 22 508 |
+candidate | 22 517 |
+candidate | 22 539 |
+candidate | 22 756 |
+candidate | 22 761 |
+candidate | 22 774 |
+candidate | 22 807 |
+candidate | 22 831 |
+candidate | 22 834 |
+candidate | 22 835 |
+candidate | 22 906 |
+candidate | 22 914 |
+candidate | 22 928 |
+candidate | 22 930 |
+candidate | 22 937 |
+candidate | 22 978 |
+candidate | 22 994 |
+candidate | 22 1006 |
+candidate | 22 1012 |
+candidate | 22 1024 |
+candidate | 22 1034 |
+candidate | 22 1122 |
+candidate | 22 1128 |
+candidate | 22 1150 |
+candidate | 24 25 |
+candidate | 24 41 |
+candidate | 24 73 |
+candidate | 24 116 |
+candidate | 24 118 |
+candidate | 24 133 |
+candidate | 24 161 |
+candidate | 24 169 |
+candidate | 24 172 |
+candidate | 24 173 |
+candidate | 24 174 |
+candidate | 24 208 |
+candidate | 24 209 |
+candidate | 24 210 |
+candidate | 24 233 |
+candidate | 24 234 |
+candidate | 24 284 |
+candidate | 24 285 |
+candidate | 24 308 |
+candidate | 24 328 |
+candidate | 24 340 |
+candidate | 24 382 |
+candidate | 24 395 |
+candidate | 24 407 |
+candidate | 24 430 |
+candidate | 24 455 |
+candidate | 24 504 |
+candidate | 24 505 |
+candidate | 24 508 |
+candidate | 24 538 |
+candidate | 24 539 |
+candidate | 24 561 |
+candidate | 24 577 |
+candidate | 24 605 |
+candidate | 24 623 |
+candidate | 24 633 |
+candidate | 24 636 |
+candidate | 24 637 |
+candidate | 24 648 |
+candidate | 24 649 |
+candidate | 24 720 |
+candidate | 24 723 |
+candidate | 24 756 |
+candidate | 24 774 |
+candidate | 24 791 |
+candidate | 24 807 |
+candidate | 24 831 |
+candidate | 24 855 |
+candidate | 24 858 |
+candidate | 24 859 |
+candidate | 24 906 |
+candidate | 24 914 |
+candidate | 24 928 |
+candidate | 24 930 |
+candidate | 24 942 |
+candidate | 24 944 |
+candidate | 24 950 |
+candidate | 24 994 |
+candidate | 24 1006 |
+candidate | 24 1012 |
+candidate | 24 1024 |
+candidate | 24 1034 |
+candidate | 24 1122 |
+candidate | 24 1128 |
+candidate | 24 1140 |
+candidate | 25 36 |
+candidate | 25 38 |
+candidate | 25 41 |
+candidate | 25 73 |
+candidate | 25 113 |
+candidate | 25 116 |
+candidate | 25 117 |
+candidate | 25 118 |
+candidate | 25 173 |
+candidate | 25 174 |
+candidate | 25 208 |
+candidate | 25 210 |
+candidate | 25 232 |
+candidate | 25 233 |
+candidate | 25 234 |
+candidate | 25 257 |
+candidate | 25 258 |
+candidate | 25 277 |
+candidate | 25 284 |
+candidate | 25 285 |
+candidate | 25 293 |
+candidate | 25 309 |
+candidate | 25 321 |
+candidate | 25 328 |
+candidate | 25 329 |
+candidate | 25 337 |
+candidate | 25 340 |
+candidate | 25 341 |
+candidate | 25 356 |
+candidate | 25 375 |
+candidate | 25 383 |
+candidate | 25 391 |
+candidate | 25 394 |
+candidate | 25 395 |
+candidate | 25 406 |
+candidate | 25 407 |
+candidate | 25 430 |
+candidate | 25 431 |
+candidate | 25 454 |
+candidate | 25 455 |
+candidate | 25 504 |
+candidate | 25 505 |
+candidate | 25 508 |
+candidate | 25 538 |
+candidate | 25 539 |
+candidate | 25 561 |
+candidate | 25 568 |
+candidate | 25 569 |
+candidate | 25 577 |
+candidate | 25 593 |
+candidate | 25 605 |
+candidate | 25 622 |
+candidate | 25 633 |
+candidate | 25 636 |
+candidate | 25 637 |
+candidate | 25 648 |
+candidate | 25 649 |
+candidate | 25 680 |
+candidate | 25 698 |
+candidate | 25 720 |
+candidate | 25 723 |
+candidate | 25 736 |
+candidate | 25 756 |
+candidate | 25 791 |
+candidate | 25 799 |
+candidate | 25 807 |
+candidate | 25 831 |
+candidate | 25 834 |
+candidate | 25 855 |
+candidate | 25 858 |
+candidate | 25 859 |
+candidate | 25 906 |
+candidate | 25 910 |
+candidate | 25 914 |
+candidate | 25 922 |
+candidate | 25 928 |
+candidate | 25 942 |
+candidate | 25 944 |
+candidate | 25 950 |
+candidate | 25 994 |
+candidate | 25 1006 |
+candidate | 25 1012 |
+candidate | 25 1024 |
+candidate | 25 1034 |
+candidate | 25 1072 |
+candidate | 25 1078 |
+candidate | 25 1090 |
+candidate | 25 1100 |
+candidate | 25 1122 |
+candidate | 25 1128 |
+candidate | 25 1150 |
+candidate | 33 36 |
+candidate | 33 37 |
+candidate | 33 38 |
+candidate | 33 41 |
+candidate | 33 116 |
+candidate | 33 118 |
+candidate | 33 173 |
+candidate | 33 174 |
+candidate | 33 256 |
+candidate | 33 257 |
+candidate | 33 258 |
+candidate | 33 277 |
+candidate | 33 284 |
+candidate | 33 285 |
+candidate | 33 293 |
+candidate | 33 321 |
+candidate | 33 328 |
+candidate | 33 329 |
+candidate | 33 337 |
+candidate | 33 340 |
+candidate | 33 341 |
+candidate | 33 352 |
+candidate | 33 355 |
+candidate | 33 356 |
+candidate | 33 394 |
+candidate | 33 395 |
+candidate | 33 476 |
+candidate | 33 493 |
+candidate | 33 502 |
+candidate | 33 504 |
+candidate | 33 505 |
+candidate | 33 517 |
+candidate | 33 561 |
+candidate | 33 568 |
+candidate | 33 569 |
+candidate | 33 577 |
+candidate | 33 592 |
+candidate | 33 593 |
+candidate | 33 605 |
+candidate | 33 608 |
+candidate | 33 609 |
+candidate | 33 622 |
+candidate | 33 623 |
+candidate | 33 633 |
+candidate | 33 636 |
+candidate | 33 637 |
+candidate | 33 648 |
+candidate | 33 649 |
+candidate | 33 662 |
+candidate | 33 680 |
+candidate | 33 698 |
+candidate | 33 718 |
+candidate | 33 720 |
+candidate | 33 791 |
+candidate | 33 807 |
+candidate | 33 831 |
+candidate | 33 855 |
+candidate | 33 1060 |
+candidate | 33 1072 |
+candidate | 33 1078 |
+candidate | 33 1090 |
+candidate | 33 1128 |
+candidate | 33 1140 |
+candidate | 36 37 |
+candidate | 36 38 |
+candidate | 36 41 |
+candidate | 36 116 |
+candidate | 36 117 |
+candidate | 36 118 |
+candidate | 36 172 |
+candidate | 36 173 |
+candidate | 36 174 |
+candidate | 36 257 |
+candidate | 36 258 |
+candidate | 36 293 |
+candidate | 36 321 |
+candidate | 36 329 |
+candidate | 36 340 |
+candidate | 36 352 |
+candidate | 36 355 |
+candidate | 36 395 |
+candidate | 36 476 |
+candidate | 36 493 |
+candidate | 36 502 |
+candidate | 36 504 |
+candidate | 36 505 |
+candidate | 36 517 |
+candidate | 36 561 |
+candidate | 36 568 |
+candidate | 36 569 |
+candidate | 36 577 |
+candidate | 36 592 |
+candidate | 36 593 |
+candidate | 36 605 |
+candidate | 36 608 |
+candidate | 36 609 |
+candidate | 36 622 |
+candidate | 36 623 |
+candidate | 36 633 |
+candidate | 36 636 |
+candidate | 36 637 |
+candidate | 36 648 |
+candidate | 36 649 |
+candidate | 36 662 |
+candidate | 36 680 |
+candidate | 36 698 |
+candidate | 36 718 |
+candidate | 36 720 |
+candidate | 36 791 |
+candidate | 36 807 |
+candidate | 36 831 |
+candidate | 36 855 |
+candidate | 36 1060 |
+candidate | 36 1078 |
+candidate | 36 1090 |
+candidate | 36 1122 |
+candidate | 36 1128 |
+candidate | 36 1140 |
+candidate | 37 38 |
+candidate | 37 41 |
+candidate | 37 118 |
+candidate | 37 172 |
+candidate | 37 173 |
+candidate | 37 174 |
+candidate | 37 256 |
+candidate | 37 257 |
+candidate | 37 258 |
+candidate | 37 293 |
+candidate | 37 321 |
+candidate | 37 329 |
+candidate | 37 340 |
+candidate | 37 355 |
+candidate | 37 394 |
+candidate | 37 395 |
+candidate | 37 476 |
+candidate | 37 493 |
+candidate | 37 504 |
+candidate | 37 505 |
+candidate | 37 517 |
+candidate | 37 561 |
+candidate | 37 568 |
+candidate | 37 569 |
+candidate | 37 577 |
+candidate | 37 592 |
+candidate | 37 593 |
+candidate | 37 605 |
+candidate | 37 608 |
+candidate | 37 609 |
+candidate | 37 622 |
+candidate | 37 623 |
+candidate | 37 633 |
+candidate | 37 662 |
+candidate | 37 718 |
+candidate | 37 720 |
+candidate | 37 791 |
+candidate | 37 807 |
+candidate | 37 831 |
+candidate | 37 855 |
+candidate | 37 1060 |
+candidate | 37 1078 |
+candidate | 37 1090 |
+candidate | 37 1128 |
+candidate | 37 1140 |
+candidate | 38 41 |
+candidate | 38 118 |
+candidate | 38 172 |
+candidate | 38 173 |
+candidate | 38 174 |
+candidate | 38 256 |
+candidate | 38 257 |
+candidate | 38 258 |
+candidate | 38 277 |
+candidate | 38 284 |
+candidate | 38 285 |
+candidate | 38 321 |
+candidate | 38 328 |
+candidate | 38 329 |
+candidate | 38 337 |
+candidate | 38 340 |
+candidate | 38 341 |
+candidate | 38 352 |
+candidate | 38 355 |
+candidate | 38 356 |
+candidate | 38 394 |
+candidate | 38 395 |
+candidate | 38 476 |
+candidate | 38 493 |
+candidate | 38 502 |
+candidate | 38 504 |
+candidate | 38 505 |
+candidate | 38 561 |
+candidate | 38 568 |
+candidate | 38 569 |
+candidate | 38 577 |
+candidate | 38 592 |
+candidate | 38 593 |
+candidate | 38 605 |
+candidate | 38 608 |
+candidate | 38 609 |
+candidate | 38 622 |
+candidate | 38 623 |
+candidate | 38 633 |
+candidate | 38 636 |
+candidate | 38 637 |
+candidate | 38 648 |
+candidate | 38 649 |
+candidate | 38 662 |
+candidate | 38 680 |
+candidate | 38 698 |
+candidate | 38 718 |
+candidate | 38 720 |
+candidate | 38 723 |
+candidate | 38 761 |
+candidate | 38 791 |
+candidate | 38 807 |
+candidate | 38 831 |
+candidate | 38 855 |
+candidate | 38 1060 |
+candidate | 38 1072 |
+candidate | 38 1078 |
+candidate | 38 1090 |
+candidate | 38 1122 |
+candidate | 38 1128 |
+candidate | 38 1140 |
+candidate | 41 172 |
+candidate | 41 173 |
+candidate | 41 174 |
+candidate | 41 277 |
+candidate | 41 284 |
+candidate | 41 285 |
+candidate | 41 293 |
+candidate | 41 321 |
+candidate | 41 328 |
+candidate | 41 329 |
+candidate | 41 337 |
+candidate | 41 341 |
+candidate | 41 352 |
+candidate | 41 355 |
+candidate | 41 356 |
+candidate | 41 394 |
+candidate | 41 395 |
+candidate | 41 476 |
+candidate | 41 502 |
+candidate | 41 517 |
+candidate | 41 761 |
+candidate | 41 791 |
+candidate | 41 807 |
+candidate | 41 831 |
+candidate | 41 1122 |
+candidate | 41 1128 |
+candidate | 172 173 |
+candidate | 172 174 |
+candidate | 172 233 |
+candidate | 172 234 |
+candidate | 172 277 |
+candidate | 172 284 |
+candidate | 172 285 |
+candidate | 172 293 |
+candidate | 172 308 |
+candidate | 172 309 |
+candidate | 172 321 |
+candidate | 172 337 |
+candidate | 172 341 |
+candidate | 172 375 |
+candidate | 172 382 |
+candidate | 172 383 |
+candidate | 172 391 |
+candidate | 172 406 |
+candidate | 172 407 |
+candidate | 172 431 |
+candidate | 172 454 |
+candidate | 172 455 |
+candidate | 172 502 |
+candidate | 172 508 |
+candidate | 172 539 |
+candidate | 172 761 |
+candidate | 172 774 |
+candidate | 172 807 |
+candidate | 172 831 |
+candidate | 172 835 |
+candidate | 172 914 |
+candidate | 172 928 |
+candidate | 172 930 |
+candidate | 172 978 |
+candidate | 172 1006 |
+candidate | 172 1012 |
+candidate | 172 1024 |
+candidate | 172 1034 |
+candidate | 172 1122 |
+candidate | 172 1128 |
+candidate | 173 174 |
+candidate | 173 233 |
+candidate | 173 234 |
+candidate | 173 277 |
+candidate | 173 284 |
+candidate | 173 285 |
+candidate | 173 293 |
+candidate | 173 308 |
+candidate | 173 309 |
+candidate | 173 321 |
+candidate | 173 328 |
+candidate | 173 329 |
+candidate | 173 337 |
+candidate | 173 341 |
+candidate | 173 352 |
+candidate | 173 355 |
+candidate | 173 356 |
+candidate | 173 375 |
+candidate | 173 382 |
+candidate | 173 383 |
+candidate | 173 391 |
+candidate | 173 406 |
+candidate | 173 407 |
+candidate | 173 430 |
+candidate | 173 454 |
+candidate | 173 455 |
+candidate | 173 476 |
+candidate | 173 502 |
+candidate | 173 508 |
+candidate | 173 539 |
+candidate | 173 756 |
+candidate | 173 761 |
+candidate | 173 774 |
+candidate | 173 807 |
+candidate | 173 831 |
+candidate | 173 835 |
+candidate | 173 914 |
+candidate | 173 928 |
+candidate | 173 930 |
+candidate | 173 978 |
+candidate | 173 1006 |
+candidate | 173 1012 |
+candidate | 173 1024 |
+candidate | 173 1034 |
+candidate | 173 1122 |
+candidate | 173 1128 |
+candidate | 173 1150 |
+candidate | 174 234 |
+candidate | 174 277 |
+candidate | 174 284 |
+candidate | 174 285 |
+candidate | 174 293 |
+candidate | 174 308 |
+candidate | 174 309 |
+candidate | 174 321 |
+candidate | 174 328 |
+candidate | 174 329 |
+candidate | 174 337 |
+candidate | 174 341 |
+candidate | 174 352 |
+candidate | 174 355 |
+candidate | 174 356 |
+candidate | 174 375 |
+candidate | 174 382 |
+candidate | 174 383 |
+candidate | 174 391 |
+candidate | 174 394 |
+candidate | 174 395 |
+candidate | 174 406 |
+candidate | 174 407 |
+candidate | 174 430 |
+candidate | 174 431 |
+candidate | 174 454 |
+candidate | 174 455 |
+candidate | 174 476 |
+candidate | 174 502 |
+candidate | 174 508 |
+candidate | 174 517 |
+candidate | 174 539 |
+candidate | 174 756 |
+candidate | 174 774 |
+candidate | 174 791 |
+candidate | 174 798 |
+candidate | 174 831 |
+candidate | 174 834 |
+candidate | 174 835 |
+candidate | 174 906 |
+candidate | 174 910 |
+candidate | 174 914 |
+candidate | 174 928 |
+candidate | 174 930 |
+candidate | 174 937 |
+candidate | 174 978 |
+candidate | 174 994 |
+candidate | 174 1006 |
+candidate | 174 1012 |
+candidate | 174 1024 |
+candidate | 174 1034 |
+candidate | 174 1122 |
+candidate | 174 1128 |
+candidate | 174 1150 |
+candidate | 277 284 |
+candidate | 277 285 |
+candidate | 277 293 |
+candidate | 277 328 |
+candidate | 277 340 |
+candidate | 277 341 |
+candidate | 277 352 |
+candidate | 277 356 |
+candidate | 277 394 |
+candidate | 277 395 |
+candidate | 277 476 |
+candidate | 277 502 |
+candidate | 277 504 |
+candidate | 277 505 |
+candidate | 277 561 |
+candidate | 277 569 |
+candidate | 277 577 |
+candidate | 277 592 |
+candidate | 277 593 |
+candidate | 277 605 |
+candidate | 277 608 |
+candidate | 277 609 |
+candidate | 277 622 |
+candidate | 277 623 |
+candidate | 277 633 |
+candidate | 277 636 |
+candidate | 277 637 |
+candidate | 277 648 |
+candidate | 277 649 |
+candidate | 277 662 |
+candidate | 277 680 |
+candidate | 277 698 |
+candidate | 277 718 |
+candidate | 277 720 |
+candidate | 277 723 |
+candidate | 277 761 |
+candidate | 277 791 |
+candidate | 277 807 |
+candidate | 277 831 |
+candidate | 277 855 |
+candidate | 277 1072 |
+candidate | 277 1078 |
+candidate | 277 1090 |
+candidate | 277 1122 |
+candidate | 277 1128 |
+candidate | 277 1140 |
+candidate | 284 285 |
+candidate | 284 293 |
+candidate | 284 308 |
+candidate | 284 309 |
+candidate | 284 321 |
+candidate | 284 352 |
+candidate | 284 356 |
+candidate | 284 383 |
+candidate | 284 391 |
+candidate | 284 395 |
+candidate | 284 430 |
+candidate | 284 431 |
+candidate | 284 455 |
+candidate | 284 476 |
+candidate | 284 502 |
+candidate | 284 505 |
+candidate | 284 538 |
+candidate | 284 539 |
+candidate | 284 577 |
+candidate | 284 605 |
+candidate | 284 608 |
+candidate | 284 609 |
+candidate | 284 622 |
+candidate | 284 633 |
+candidate | 284 636 |
+candidate | 284 637 |
+candidate | 284 648 |
+candidate | 284 649 |
+candidate | 284 698 |
+candidate | 284 718 |
+candidate | 284 736 |
+candidate | 284 758 |
+candidate | 284 761 |
+candidate | 284 774 |
+candidate | 284 791 |
+candidate | 284 807 |
+candidate | 284 831 |
+candidate | 284 834 |
+candidate | 284 835 |
+candidate | 284 855 |
+candidate | 284 858 |
+candidate | 284 859 |
+candidate | 284 914 |
+candidate | 284 928 |
+candidate | 284 937 |
+candidate | 284 942 |
+candidate | 284 944 |
+candidate | 284 950 |
+candidate | 284 978 |
+candidate | 284 1006 |
+candidate | 284 1012 |
+candidate | 284 1024 |
+candidate | 284 1034 |
+candidate | 284 1072 |
+candidate | 284 1078 |
+candidate | 284 1090 |
+candidate | 284 1122 |
+candidate | 284 1128 |
+candidate | 284 1140 |
+candidate | 284 1150 |
+candidate | 285 293 |
+candidate | 285 309 |
+candidate | 285 337 |
+candidate | 285 340 |
+candidate | 285 352 |
+candidate | 285 355 |
+candidate | 285 375 |
+candidate | 285 382 |
+candidate | 285 430 |
+candidate | 285 454 |
+candidate | 285 455 |
+candidate | 285 476 |
+candidate | 285 502 |
+candidate | 285 504 |
+candidate | 285 538 |
+candidate | 285 539 |
+candidate | 285 577 |
+candidate | 285 605 |
+candidate | 285 608 |
+candidate | 285 609 |
+candidate | 285 623 |
+candidate | 285 633 |
+candidate | 285 636 |
+candidate | 285 637 |
+candidate | 285 648 |
+candidate | 285 649 |
+candidate | 285 680 |
+candidate | 285 698 |
+candidate | 285 718 |
+candidate | 285 758 |
+candidate | 285 761 |
+candidate | 285 774 |
+candidate | 285 807 |
+candidate | 285 831 |
+candidate | 285 835 |
+candidate | 285 855 |
+candidate | 285 858 |
+candidate | 285 859 |
+candidate | 285 914 |
+candidate | 285 928 |
+candidate | 285 930 |
+candidate | 285 937 |
+candidate | 285 942 |
+candidate | 285 944 |
+candidate | 285 950 |
+candidate | 285 978 |
+candidate | 285 1006 |
+candidate | 285 1012 |
+candidate | 285 1024 |
+candidate | 285 1034 |
+candidate | 285 1072 |
+candidate | 285 1078 |
+candidate | 285 1100 |
+candidate | 285 1122 |
+candidate | 285 1128 |
+candidate | 285 1140 |
+candidate | 285 1150 |
+candidate | 293 321 |
+candidate | 293 328 |
+candidate | 293 329 |
+candidate | 293 337 |
+candidate | 293 340 |
+candidate | 293 341 |
+candidate | 293 352 |
+candidate | 293 355 |
+candidate | 293 356 |
+candidate | 293 394 |
+candidate | 293 395 |
+candidate | 293 476 |
+candidate | 293 493 |
+candidate | 293 502 |
+candidate | 293 504 |
+candidate | 293 505 |
+candidate | 293 577 |
+candidate | 293 605 |
+candidate | 293 608 |
+candidate | 293 609 |
+candidate | 293 622 |
+candidate | 293 623 |
+candidate | 293 633 |
+candidate | 293 636 |
+candidate | 293 637 |
+candidate | 293 648 |
+candidate | 293 649 |
+candidate | 293 662 |
+candidate | 293 680 |
+candidate | 293 698 |
+candidate | 293 718 |
+candidate | 293 720 |
+candidate | 293 723 |
+candidate | 293 761 |
+candidate | 293 791 |
+candidate | 293 807 |
+candidate | 293 831 |
+candidate | 293 855 |
+candidate | 293 1060 |
+candidate | 293 1072 |
+candidate | 293 1078 |
+candidate | 293 1090 |
+candidate | 293 1122 |
+candidate | 293 1128 |
+candidate | 293 1140 |
+candidate | 321 328 |
+candidate | 321 329 |
+candidate | 321 340 |
+candidate | 321 352 |
+candidate | 321 355 |
+candidate | 321 356 |
+candidate | 321 383 |
+candidate | 321 391 |
+candidate | 321 394 |
+candidate | 321 395 |
+candidate | 321 406 |
+candidate | 321 430 |
+candidate | 321 431 |
+candidate | 321 455 |
+candidate | 321 476 |
+candidate | 321 493 |
+candidate | 321 502 |
+candidate | 321 504 |
+candidate | 321 505 |
+candidate | 321 508 |
+candidate | 321 517 |
+candidate | 321 538 |
+candidate | 321 539 |
+candidate | 321 605 |
+candidate | 321 608 |
+candidate | 321 609 |
+candidate | 321 622 |
+candidate | 321 623 |
+candidate | 321 633 |
+candidate | 321 636 |
+candidate | 321 637 |
+candidate | 321 648 |
+candidate | 321 649 |
+candidate | 321 662 |
+candidate | 321 698 |
+candidate | 321 718 |
+candidate | 321 720 |
+candidate | 321 723 |
+candidate | 321 736 |
+candidate | 321 756 |
+candidate | 321 758 |
+candidate | 321 774 |
+candidate | 321 791 |
+candidate | 321 807 |
+candidate | 321 831 |
+candidate | 321 834 |
+candidate | 321 835 |
+candidate | 321 855 |
+candidate | 321 858 |
+candidate | 321 859 |
+candidate | 321 930 |
+candidate | 321 937 |
+candidate | 321 942 |
+candidate | 321 944 |
+candidate | 321 950 |
+candidate | 321 994 |
+candidate | 321 1006 |
+candidate | 321 1012 |
+candidate | 321 1024 |
+candidate | 321 1034 |
+candidate | 321 1060 |
+candidate | 321 1072 |
+candidate | 321 1078 |
+candidate | 321 1090 |
+candidate | 321 1122 |
+candidate | 321 1128 |
+candidate | 321 1140 |
+candidate | 321 1150 |
+candidate | 328 329 |
+candidate | 328 340 |
+candidate | 328 352 |
+candidate | 328 355 |
+candidate | 328 356 |
+candidate | 328 391 |
+candidate | 328 394 |
+candidate | 328 395 |
+candidate | 328 407 |
+candidate | 328 430 |
+candidate | 328 431 |
+candidate | 328 455 |
+candidate | 328 476 |
+candidate | 328 493 |
+candidate | 328 502 |
+candidate | 328 504 |
+candidate | 328 505 |
+candidate | 328 517 |
+candidate | 328 538 |
+candidate | 328 539 |
+candidate | 328 608 |
+candidate | 328 609 |
+candidate | 328 622 |
+candidate | 328 636 |
+candidate | 328 637 |
+candidate | 328 648 |
+candidate | 328 662 |
+candidate | 328 698 |
+candidate | 328 720 |
+candidate | 328 736 |
+candidate | 328 758 |
+candidate | 328 774 |
+candidate | 328 791 |
+candidate | 328 807 |
+candidate | 328 831 |
+candidate | 328 835 |
+candidate | 328 855 |
+candidate | 328 930 |
+candidate | 328 950 |
+candidate | 328 1006 |
+candidate | 328 1012 |
+candidate | 328 1024 |
+candidate | 328 1034 |
+candidate | 328 1060 |
+candidate | 328 1072 |
+candidate | 328 1078 |
+candidate | 328 1090 |
+candidate | 328 1122 |
+candidate | 328 1128 |
+candidate | 328 1140 |
+candidate | 328 1150 |
+candidate | 329 340 |
+candidate | 329 352 |
+candidate | 329 355 |
+candidate | 329 356 |
+candidate | 329 395 |
+candidate | 329 430 |
+candidate | 329 455 |
+candidate | 329 476 |
+candidate | 329 493 |
+candidate | 329 502 |
+candidate | 329 504 |
+candidate | 329 505 |
+candidate | 329 517 |
+candidate | 329 538 |
+candidate | 329 539 |
+candidate | 329 609 |
+candidate | 329 623 |
+candidate | 329 637 |
+candidate | 329 649 |
+candidate | 329 662 |
+candidate | 329 698 |
+candidate | 329 720 |
+candidate | 329 758 |
+candidate | 329 774 |
+candidate | 329 791 |
+candidate | 329 807 |
+candidate | 329 831 |
+candidate | 329 855 |
+candidate | 329 859 |
+candidate | 329 937 |
+candidate | 329 1006 |
+candidate | 329 1012 |
+candidate | 329 1024 |
+candidate | 329 1034 |
+candidate | 329 1060 |
+candidate | 329 1078 |
+candidate | 329 1090 |
+candidate | 329 1100 |
+candidate | 329 1122 |
+candidate | 329 1128 |
+candidate | 329 1140 |
+candidate | 329 1150 |
+candidate | 337 340 |
+candidate | 337 341 |
+candidate | 337 352 |
+candidate | 337 395 |
+candidate | 337 407 |
+candidate | 337 430 |
+candidate | 337 454 |
+candidate | 337 455 |
+candidate | 337 476 |
+candidate | 337 502 |
+candidate | 337 505 |
+candidate | 337 508 |
+candidate | 337 538 |
+candidate | 337 539 |
+candidate | 337 622 |
+candidate | 337 623 |
+candidate | 337 648 |
+candidate | 337 649 |
+candidate | 337 662 |
+candidate | 337 680 |
+candidate | 337 698 |
+candidate | 337 718 |
+candidate | 337 720 |
+candidate | 337 756 |
+candidate | 337 758 |
+candidate | 337 761 |
+candidate | 337 774 |
+candidate | 337 791 |
+candidate | 337 807 |
+candidate | 337 831 |
+candidate | 337 835 |
+candidate | 337 855 |
+candidate | 337 859 |
+candidate | 337 937 |
+candidate | 337 950 |
+candidate | 337 978 |
+candidate | 337 1006 |
+candidate | 337 1012 |
+candidate | 337 1024 |
+candidate | 337 1034 |
+candidate | 337 1072 |
+candidate | 337 1078 |
+candidate | 337 1100 |
+candidate | 337 1122 |
+candidate | 337 1128 |
+candidate | 337 1140 |
+candidate | 337 1150 |
+candidate | 341 352 |
+candidate | 341 407 |
+candidate | 341 454 |
+candidate | 341 455 |
+candidate | 341 476 |
+candidate | 341 502 |
+candidate | 341 508 |
+candidate | 341 761 |
+candidate | 341 774 |
+candidate | 341 807 |
+candidate | 341 831 |
+candidate | 341 835 |
+candidate | 341 937 |
+candidate | 341 978 |
+candidate | 341 1006 |
+candidate | 341 1012 |
+candidate | 341 1034 |
+candidate | 341 1122 |
+candidate | 341 1128 |
+candidate | 341 1150 |
+candidate | 352 355 |
+candidate | 352 356 |
+candidate | 352 394 |
+candidate | 352 395 |
+candidate | 352 476 |
+candidate | 352 502 |
+candidate | 352 791 |
+candidate | 352 807 |
+candidate | 352 831 |
+candidate | 352 1122 |
+candidate | 352 1128 |
+candidate | 355 356 |
+candidate | 355 395 |
+candidate | 355 455 |
+candidate | 355 476 |
+candidate | 355 493 |
+candidate | 355 505 |
+candidate | 355 508 |
+candidate | 355 539 |
+candidate | 355 622 |
+candidate | 355 623 |
+candidate | 355 648 |
+candidate | 355 649 |
+candidate | 355 698 |
+candidate | 355 718 |
+candidate | 355 723 |
+candidate | 355 756 |
+candidate | 355 774 |
+candidate | 355 791 |
+candidate | 355 807 |
+candidate | 355 831 |
+candidate | 355 855 |
+candidate | 355 937 |
+candidate | 355 994 |
+candidate | 355 1006 |
+candidate | 355 1012 |
+candidate | 355 1024 |
+candidate | 355 1034 |
+candidate | 355 1078 |
+candidate | 355 1090 |
+candidate | 355 1100 |
+candidate | 355 1122 |
+candidate | 355 1128 |
+candidate | 355 1140 |
+candidate | 355 1150 |
+candidate | 356 394 |
+candidate | 356 395 |
+candidate | 356 455 |
+candidate | 356 476 |
+candidate | 356 493 |
+candidate | 356 505 |
+candidate | 356 508 |
+candidate | 356 539 |
+candidate | 356 623 |
+candidate | 356 649 |
+candidate | 356 698 |
+candidate | 356 718 |
+candidate | 356 723 |
+candidate | 356 736 |
+candidate | 356 756 |
+candidate | 356 774 |
+candidate | 356 791 |
+candidate | 356 807 |
+candidate | 356 831 |
+candidate | 356 855 |
+candidate | 356 994 |
+candidate | 356 1006 |
+candidate | 356 1012 |
+candidate | 356 1024 |
+candidate | 356 1034 |
+candidate | 356 1072 |
+candidate | 356 1078 |
+candidate | 356 1090 |
+candidate | 356 1122 |
+candidate | 356 1128 |
+candidate | 356 1140 |
+candidate | 356 1150 |
+candidate | 394 395 |
+candidate | 394 455 |
+candidate | 394 476 |
+candidate | 394 502 |
+candidate | 394 508 |
+candidate | 394 698 |
+candidate | 394 723 |
+candidate | 394 791 |
+candidate | 394 807 |
+candidate | 394 855 |
+candidate | 394 994 |
+candidate | 394 1006 |
+candidate | 394 1012 |
+candidate | 394 1024 |
+candidate | 394 1122 |
+candidate | 394 1128 |
+candidate | 394 1140 |
+candidate | 395 455 |
+candidate | 395 476 |
+candidate | 395 502 |
+candidate | 395 508 |
+candidate | 395 539 |
+candidate | 395 698 |
+candidate | 395 718 |
+candidate | 395 720 |
+candidate | 395 723 |
+candidate | 395 736 |
+candidate | 395 756 |
+candidate | 395 758 |
+candidate | 395 774 |
+candidate | 395 807 |
+candidate | 395 855 |
+candidate | 395 994 |
+candidate | 395 1006 |
+candidate | 395 1012 |
+candidate | 395 1024 |
+candidate | 395 1034 |
+candidate | 395 1072 |
+candidate | 395 1078 |
+candidate | 395 1090 |
+candidate | 395 1100 |
+candidate | 395 1122 |
+candidate | 395 1128 |
+candidate | 395 1140 |
+candidate | 395 1150 |
+candidate | 476 502 |
+candidate | 476 517 |
+candidate | 476 718 |
+candidate | 476 720 |
+candidate | 476 791 |
+candidate | 476 807 |
+candidate | 476 831 |
+candidate | 476 855 |
+candidate | 476 1060 |
+candidate | 476 1072 |
+candidate | 476 1078 |
+candidate | 476 1090 |
+candidate | 476 1128 |
+candidate | 476 1140 |
+candidate | 502 508 |
+candidate | 502 517 |
+candidate | 502 723 |
+candidate | 502 791 |
+candidate | 502 807 |
+candidate | 502 831 |
+candidate | 502 855 |
+candidate | 502 994 |
+candidate | 502 1006 |
+candidate | 502 1012 |
+candidate | 502 1024 |
+candidate | 502 1034 |
+candidate | 502 1060 |
+candidate | 502 1072 |
+candidate | 502 1078 |
+candidate | 502 1090 |
+candidate | 502 1100 |
+candidate | 502 1122 |
+candidate | 502 1128 |
+candidate | 502 1140 |
+candidate | 502 1150 |
+candidate | 517 723 |
+candidate | 517 761 |
+candidate | 517 791 |
+candidate | 517 807 |
+candidate | 517 831 |
+candidate | 517 1060 |
+candidate | 517 1078 |
+candidate | 517 1090 |
+candidate | 517 1128 |
+candidate | 517 1140 |
+candidate | 761 831 |
+candidate | 761 994 |
+candidate | 761 1006 |
+candidate | 761 1012 |
+candidate | 761 1034 |
+candidate | 761 1122 |
+candidate | 761 1128 |
+candidate | 791 807 |
+candidate | 791 1006 |
+candidate | 791 1012 |
+candidate | 791 1024 |
+candidate | 791 1034 |
+candidate | 791 1122 |
+candidate | 791 1128 |
+candidate | 791 1150 |
+candidate | 807 831 |
+candidate | 807 1012 |
+candidate | 807 1024 |
+candidate | 807 1034 |
+candidate | 807 1122 |
+candidate | 807 1128 |
+candidate | 807 1150 |
+candidate | 831 1024 |
+candidate | 831 1034 |
+candidate | 831 1100 |
+candidate | 831 1122 |
+candidate | 831 1128 |
+candidate | 831 1140 |
+candidate | 831 1150 |
+candidate | 1122 1128 |
+candidate | 1 24 37 |
+candidate | 1 24 72 |
+candidate | 1 24 104 |
+candidate | 1 24 105 |
+candidate | 1 24 117 |
+candidate | 1 24 132 |
+candidate | 1 24 184 |
+candidate | 1 24 185 |
+candidate | 1 24 232 |
+candidate | 1 24 256 |
+candidate | 1 24 517 |
+candidate | 1 24 761 |
+candidate | 1 24 978 |
+candidate | 1 24 1060 |
+candidate | 1 25 37 |
+candidate | 1 25 105 |
+candidate | 1 25 133 |
+candidate | 1 25 172 |
+candidate | 1 25 185 |
+candidate | 1 25 209 |
+candidate | 1 25 256 |
+candidate | 1 25 517 |
+candidate | 1 25 761 |
+candidate | 1 25 978 |
+candidate | 1 25 1060 |
+candidate | 1 37 117 |
+candidate | 1 37 723 |
+candidate | 1 37 761 |
+candidate | 1 172 232 |
+candidate | 1 172 517 |
+candidate | 1 172 994 |
+candidate | 4 24 37 |
+candidate | 4 24 256 |
+candidate | 4 24 309 |
+candidate | 4 24 329 |
+candidate | 4 24 341 |
+candidate | 4 24 355 |
+candidate | 4 24 356 |
+candidate | 4 24 383 |
+candidate | 4 24 394 |
+candidate | 4 24 406 |
+candidate | 4 24 431 |
+candidate | 4 24 454 |
+candidate | 4 24 517 |
+candidate | 4 24 761 |
+candidate | 4 24 978 |
+candidate | 4 24 1060 |
+candidate | 4 37 284 |
+candidate | 4 37 285 |
+candidate | 4 37 328 |
+candidate | 4 37 341 |
+candidate | 4 37 356 |
+candidate | 4 37 723 |
+candidate | 4 37 761 |
+candidate | 4 128 517 |
+candidate | 4 128 723 |
+candidate | 4 128 761 |
+candidate | 4 128 1060 |
+candidate | 4 256 284 |
+candidate | 4 256 285 |
+candidate | 4 256 328 |
+candidate | 4 256 356 |
+candidate | 4 256 394 |
+candidate | 4 256 723 |
+candidate | 4 256 761 |
+candidate | 4 284 328 |
+candidate | 4 284 329 |
+candidate | 4 284 341 |
+candidate | 4 284 355 |
+candidate | 4 284 382 |
+candidate | 4 284 394 |
+candidate | 4 284 406 |
+candidate | 4 284 407 |
+candidate | 4 284 454 |
+candidate | 4 284 517 |
+candidate | 4 284 723 |
+candidate | 4 284 994 |
+candidate | 4 284 1060 |
+candidate | 4 285 328 |
+candidate | 4 285 329 |
+candidate | 4 285 341 |
+candidate | 4 285 356 |
+candidate | 4 285 383 |
+candidate | 4 285 394 |
+candidate | 4 285 406 |
+candidate | 4 285 407 |
+candidate | 4 285 431 |
+candidate | 4 285 517 |
+candidate | 4 285 723 |
+candidate | 4 285 994 |
+candidate | 4 285 1060 |
+candidate | 4 328 341 |
+candidate | 4 328 382 |
+candidate | 4 328 383 |
+candidate | 4 328 406 |
+candidate | 4 328 454 |
+candidate | 4 328 723 |
+candidate | 4 328 761 |
+candidate | 4 328 978 |
+candidate | 4 328 994 |
+candidate | 4 329 383 |
+candidate | 4 329 394 |
+candidate | 4 329 406 |
+candidate | 4 329 407 |
+candidate | 4 329 431 |
+candidate | 4 329 723 |
+candidate | 4 329 761 |
+candidate | 4 329 978 |
+candidate | 4 329 994 |
+candidate | 4 341 356 |
+candidate | 4 341 394 |
+candidate | 4 341 406 |
+candidate | 4 341 431 |
+candidate | 4 341 723 |
+candidate | 4 341 994 |
+candidate | 4 355 394 |
+candidate | 4 355 406 |
+candidate | 4 355 407 |
+candidate | 4 355 454 |
+candidate | 4 355 517 |
+candidate | 4 355 761 |
+candidate | 4 355 978 |
+candidate | 4 355 1060 |
+candidate | 4 356 407 |
+candidate | 4 356 454 |
+candidate | 4 356 517 |
+candidate | 4 356 761 |
+candidate | 4 356 978 |
+candidate | 4 356 1060 |
+candidate | 4 394 454 |
+candidate | 4 394 761 |
+candidate | 4 394 978 |
+candidate | 5 17 517 |
+candidate | 5 17 761 |
+candidate | 5 17 978 |
+candidate | 5 17 994 |
+candidate | 5 20 517 |
+candidate | 5 20 723 |
+candidate | 5 20 761 |
+candidate | 5 20 978 |
+candidate | 5 20 994 |
+candidate | 5 20 1060 |
+candidate | 5 24 117 |
+candidate | 5 24 232 |
+candidate | 5 24 309 |
+candidate | 5 24 341 |
+candidate | 5 24 394 |
+candidate | 5 24 431 |
+candidate | 5 24 454 |
+candidate | 5 24 502 |
+candidate | 5 24 517 |
+candidate | 5 24 761 |
+candidate | 5 24 978 |
+candidate | 5 24 1060 |
+candidate | 5 25 172 |
+candidate | 5 25 209 |
+candidate | 5 25 308 |
+candidate | 5 25 502 |
+candidate | 5 25 517 |
+candidate | 5 25 761 |
+candidate | 5 25 978 |
+candidate | 5 25 1060 |
+candidate | 5 117 209 |
+candidate | 5 117 341 |
+candidate | 5 117 517 |
+candidate | 5 117 636 |
+candidate | 5 117 649 |
+candidate | 5 117 761 |
+candidate | 5 117 978 |
+candidate | 5 117 1060 |
+candidate | 5 172 232 |
+candidate | 5 172 394 |
+candidate | 5 172 517 |
+candidate | 5 172 723 |
+candidate | 5 172 858 |
+candidate | 5 172 950 |
+candidate | 5 172 994 |
+candidate | 5 172 1060 |
+candidate | 5 284 341 |
+candidate | 5 284 394 |
+candidate | 5 284 454 |
+candidate | 5 284 508 |
+candidate | 5 284 517 |
+candidate | 5 284 723 |
+candidate | 5 284 994 |
+candidate | 5 284 1060 |
+candidate | 5 285 341 |
+candidate | 5 285 394 |
+candidate | 5 285 431 |
+candidate | 5 285 508 |
+candidate | 5 285 517 |
+candidate | 5 285 723 |
+candidate | 5 285 994 |
+candidate | 5 285 1060 |
+candidate | 5 341 394 |
+candidate | 5 341 431 |
+candidate | 5 341 517 |
+candidate | 5 341 637 |
+candidate | 5 341 648 |
+candidate | 5 341 723 |
+candidate | 5 341 994 |
+candidate | 5 341 1060 |
+candidate | 5 394 454 |
+candidate | 5 394 517 |
+candidate | 5 394 761 |
+candidate | 5 394 859 |
+candidate | 5 394 944 |
+candidate | 5 394 978 |
+candidate | 5 394 1060 |
+candidate | 5 502 636 |
+candidate | 5 502 637 |
+candidate | 5 502 761 |
+candidate | 5 502 859 |
+candidate | 5 502 950 |
+candidate | 5 502 978 |
+candidate | 5 517 636 |
+candidate | 5 517 637 |
+candidate | 5 517 648 |
+candidate | 5 517 649 |
+candidate | 5 636 761 |
+candidate | 5 636 950 |
+candidate | 5 636 978 |
+candidate | 5 636 1060 |
+candidate | 5 637 761 |
+candidate | 5 637 859 |
+candidate | 5 637 978 |
+candidate | 5 637 1060 |
+candidate | 5 648 723 |
+candidate | 5 648 994 |
+candidate | 5 648 1060 |
+candidate | 5 649 723 |
+candidate | 5 649 994 |
+candidate | 5 649 1060 |
+candidate | 6 24 277 |
+candidate | 6 24 309 |
+candidate | 6 24 337 |
+candidate | 6 24 341 |
+candidate | 6 24 391 |
+candidate | 6 24 394 |
+candidate | 6 24 431 |
+candidate | 6 24 454 |
+candidate | 6 24 493 |
+candidate | 6 24 568 |
+candidate | 6 24 798 |
+candidate | 6 284 337 |
+candidate | 6 284 341 |
+candidate | 6 284 394 |
+candidate | 6 284 454 |
+candidate | 6 284 493 |
+candidate | 6 284 568 |
+candidate | 6 284 798 |
+candidate | 6 285 341 |
+candidate | 6 285 391 |
+candidate | 6 285 394 |
+candidate | 6 285 431 |
+candidate | 6 285 493 |
+candidate | 6 285 568 |
+candidate | 6 285 798 |
+candidate | 6 337 394 |
+candidate | 6 337 431 |
+candidate | 6 341 394 |
+candidate | 6 341 431 |
+candidate | 6 341 493 |
+candidate | 6 341 568 |
+candidate | 6 341 798 |
+candidate | 6 394 454 |
+candidate | 6 394 493 |
+candidate | 6 394 568 |
+candidate | 6 394 798 |
+candidate | 9 132 517 |
+candidate | 9 132 1060 |
+candidate | 20 37 117 |
+candidate | 20 37 160 |
+candidate | 20 37 185 |
+candidate | 20 37 328 |
+candidate | 20 37 356 |
+candidate | 20 37 431 |
+candidate | 20 37 723 |
+candidate | 20 37 761 |
+candidate | 20 37 978 |
+candidate | 20 37 994 |
+candidate | 20 68 517 |
+candidate | 20 68 723 |
+candidate | 20 68 761 |
+candidate | 20 68 1060 |
+candidate | 20 160 256 |
+candidate | 20 160 394 |
+candidate | 20 160 431 |
+candidate | 20 160 493 |
+candidate | 20 160 662 |
+candidate | 20 160 723 |
+candidate | 20 160 756 |
+candidate | 20 160 761 |
+candidate | 20 160 922 |
+candidate | 20 160 978 |
+candidate | 20 160 994 |
+candidate | 20 161 232 |
+candidate | 20 161 756 |
+candidate | 20 161 761 |
+candidate | 20 161 799 |
+candidate | 20 161 978 |
+candidate | 20 232 256 |
+candidate | 20 232 493 |
+candidate | 20 232 517 |
+candidate | 20 232 608 |
+candidate | 20 232 623 |
+candidate | 20 232 761 |
+candidate | 20 232 978 |
+candidate | 20 232 1060 |
+candidate | 20 328 623 |
+candidate | 20 328 723 |
+candidate | 20 328 756 |
+candidate | 20 328 761 |
+candidate | 20 328 978 |
+candidate | 20 328 994 |
+candidate | 20 329 394 |
+candidate | 20 329 431 |
+candidate | 20 329 622 |
+candidate | 20 329 723 |
+candidate | 20 329 756 |
+candidate | 20 329 761 |
+candidate | 20 329 978 |
+candidate | 20 355 394 |
+candidate | 20 355 431 |
+candidate | 20 355 517 |
+candidate | 20 355 758 |
+candidate | 20 355 761 |
+candidate | 20 355 978 |
+candidate | 20 355 1060 |
+candidate | 20 356 517 |
+candidate | 20 356 758 |
+candidate | 20 356 761 |
+candidate | 20 356 978 |
+candidate | 20 356 1060 |
+candidate | 20 394 493 |
+candidate | 20 394 517 |
+candidate | 20 394 662 |
+candidate | 20 394 761 |
+candidate | 20 394 798 |
+candidate | 20 394 799 |
+candidate | 20 394 922 |
+candidate | 20 394 978 |
+candidate | 20 394 1060 |
+candidate | 20 431 517 |
+candidate | 20 431 662 |
+candidate | 20 431 761 |
+candidate | 20 431 798 |
+candidate | 20 431 910 |
+candidate | 20 431 922 |
+candidate | 20 431 978 |
+candidate | 20 431 1060 |
+candidate | 20 517 758 |
+candidate | 20 517 798 |
+candidate | 20 517 910 |
+candidate | 20 756 799 |
+candidate | 20 756 922 |
+candidate | 20 756 994 |
+candidate | 20 761 798 |
+candidate | 20 798 1060 |
+candidate | 20 910 978 |
+candidate | 20 910 1060 |
+candidate | 21 160 172 |
+candidate | 21 160 209 |
+candidate | 21 160 394 |
+candidate | 21 160 431 |
+candidate | 21 160 493 |
+candidate | 21 160 662 |
+candidate | 21 160 723 |
+candidate | 21 160 761 |
+candidate | 21 160 835 |
+candidate | 21 160 859 |
+candidate | 21 160 922 |
+candidate | 21 160 930 |
+candidate | 21 160 937 |
+candidate | 21 160 944 |
+candidate | 21 160 978 |
+candidate | 21 160 994 |
+candidate | 21 172 394 |
+candidate | 21 172 517 |
+candidate | 21 172 798 |
+candidate | 21 172 834 |
+candidate | 21 172 910 |
+candidate | 21 172 937 |
+candidate | 21 172 994 |
+candidate | 21 209 431 |
+candidate | 21 209 517 |
+candidate | 21 209 798 |
+candidate | 21 209 834 |
+candidate | 21 209 910 |
+candidate | 21 209 937 |
+candidate | 21 209 994 |
+candidate | 21 394 493 |
+candidate | 21 394 517 |
+candidate | 21 394 662 |
+candidate | 21 394 761 |
+candidate | 21 394 798 |
+candidate | 21 394 799 |
+candidate | 21 394 834 |
+candidate | 21 394 835 |
+candidate | 21 394 859 |
+candidate | 21 394 922 |
+candidate | 21 394 930 |
+candidate | 21 394 937 |
+candidate | 21 394 944 |
+candidate | 21 394 978 |
+candidate | 21 394 1060 |
+candidate | 21 431 517 |
+candidate | 21 431 662 |
+candidate | 21 431 761 |
+candidate | 21 431 798 |
+candidate | 21 431 834 |
+candidate | 21 431 835 |
+candidate | 21 431 859 |
+candidate | 21 431 910 |
+candidate | 21 431 922 |
+candidate | 21 431 930 |
+candidate | 21 431 937 |
+candidate | 21 431 944 |
+candidate | 21 431 978 |
+candidate | 21 431 1060 |
+candidate | 21 517 798 |
+candidate | 21 517 834 |
+candidate | 21 517 858 |
+candidate | 21 517 859 |
+candidate | 21 517 910 |
+candidate | 21 517 930 |
+candidate | 21 517 944 |
+candidate | 21 517 950 |
+candidate | 21 761 798 |
+candidate | 21 761 835 |
+candidate | 21 761 937 |
+candidate | 21 798 834 |
+candidate | 21 798 835 |
+candidate | 21 798 858 |
+candidate | 21 798 859 |
+candidate | 21 798 930 |
+candidate | 21 798 950 |
+candidate | 21 798 978 |
+candidate | 21 798 1060 |
+candidate | 21 834 858 |
+candidate | 21 834 859 |
+candidate | 21 834 910 |
+candidate | 21 834 944 |
+candidate | 21 834 994 |
+candidate | 21 834 1060 |
+candidate | 21 835 859 |
+candidate | 21 835 922 |
+candidate | 21 835 944 |
+candidate | 21 835 950 |
+candidate | 21 835 978 |
+candidate | 21 835 994 |
+candidate | 21 910 930 |
+candidate | 21 910 937 |
+candidate | 21 910 944 |
+candidate | 21 910 950 |
+candidate | 21 910 1060 |
+candidate | 21 930 944 |
+candidate | 21 930 950 |
+candidate | 21 930 994 |
+candidate | 21 930 1060 |
+candidate | 21 937 950 |
+candidate | 21 937 978 |
+candidate | 21 937 994 |
+candidate | 22 160 285 |
+candidate | 22 160 341 |
+candidate | 22 160 394 |
+candidate | 22 160 395 |
+candidate | 22 160 431 |
+candidate | 22 160 493 |
+candidate | 22 160 505 |
+candidate | 22 160 569 |
+candidate | 22 160 662 |
+candidate | 22 160 791 |
+candidate | 22 160 922 |
+candidate | 22 285 394 |
+candidate | 22 285 431 |
+candidate | 22 285 493 |
+candidate | 22 285 662 |
+candidate | 22 285 798 |
+candidate | 22 285 799 |
+candidate | 22 285 910 |
+candidate | 22 285 922 |
+candidate | 22 341 394 |
+candidate | 22 341 431 |
+candidate | 22 341 798 |
+candidate | 22 341 910 |
+candidate | 22 394 493 |
+candidate | 22 394 505 |
+candidate | 22 394 662 |
+candidate | 22 394 798 |
+candidate | 22 394 799 |
+candidate | 22 394 922 |
+candidate | 22 395 662 |
+candidate | 22 395 798 |
+candidate | 22 395 922 |
+candidate | 22 431 662 |
+candidate | 22 431 798 |
+candidate | 22 431 910 |
+candidate | 22 431 922 |
+candidate | 24 33 72 |
+candidate | 24 36 277 |
+candidate | 24 36 309 |
+candidate | 24 36 337 |
+candidate | 24 36 341 |
+candidate | 24 36 356 |
+candidate | 24 36 391 |
+candidate | 24 36 394 |
+candidate | 24 36 431 |
+candidate | 24 36 454 |
+candidate | 24 36 761 |
+candidate | 24 36 978 |
+candidate | 24 36 1072 |
+candidate | 24 37 113 |
+candidate | 24 37 277 |
+candidate | 24 37 337 |
+candidate | 24 37 341 |
+candidate | 24 37 352 |
+candidate | 24 37 356 |
+candidate | 24 37 391 |
+candidate | 24 37 431 |
+candidate | 24 37 680 |
+candidate | 24 37 736 |
+candidate | 24 37 1072 |
+candidate | 24 38 293 |
+candidate | 24 38 517 |
+candidate | 24 72 352 |
+candidate | 24 72 476 |
+candidate | 24 72 608 |
+candidate | 24 72 622 |
+candidate | 24 104 329 |
+candidate | 24 104 341 |
+candidate | 24 104 352 |
+candidate | 24 104 355 |
+candidate | 24 104 394 |
+candidate | 24 104 431 |
+candidate | 24 104 454 |
+candidate | 24 104 761 |
+candidate | 24 104 798 |
+candidate | 24 104 910 |
+candidate | 24 104 978 |
+candidate | 24 105 160 |
+candidate | 24 105 185 |
+candidate | 24 105 329 |
+candidate | 24 105 352 |
+candidate | 24 105 356 |
+candidate | 24 105 394 |
+candidate | 24 105 431 |
+candidate | 24 105 502 |
+candidate | 24 105 592 |
+candidate | 24 105 622 |
+candidate | 24 105 718 |
+candidate | 24 105 761 |
+candidate | 24 105 799 |
+candidate | 24 105 978 |
+candidate | 24 113 761 |
+candidate | 24 113 978 |
+candidate | 24 117 341 |
+candidate | 24 117 352 |
+candidate | 24 117 383 |
+candidate | 24 117 406 |
+candidate | 24 117 568 |
+candidate | 24 117 569 |
+candidate | 24 117 592 |
+candidate | 24 117 593 |
+candidate | 24 117 608 |
+candidate | 24 117 662 |
+candidate | 24 117 718 |
+candidate | 24 117 761 |
+candidate | 24 117 834 |
+candidate | 24 117 835 |
+candidate | 24 117 937 |
+candidate | 24 117 978 |
+candidate | 24 132 309 |
+candidate | 24 132 341 |
+candidate | 24 132 352 |
+candidate | 24 132 355 |
+candidate | 24 132 356 |
+candidate | 24 132 394 |
+candidate | 24 132 431 |
+candidate | 24 132 454 |
+candidate | 24 132 493 |
+candidate | 24 132 517 |
+candidate | 24 132 569 |
+candidate | 24 132 609 |
+candidate | 24 132 622 |
+candidate | 24 132 662 |
+candidate | 24 132 758 |
+candidate | 24 132 798 |
+candidate | 24 132 799 |
+candidate | 24 132 910 |
+candidate | 24 132 922 |
+candidate | 24 132 1060 |
+candidate | 24 184 341 |
+candidate | 24 184 352 |
+candidate | 24 184 394 |
+candidate | 24 184 406 |
+candidate | 24 184 431 |
+candidate | 24 184 454 |
+candidate | 24 184 517 |
+candidate | 24 184 568 |
+candidate | 24 184 569 |
+candidate | 24 184 761 |
+candidate | 24 185 341 |
+candidate | 24 185 352 |
+candidate | 24 185 383 |
+candidate | 24 185 406 |
+candidate | 24 185 454 |
+candidate | 24 185 502 |
+candidate | 24 185 517 |
+candidate | 24 185 568 |
+candidate | 24 185 758 |
+candidate | 24 185 761 |
+candidate | 24 185 798 |
+candidate | 24 185 834 |
+candidate | 24 185 978 |
+candidate | 24 185 1060 |
+candidate | 24 232 352 |
+candidate | 24 232 383 |
+candidate | 24 232 406 |
+candidate | 24 232 454 |
+candidate | 24 232 493 |
+candidate | 24 232 568 |
+candidate | 24 232 569 |
+candidate | 24 232 592 |
+candidate | 24 232 593 |
+candidate | 24 232 608 |
+candidate | 24 232 718 |
+candidate | 24 232 761 |
+candidate | 24 232 834 |
+candidate | 24 232 835 |
+candidate | 24 232 937 |
+candidate | 24 232 978 |
+candidate | 24 256 277 |
+candidate | 24 256 337 |
+candidate | 24 256 352 |
+candidate | 24 256 356 |
+candidate | 24 256 391 |
+candidate | 24 256 394 |
+candidate | 24 256 454 |
+candidate | 24 256 680 |
+candidate | 24 256 736 |
+candidate | 24 256 1072 |
+candidate | 24 257 277 |
+candidate | 24 257 309 |
+candidate | 24 257 341 |
+candidate | 24 257 356 |
+candidate | 24 257 394 |
+candidate | 24 257 431 |
+candidate | 24 257 454 |
+candidate | 24 257 680 |
+candidate | 24 257 736 |
+candidate | 24 257 761 |
+candidate | 24 257 978 |
+candidate | 24 257 1072 |
+candidate | 24 258 1060 |
+candidate | 24 258 1078 |
+candidate | 24 277 321 |
+candidate | 24 277 329 |
+candidate | 24 277 337 |
+candidate | 24 277 355 |
+candidate | 24 277 375 |
+candidate | 24 277 383 |
+candidate | 24 277 391 |
+candidate | 24 277 406 |
+candidate | 24 277 493 |
+candidate | 24 277 517 |
+candidate | 24 277 568 |
+candidate | 24 277 798 |
+candidate | 24 277 1060 |
+candidate | 24 293 517 |
+candidate | 24 309 329 |
+candidate | 24 309 337 |
+candidate | 24 309 341 |
+candidate | 24 309 355 |
+candidate | 24 309 375 |
+candidate | 24 309 431 |
+candidate | 24 309 454 |
+candidate | 24 309 517 |
+candidate | 24 309 568 |
+candidate | 24 309 569 |
+candidate | 24 309 592 |
+candidate | 24 309 680 |
+candidate | 24 309 798 |
+candidate | 24 309 799 |
+candidate | 24 309 922 |
+candidate | 24 309 1060 |
+candidate | 24 309 1100 |
+candidate | 24 321 337 |
+candidate | 24 321 341 |
+candidate | 24 321 454 |
+candidate | 24 321 680 |
+candidate | 24 321 761 |
+candidate | 24 321 978 |
+candidate | 24 321 1100 |
+candidate | 24 329 337 |
+candidate | 24 329 341 |
+candidate | 24 329 391 |
+candidate | 24 329 394 |
+candidate | 24 329 406 |
+candidate | 24 329 431 |
+candidate | 24 329 454 |
+candidate | 24 329 592 |
+candidate | 24 329 622 |
+candidate | 24 329 680 |
+candidate | 24 329 718 |
+candidate | 24 329 736 |
+candidate | 24 329 761 |
+candidate | 24 329 835 |
+candidate | 24 329 978 |
+candidate | 24 329 1072 |
+candidate | 24 337 355 |
+candidate | 24 337 356 |
+candidate | 24 337 383 |
+candidate | 24 337 394 |
+candidate | 24 337 406 |
+candidate | 24 337 431 |
+candidate | 24 337 493 |
+candidate | 24 337 517 |
+candidate | 24 337 568 |
+candidate | 24 337 736 |
+candidate | 24 337 798 |
+candidate | 24 337 1060 |
+candidate | 24 337 1090 |
+candidate | 24 341 355 |
+candidate | 24 341 356 |
+candidate | 24 341 383 |
+candidate | 24 341 391 |
+candidate | 24 341 394 |
+candidate | 24 341 406 |
+candidate | 24 341 493 |
+candidate | 24 341 517 |
+candidate | 24 341 568 |
+candidate | 24 341 569 |
+candidate | 24 341 593 |
+candidate | 24 341 608 |
+candidate | 24 341 609 |
+candidate | 24 341 622 |
+candidate | 24 341 662 |
+candidate | 24 341 736 |
+candidate | 24 341 758 |
+candidate | 24 341 798 |
+candidate | 24 341 799 |
+candidate | 24 341 910 |
+candidate | 24 341 922 |
+candidate | 24 341 1060 |
+candidate | 24 341 1090 |
+candidate | 24 352 517 |
+candidate | 24 352 761 |
+candidate | 24 352 978 |
+candidate | 24 352 1060 |
+candidate | 24 355 383 |
+candidate | 24 355 391 |
+candidate | 24 355 394 |
+candidate | 24 355 431 |
+candidate | 24 355 454 |
+candidate | 24 355 502 |
+candidate | 24 355 517 |
+candidate | 24 355 569 |
+candidate | 24 355 609 |
+candidate | 24 355 680 |
+candidate | 24 355 736 |
+candidate | 24 355 758 |
+candidate | 24 355 761 |
+candidate | 24 355 978 |
+candidate | 24 355 1060 |
+candidate | 24 355 1072 |
+candidate | 24 356 375 |
+candidate | 24 356 383 |
+candidate | 24 356 406 |
+candidate | 24 356 454 |
+candidate | 24 356 517 |
+candidate | 24 356 568 |
+candidate | 24 356 680 |
+candidate | 24 356 761 |
+candidate | 24 356 834 |
+candidate | 24 356 978 |
+candidate | 24 356 1060 |
+candidate | 24 356 1100 |
+candidate | 24 375 391 |
+candidate | 24 375 394 |
+candidate | 24 375 431 |
+candidate | 24 375 736 |
+candidate | 24 375 1090 |
+candidate | 24 383 391 |
+candidate | 24 383 394 |
+candidate | 24 383 431 |
+candidate | 24 383 454 |
+candidate | 24 383 622 |
+candidate | 24 383 680 |
+candidate | 24 383 736 |
+candidate | 24 383 761 |
+candidate | 24 383 799 |
+candidate | 24 383 978 |
+candidate | 24 383 1072 |
+candidate | 24 391 406 |
+candidate | 24 391 454 |
+candidate | 24 391 493 |
+candidate | 24 391 517 |
+candidate | 24 391 568 |
+candidate | 24 391 680 |
+candidate | 24 391 761 |
+candidate | 24 391 798 |
+candidate | 24 391 978 |
+candidate | 24 391 1060 |
+candidate | 24 391 1100 |
+candidate | 24 394 406 |
+candidate | 24 394 493 |
+candidate | 24 394 517 |
+candidate | 24 394 568 |
+candidate | 24 394 569 |
+candidate | 24 394 592 |
+candidate | 24 394 593 |
+candidate | 24 394 662 |
+candidate | 24 394 680 |
+candidate | 24 394 718 |
+candidate | 24 394 761 |
+candidate | 24 394 798 |
+candidate | 24 394 799 |
+candidate | 24 394 834 |
+candidate | 24 394 835 |
+candidate | 24 394 922 |
+candidate | 24 394 937 |
+candidate | 24 394 978 |
+candidate | 24 394 1060 |
+candidate | 24 394 1100 |
+candidate | 24 406 431 |
+candidate | 24 406 454 |
+candidate | 24 406 517 |
+candidate | 24 406 609 |
+candidate | 24 406 680 |
+candidate | 24 406 736 |
+candidate | 24 406 758 |
+candidate | 24 406 910 |
+candidate | 24 406 1060 |
+candidate | 24 406 1072 |
+candidate | 24 431 454 |
+candidate | 24 431 493 |
+candidate | 24 431 517 |
+candidate | 24 431 568 |
+candidate | 24 431 569 |
+candidate | 24 431 592 |
+candidate | 24 431 593 |
+candidate | 24 431 662 |
+candidate | 24 431 680 |
+candidate | 24 431 718 |
+candidate | 24 431 761 |
+candidate | 24 431 798 |
+candidate | 24 431 834 |
+candidate | 24 431 835 |
+candidate | 24 431 910 |
+candidate | 24 431 922 |
+candidate | 24 431 937 |
+candidate | 24 431 978 |
+candidate | 24 431 1060 |
+candidate | 24 431 1100 |
+candidate | 24 454 493 |
+candidate | 24 454 517 |
+candidate | 24 454 568 |
+candidate | 24 454 592 |
+candidate | 24 454 593 |
+candidate | 24 454 608 |
+candidate | 24 454 609 |
+candidate | 24 454 622 |
+candidate | 24 454 662 |
+candidate | 24 454 736 |
+candidate | 24 454 758 |
+candidate | 24 454 798 |
+candidate | 24 454 799 |
+candidate | 24 454 910 |
+candidate | 24 454 922 |
+candidate | 24 454 1060 |
+candidate | 24 454 1090 |
+candidate | 24 493 568 |
+candidate | 24 493 569 |
+candidate | 24 493 592 |
+candidate | 24 493 609 |
+candidate | 24 493 622 |
+candidate | 24 493 761 |
+candidate | 24 493 798 |
+candidate | 24 493 799 |
+candidate | 24 493 835 |
+candidate | 24 493 910 |
+candidate | 24 493 978 |
+candidate | 24 502 592 |
+candidate | 24 502 609 |
+candidate | 24 502 798 |
+candidate | 24 502 937 |
+candidate | 24 517 568 |
+candidate | 24 517 569 |
+candidate | 24 517 608 |
+candidate | 24 517 609 |
+candidate | 24 517 680 |
+candidate | 24 517 736 |
+candidate | 24 517 758 |
+candidate | 24 517 798 |
+candidate | 24 517 834 |
+candidate | 24 517 910 |
+candidate | 24 517 1072 |
+candidate | 24 568 608 |
+candidate | 24 568 609 |
+candidate | 24 568 622 |
+candidate | 24 568 758 |
+candidate | 24 568 799 |
+candidate | 24 568 910 |
+candidate | 24 568 922 |
+candidate | 24 568 1060 |
+candidate | 24 569 608 |
+candidate | 24 569 609 |
+candidate | 24 569 662 |
+candidate | 24 569 758 |
+candidate | 24 569 798 |
+candidate | 24 569 799 |
+candidate | 24 569 922 |
+candidate | 24 569 1060 |
+candidate | 24 592 608 |
+candidate | 24 592 622 |
+candidate | 24 592 662 |
+candidate | 24 592 718 |
+candidate | 24 592 761 |
+candidate | 24 592 798 |
+candidate | 24 592 910 |
+candidate | 24 592 922 |
+candidate | 24 592 978 |
+candidate | 24 593 609 |
+candidate | 24 593 622 |
+candidate | 24 593 662 |
+candidate | 24 593 680 |
+candidate | 24 593 736 |
+candidate | 24 593 761 |
+candidate | 24 593 798 |
+candidate | 24 593 799 |
+candidate | 24 593 910 |
+candidate | 24 593 978 |
+candidate | 24 593 1072 |
+candidate | 24 608 761 |
+candidate | 24 608 834 |
+candidate | 24 608 835 |
+candidate | 24 608 978 |
+candidate | 24 608 1060 |
+candidate | 24 609 662 |
+candidate | 24 609 758 |
+candidate | 24 609 761 |
+candidate | 24 609 834 |
+candidate | 24 609 937 |
+candidate | 24 609 978 |
+candidate | 24 609 1060 |
+candidate | 24 622 662 |
+candidate | 24 622 718 |
+candidate | 24 622 761 |
+candidate | 24 622 834 |
+candidate | 24 622 835 |
+candidate | 24 622 937 |
+candidate | 24 622 978 |
+candidate | 24 662 680 |
+candidate | 24 662 736 |
+candidate | 24 662 761 |
+candidate | 24 662 799 |
+candidate | 24 662 835 |
+candidate | 24 662 910 |
+candidate | 24 662 922 |
+candidate | 24 662 978 |
+candidate | 24 662 1072 |
+candidate | 24 680 922 |
+candidate | 24 680 1060 |
+candidate | 24 680 1072 |
+candidate | 24 680 1090 |
+candidate | 24 698 761 |
+candidate | 24 698 978 |
+candidate | 24 718 758 |
+candidate | 24 718 761 |
+candidate | 24 718 799 |
+candidate | 24 718 922 |
+candidate | 24 718 937 |
+candidate | 24 718 978 |
+candidate | 24 736 761 |
+candidate | 24 736 922 |
+candidate | 24 736 978 |
+candidate | 24 736 1060 |
+candidate | 24 736 1072 |
+candidate | 24 736 1100 |
+candidate | 24 758 798 |
+candidate | 24 758 834 |
+candidate | 24 758 1060 |
+candidate | 24 761 798 |
+candidate | 24 761 799 |
+candidate | 24 761 835 |
+candidate | 24 761 910 |
+candidate | 24 761 922 |
+candidate | 24 761 937 |
+candidate | 24 761 1090 |
+candidate | 24 761 1150 |
+candidate | 24 798 834 |
+candidate | 24 798 835 |
+candidate | 24 798 978 |
+candidate | 24 798 1060 |
+candidate | 24 799 834 |
+candidate | 24 799 835 |
+candidate | 24 799 937 |
+candidate | 24 799 978 |
+candidate | 24 834 910 |
+candidate | 24 834 1060 |
+candidate | 24 835 922 |
+candidate | 24 835 978 |
+candidate | 24 910 937 |
+candidate | 24 910 978 |
+candidate | 24 910 1060 |
+candidate | 24 922 937 |
+candidate | 24 922 978 |
+candidate | 24 922 1072 |
+candidate | 24 937 978 |
+candidate | 24 978 1090 |
+candidate | 24 978 1150 |
+candidate | 24 1060 1072 |
+candidate | 24 1060 1078 |
+candidate | 24 1072 1090 |
+candidate | 24 1072 1100 |
+candidate | 25 33 761 |
+candidate | 25 33 978 |
+candidate | 25 37 169 |
+candidate | 25 37 352 |
+candidate | 25 37 382 |
+candidate | 25 37 761 |
+candidate | 25 37 978 |
+candidate | 25 105 161 |
+candidate | 25 105 352 |
+candidate | 25 105 761 |
+candidate | 25 105 978 |
+candidate | 25 133 161 |
+candidate | 25 133 352 |
+candidate | 25 133 355 |
+candidate | 25 133 517 |
+candidate | 25 133 608 |
+candidate | 25 133 758 |
+candidate | 25 133 798 |
+candidate | 25 133 1060 |
+candidate | 25 172 352 |
+candidate | 25 172 355 |
+candidate | 25 172 493 |
+candidate | 25 172 608 |
+candidate | 25 172 609 |
+candidate | 25 172 623 |
+candidate | 25 172 758 |
+candidate | 25 172 798 |
+candidate | 25 172 937 |
+candidate | 25 185 352 |
+candidate | 25 185 517 |
+candidate | 25 185 761 |
+candidate | 25 209 352 |
+candidate | 25 209 355 |
+candidate | 25 209 608 |
+candidate | 25 209 609 |
+candidate | 25 209 623 |
+candidate | 25 209 662 |
+candidate | 25 209 758 |
+candidate | 25 209 798 |
+candidate | 25 209 937 |
+candidate | 25 256 352 |
+candidate | 25 256 382 |
+candidate | 25 256 761 |
+candidate | 25 256 978 |
+candidate | 25 308 517 |
+candidate | 25 308 1060 |
+candidate | 25 352 517 |
+candidate | 25 352 761 |
+candidate | 25 352 978 |
+candidate | 25 352 1060 |
+candidate | 25 355 517 |
+candidate | 25 355 761 |
+candidate | 25 355 930 |
+candidate | 25 355 978 |
+candidate | 25 355 1060 |
+candidate | 25 382 623 |
+candidate | 25 382 761 |
+candidate | 25 382 978 |
+candidate | 25 476 761 |
+candidate | 25 476 978 |
+candidate | 25 493 592 |
+candidate | 25 493 609 |
+candidate | 25 493 761 |
+candidate | 25 493 798 |
+candidate | 25 493 835 |
+candidate | 25 493 930 |
+candidate | 25 493 978 |
+candidate | 25 502 608 |
+candidate | 25 502 835 |
+candidate | 25 517 608 |
+candidate | 25 517 609 |
+candidate | 25 517 758 |
+candidate | 25 517 798 |
+candidate | 25 592 608 |
+candidate | 25 592 623 |
+candidate | 25 592 662 |
+candidate | 25 592 761 |
+candidate | 25 592 798 |
+candidate | 25 592 978 |
+candidate | 25 608 758 |
+candidate | 25 608 835 |
+candidate | 25 608 930 |
+candidate | 25 608 1060 |
+candidate | 25 609 662 |
+candidate | 25 609 761 |
+candidate | 25 609 930 |
+candidate | 25 609 937 |
+candidate | 25 609 978 |
+candidate | 25 609 1060 |
+candidate | 25 623 718 |
+candidate | 25 623 835 |
+candidate | 25 623 930 |
+candidate | 25 623 937 |
+candidate | 25 662 761 |
+candidate | 25 662 835 |
+candidate | 25 662 930 |
+candidate | 25 662 978 |
+candidate | 25 718 758 |
+candidate | 25 718 761 |
+candidate | 25 718 835 |
+candidate | 25 718 978 |
+candidate | 25 758 930 |
+candidate | 25 758 1060 |
+candidate | 25 761 798 |
+candidate | 25 761 835 |
+candidate | 25 761 937 |
+candidate | 25 798 835 |
+candidate | 25 798 930 |
+candidate | 25 798 978 |
+candidate | 25 798 1060 |
+candidate | 25 835 978 |
+candidate | 25 937 978 |
+candidate | 33 113 172 |
+candidate | 33 113 209 |
+candidate | 33 117 209 |
+candidate | 33 172 232 |
+candidate | 36 256 277 |
+candidate | 36 256 284 |
+candidate | 36 256 285 |
+candidate | 36 256 328 |
+candidate | 36 256 337 |
+candidate | 36 256 356 |
+candidate | 36 256 394 |
+candidate | 36 256 723 |
+candidate | 36 256 761 |
+candidate | 36 256 1072 |
+candidate | 36 277 337 |
+candidate | 36 284 394 |
+candidate | 36 284 723 |
+candidate | 36 284 994 |
+candidate | 36 285 341 |
+candidate | 36 285 723 |
+candidate | 36 285 994 |
+candidate | 36 328 723 |
+candidate | 36 328 994 |
+candidate | 36 337 394 |
+candidate | 36 337 431 |
+candidate | 36 341 394 |
+candidate | 36 341 431 |
+candidate | 36 394 454 |
+candidate | 37 117 341 |
+candidate | 37 117 352 |
+candidate | 37 117 382 |
+candidate | 37 117 407 |
+candidate | 37 117 774 |
+candidate | 37 277 337 |
+candidate | 37 285 341 |
+candidate | 37 285 723 |
+candidate | 37 285 994 |
+candidate | 37 328 508 |
+candidate | 37 328 649 |
+candidate | 37 328 723 |
+candidate | 37 328 858 |
+candidate | 37 328 859 |
+candidate | 37 328 944 |
+candidate | 37 328 994 |
+candidate | 37 337 391 |
+candidate | 37 337 431 |
+candidate | 37 337 736 |
+candidate | 37 341 637 |
+candidate | 37 341 648 |
+candidate | 37 341 736 |
+candidate | 37 352 723 |
+candidate | 37 352 761 |
+candidate | 37 356 502 |
+candidate | 37 356 636 |
+candidate | 37 356 859 |
+candidate | 37 356 944 |
+candidate | 37 356 950 |
+candidate | 37 502 761 |
+candidate | 37 502 978 |
+candidate | 37 636 761 |
+candidate | 37 636 978 |
+candidate | 37 637 761 |
+candidate | 37 637 978 |
+candidate | 37 648 723 |
+candidate | 37 648 994 |
+candidate | 37 649 723 |
+candidate | 37 649 994 |
+candidate | 37 680 736 |
+candidate | 37 680 1072 |
+candidate | 37 698 774 |
+candidate | 172 232 352 |
+candidate | 172 232 476 |
+candidate | 172 232 493 |
+candidate | 172 232 608 |
+candidate | 172 232 623 |
+candidate | 172 328 723 |
+candidate | 172 328 858 |
+candidate | 172 328 937 |
+candidate | 172 328 994 |
+candidate | 172 329 394 |
+candidate | 172 329 723 |
+candidate | 172 329 858 |
+candidate | 172 329 950 |
+candidate | 172 329 994 |
+candidate | 172 352 517 |
+candidate | 172 352 994 |
+candidate | 172 355 394 |
+candidate | 172 355 517 |
+candidate | 172 355 858 |
+candidate | 172 355 950 |
+candidate | 172 355 1060 |
+candidate | 172 356 517 |
+candidate | 172 356 834 |
+candidate | 172 356 950 |
+candidate | 172 356 1060 |
+candidate | 172 394 505 |
+candidate | 172 394 538 |
+candidate | 172 394 799 |
+candidate | 172 395 505 |
+candidate | 172 395 538 |
+candidate | 172 395 791 |
+candidate | 172 430 538 |
+candidate | 172 430 906 |
+candidate | 172 476 698 |
+candidate | 172 517 758 |
+candidate | 172 517 798 |
+candidate | 172 517 834 |
+candidate | 172 517 910 |
+candidate | 172 756 858 |
+candidate | 172 756 937 |
+candidate | 172 756 994 |
+candidate | 172 834 1060 |
+candidate | 172 910 1060 |
+candidate | 173 394 493 |
+candidate | 173 394 505 |
+candidate | 173 394 662 |
+candidate | 173 394 799 |
+candidate | 173 395 662 |
+candidate | 173 395 791 |
+candidate | 173 431 662 |
+candidate | 173 431 910 |
+candidate | 173 517 798 |
+candidate | 173 517 834 |
+candidate | 173 517 910 |
+candidate | 173 798 1060 |
+candidate | 173 834 1060 |
+candidate | 173 910 1060 |
+candidate | 277 321 337 |
+candidate | 277 329 337 |
+candidate | 277 329 391 |
+candidate | 277 329 406 |
+candidate | 277 337 355 |
+candidate | 277 337 406 |
+candidate | 277 337 517 |
+candidate | 277 337 1060 |
+candidate | 277 355 517 |
+candidate | 277 355 1060 |
+candidate | 277 517 568 |
+candidate | 277 568 1060 |
+candidate | 284 328 382 |
+candidate | 284 328 406 |
+candidate | 284 328 593 |
+candidate | 284 328 723 |
+candidate | 284 328 994 |
+candidate | 284 329 382 |
+candidate | 284 329 394 |
+candidate | 284 329 406 |
+candidate | 284 329 407 |
+candidate | 284 329 508 |
+candidate | 284 329 592 |
+candidate | 284 329 723 |
+candidate | 284 329 756 |
+candidate | 284 329 994 |
+candidate | 284 337 394 |
+candidate | 284 337 493 |
+candidate | 284 337 568 |
+candidate | 284 337 723 |
+candidate | 284 337 798 |
+candidate | 284 337 994 |
+candidate | 284 340 493 |
+candidate | 284 340 517 |
+candidate | 284 340 593 |
+candidate | 284 340 623 |
+candidate | 284 340 662 |
+candidate | 284 340 723 |
+candidate | 284 340 994 |
+candidate | 284 340 1060 |
+candidate | 284 341 394 |
+candidate | 284 341 493 |
+candidate | 284 341 504 |
+candidate | 284 341 569 |
+candidate | 284 341 593 |
+candidate | 284 341 623 |
+candidate | 284 341 662 |
+candidate | 284 341 723 |
+candidate | 284 341 756 |
+candidate | 284 341 798 |
+candidate | 284 341 799 |
+candidate | 284 341 910 |
+candidate | 284 341 922 |
+candidate | 284 341 994 |
+candidate | 284 355 382 |
+candidate | 284 355 394 |
+candidate | 284 355 406 |
+candidate | 284 355 407 |
+candidate | 284 355 517 |
+candidate | 284 355 569 |
+candidate | 284 355 720 |
+candidate | 284 355 930 |
+candidate | 284 355 1060 |
+candidate | 284 375 394 |
+candidate | 284 375 723 |
+candidate | 284 375 994 |
+candidate | 284 382 394 |
+candidate | 284 382 623 |
+candidate | 284 382 723 |
+candidate | 284 382 756 |
+candidate | 284 382 922 |
+candidate | 284 382 994 |
+candidate | 284 394 406 |
+candidate | 284 394 407 |
+candidate | 284 394 454 |
+candidate | 284 394 493 |
+candidate | 284 394 517 |
+candidate | 284 394 568 |
+candidate | 284 394 569 |
+candidate | 284 394 592 |
+candidate | 284 394 593 |
+candidate | 284 394 662 |
+candidate | 284 394 680 |
+candidate | 284 394 720 |
+candidate | 284 394 798 |
+candidate | 284 394 922 |
+candidate | 284 394 930 |
+candidate | 284 394 1060 |
+candidate | 284 394 1100 |
+candidate | 284 406 517 |
+candidate | 284 406 723 |
+candidate | 284 406 910 |
+candidate | 284 406 994 |
+candidate | 284 406 1060 |
+candidate | 284 407 508 |
+candidate | 284 407 517 |
+candidate | 284 407 720 |
+candidate | 284 407 723 |
+candidate | 284 407 798 |
+candidate | 284 407 994 |
+candidate | 284 407 1060 |
+candidate | 284 454 493 |
+candidate | 284 454 504 |
+candidate | 284 454 568 |
+candidate | 284 454 593 |
+candidate | 284 454 623 |
+candidate | 284 454 662 |
+candidate | 284 454 723 |
+candidate | 284 454 756 |
+candidate | 284 454 798 |
+candidate | 284 454 799 |
+candidate | 284 454 910 |
+candidate | 284 454 922 |
+candidate | 284 454 994 |
+candidate | 284 493 569 |
+candidate | 284 493 723 |
+candidate | 284 493 910 |
+candidate | 284 493 930 |
+candidate | 284 493 994 |
+candidate | 284 504 569 |
+candidate | 284 504 723 |
+candidate | 284 504 994 |
+candidate | 284 508 569 |
+candidate | 284 508 922 |
+candidate | 284 517 568 |
+candidate | 284 517 569 |
+candidate | 284 517 720 |
+candidate | 284 517 798 |
+candidate | 284 517 910 |
+candidate | 284 517 930 |
+candidate | 284 568 798 |
+candidate | 284 568 910 |
+candidate | 284 568 994 |
+candidate | 284 569 623 |
+candidate | 284 569 662 |
+candidate | 284 569 720 |
+candidate | 284 569 723 |
+candidate | 284 569 798 |
+candidate | 284 569 799 |
+candidate | 284 569 910 |
+candidate | 284 569 922 |
+candidate | 284 569 994 |
+candidate | 284 569 1060 |
+candidate | 284 592 756 |
+candidate | 284 592 798 |
+candidate | 284 592 910 |
+candidate | 284 592 994 |
+candidate | 284 593 623 |
+candidate | 284 593 662 |
+candidate | 284 593 680 |
+candidate | 284 593 723 |
+candidate | 284 593 756 |
+candidate | 284 593 910 |
+candidate | 284 593 922 |
+candidate | 284 593 994 |
+candidate | 284 623 723 |
+candidate | 284 623 930 |
+candidate | 284 623 994 |
+candidate | 284 662 680 |
+candidate | 284 662 723 |
+candidate | 284 662 910 |
+candidate | 284 662 922 |
+candidate | 284 662 930 |
+candidate | 284 662 994 |
+candidate | 284 680 723 |
+candidate | 284 680 922 |
+candidate | 284 680 994 |
+candidate | 284 720 756 |
+candidate | 284 720 910 |
+candidate | 284 720 1060 |
+candidate | 284 723 756 |
+candidate | 284 723 799 |
+candidate | 284 723 922 |
+candidate | 284 723 930 |
+candidate | 284 723 1100 |
+candidate | 284 756 922 |
+candidate | 284 756 994 |
+candidate | 284 799 994 |
+candidate | 284 910 930 |
+candidate | 284 910 1060 |
+candidate | 284 922 930 |
+candidate | 284 922 994 |
+candidate | 284 930 994 |
+candidate | 284 930 1060 |
+candidate | 284 994 1100 |
+candidate | 285 321 341 |
+candidate | 285 328 341 |
+candidate | 285 328 383 |
+candidate | 285 328 406 |
+candidate | 285 328 508 |
+candidate | 285 328 593 |
+candidate | 285 328 723 |
+candidate | 285 328 756 |
+candidate | 285 328 994 |
+candidate | 285 329 341 |
+candidate | 285 329 383 |
+candidate | 285 329 406 |
+candidate | 285 329 407 |
+candidate | 285 329 723 |
+candidate | 285 329 994 |
+candidate | 285 341 356 |
+candidate | 285 341 383 |
+candidate | 285 341 391 |
+candidate | 285 341 394 |
+candidate | 285 341 406 |
+candidate | 285 341 431 |
+candidate | 285 341 493 |
+candidate | 285 341 517 |
+candidate | 285 341 593 |
+candidate | 285 341 622 |
+candidate | 285 341 662 |
+candidate | 285 341 723 |
+candidate | 285 341 736 |
+candidate | 285 341 756 |
+candidate | 285 341 910 |
+candidate | 285 341 922 |
+candidate | 285 341 994 |
+candidate | 285 341 1060 |
+candidate | 285 341 1090 |
+candidate | 285 356 383 |
+candidate | 285 356 406 |
+candidate | 285 356 407 |
+candidate | 285 356 517 |
+candidate | 285 356 720 |
+candidate | 285 356 834 |
+candidate | 285 356 1060 |
+candidate | 285 383 622 |
+candidate | 285 383 723 |
+candidate | 285 383 756 |
+candidate | 285 383 994 |
+candidate | 285 391 493 |
+candidate | 285 394 493 |
+candidate | 285 394 505 |
+candidate | 285 394 569 |
+candidate | 285 394 593 |
+candidate | 285 394 662 |
+candidate | 285 394 720 |
+candidate | 285 394 834 |
+candidate | 285 395 493 |
+candidate | 285 395 517 |
+candidate | 285 395 662 |
+candidate | 285 395 834 |
+candidate | 285 395 922 |
+candidate | 285 395 1060 |
+candidate | 285 406 508 |
+candidate | 285 406 517 |
+candidate | 285 406 720 |
+candidate | 285 406 723 |
+candidate | 285 406 910 |
+candidate | 285 406 994 |
+candidate | 285 406 1060 |
+candidate | 285 407 517 |
+candidate | 285 407 723 |
+candidate | 285 407 994 |
+candidate | 285 407 1060 |
+candidate | 285 431 493 |
+candidate | 285 431 505 |
+candidate | 285 431 569 |
+candidate | 285 431 593 |
+candidate | 285 431 662 |
+candidate | 285 431 720 |
+candidate | 285 431 834 |
+candidate | 285 431 922 |
+candidate | 285 493 622 |
+candidate | 285 493 723 |
+candidate | 285 493 994 |
+candidate | 285 505 723 |
+candidate | 285 505 910 |
+candidate | 285 505 994 |
+candidate | 285 517 569 |
+candidate | 285 517 720 |
+candidate | 285 517 834 |
+candidate | 285 569 910 |
+candidate | 285 569 994 |
+candidate | 285 593 756 |
+candidate | 285 593 910 |
+candidate | 285 593 994 |
+candidate | 285 622 662 |
+candidate | 285 622 723 |
+candidate | 285 622 994 |
+candidate | 285 662 723 |
+candidate | 285 662 736 |
+candidate | 285 662 994 |
+candidate | 285 720 756 |
+candidate | 285 720 1060 |
+candidate | 285 723 756 |
+candidate | 285 723 834 |
+candidate | 285 723 922 |
+candidate | 285 756 994 |
+candidate | 285 834 994 |
+candidate | 285 834 1060 |
+candidate | 285 922 994 |
+candidate | 321 382 761 |
+candidate | 321 382 978 |
+candidate | 328 337 723 |
+candidate | 328 382 723 |
+candidate | 328 382 761 |
+candidate | 328 383 649 |
+candidate | 328 383 718 |
+candidate | 328 383 723 |
+candidate | 328 383 756 |
+candidate | 328 383 761 |
+candidate | 328 383 859 |
+candidate | 328 383 978 |
+candidate | 328 383 994 |
+candidate | 328 406 508 |
+candidate | 328 406 649 |
+candidate | 328 406 723 |
+candidate | 328 406 944 |
+candidate | 328 406 994 |
+candidate | 328 508 718 |
+candidate | 328 508 723 |
+candidate | 328 508 944 |
+candidate | 328 508 994 |
+candidate | 328 623 761 |
+candidate | 328 623 978 |
+candidate | 328 649 723 |
+candidate | 328 649 994 |
+candidate | 328 718 761 |
+candidate | 328 718 859 |
+candidate | 328 718 978 |
+candidate | 328 723 858 |
+candidate | 328 723 937 |
+candidate | 328 723 944 |
+candidate | 328 723 1100 |
+candidate | 328 756 944 |
+candidate | 328 761 859 |
+candidate | 328 761 937 |
+candidate | 328 858 994 |
+candidate | 328 859 937 |
+candidate | 328 859 978 |
+candidate | 328 937 944 |
+candidate | 328 937 978 |
+candidate | 328 937 994 |
+candidate | 328 944 994 |
+candidate | 328 994 1100 |
+candidate | 329 337 394 |
+candidate | 329 337 406 |
+candidate | 329 337 431 |
+candidate | 329 337 723 |
+candidate | 329 337 736 |
+candidate | 329 337 994 |
+candidate | 329 341 391 |
+candidate | 329 341 394 |
+candidate | 329 341 406 |
+candidate | 329 341 648 |
+candidate | 329 341 723 |
+candidate | 329 383 723 |
+candidate | 329 383 761 |
+candidate | 329 391 406 |
+candidate | 329 391 454 |
+candidate | 329 391 680 |
+candidate | 329 394 406 |
+candidate | 329 394 718 |
+candidate | 329 394 835 |
+candidate | 329 394 944 |
+candidate | 329 406 431 |
+candidate | 329 406 454 |
+candidate | 329 406 508 |
+candidate | 329 406 648 |
+candidate | 329 406 680 |
+candidate | 329 406 723 |
+candidate | 329 406 736 |
+candidate | 329 406 944 |
+candidate | 329 406 994 |
+candidate | 329 406 1072 |
+candidate | 329 407 508 |
+candidate | 329 407 648 |
+candidate | 329 407 723 |
+candidate | 329 407 994 |
+candidate | 329 431 454 |
+candidate | 329 431 718 |
+candidate | 329 431 835 |
+candidate | 329 431 944 |
+candidate | 329 454 723 |
+candidate | 329 454 736 |
+candidate | 329 454 994 |
+candidate | 329 508 718 |
+candidate | 329 508 723 |
+candidate | 329 508 994 |
+candidate | 329 622 761 |
+candidate | 329 622 978 |
+candidate | 329 648 723 |
+candidate | 329 648 994 |
+candidate | 329 680 723 |
+candidate | 329 680 994 |
+candidate | 329 680 1072 |
+candidate | 329 718 761 |
+candidate | 329 718 950 |
+candidate | 329 718 978 |
+candidate | 329 723 835 |
+candidate | 329 723 944 |
+candidate | 329 736 1072 |
+candidate | 329 761 835 |
+candidate | 329 835 950 |
+candidate | 329 835 978 |
+candidate | 329 835 994 |
+candidate | 329 944 994 |
+candidate | 337 355 736 |
+candidate | 337 356 517 |
+candidate | 337 356 1060 |
+candidate | 337 394 493 |
+candidate | 337 406 517 |
+candidate | 337 406 736 |
+candidate | 337 406 1060 |
+candidate | 337 431 493 |
+candidate | 337 493 723 |
+candidate | 337 493 994 |
+candidate | 337 517 736 |
+candidate | 337 736 1060 |
+candidate | 341 355 394 |
+candidate | 341 356 1060 |
+candidate | 341 394 406 |
+candidate | 341 394 493 |
+candidate | 341 394 505 |
+candidate | 341 394 517 |
+candidate | 341 394 662 |
+candidate | 341 394 1060 |
+candidate | 341 395 517 |
+candidate | 341 395 662 |
+candidate | 341 395 1060 |
+candidate | 341 406 517 |
+candidate | 341 406 648 |
+candidate | 341 406 758 |
+candidate | 341 406 1060 |
+candidate | 341 431 662 |
+candidate | 341 517 758 |
+candidate | 341 756 994 |
+candidate | 355 394 517 |
+candidate | 355 394 680 |
+candidate | 355 394 720 |
+candidate | 355 394 859 |
+candidate | 355 394 1060 |
+candidate | 355 406 517 |
+candidate | 355 406 1060 |
+candidate | 355 407 517 |
+candidate | 355 407 720 |
+candidate | 355 407 758 |
+candidate | 355 407 1060 |
+candidate | 355 502 720 |
+candidate | 355 502 761 |
+candidate | 355 502 950 |
+candidate | 355 502 978 |
+candidate | 355 517 720 |
+candidate | 355 517 736 |
+candidate | 355 517 859 |
+candidate | 355 517 950 |
+candidate | 355 517 1072 |
+candidate | 355 680 1072 |
+candidate | 355 720 1060 |
+candidate | 355 736 1060 |
+candidate | 355 736 1072 |
+candidate | 355 758 950 |
+candidate | 355 761 859 |
+candidate | 355 761 950 |
+candidate | 355 950 978 |
+candidate | 355 950 1060 |
+candidate | 355 1060 1072 |
+candidate | 356 407 517 |
+candidate | 356 407 1060 |
+candidate | 356 454 517 |
+candidate | 356 454 1060 |
+candidate | 356 502 720 |
+candidate | 356 502 761 |
+candidate | 356 502 978 |
+candidate | 356 517 680 |
+candidate | 356 517 720 |
+candidate | 356 517 950 |
+candidate | 356 680 1060 |
+candidate | 356 720 1060 |
+candidate | 356 761 950 |
+candidate | 394 454 493 |
+candidate | 394 517 720 |
+candidate | 394 718 761 |
+candidate | 395 761 791 |
+candidate | 395 791 831 |
+candidate | 395 791 978 |
+candidate | 502 718 756 |
+candidate | 502 718 761 |
+candidate | 502 718 978 |
+candidate | 502 720 756 |
+candidate | 24 33 104 160 |
+candidate | 24 33 104 232 |
+candidate | 24 37 72 104 |
+candidate | 24 37 104 160 |
+candidate | 24 37 104 698 |
+candidate | 24 72 104 256 |
+candidate | 24 104 160 256 |
+candidate | 24 104 160 476 |
+candidate | 24 104 232 476 |
+candidate | 25 33 172 185 |
+candidate | 25 37 185 774 |
+candidate | 25 172 185 476 |
+candidate | 36 284 328 341 |
+candidate | 36 284 328 454 |
+candidate | 36 285 394 407 |
+candidate | 36 285 407 431 |
+candidate | 37 284 328 337 |
+candidate | 37 284 328 680 |
+candidate | 37 285 391 407 |
+candidate | 37 285 407 736 |
+candidate | 172 395 798 834 |
+candidate | 172 395 922 937 |
+candidate | 172 430 798 834 |
+candidate | 172 430 922 937 |
+candidate | 173 394 798 834 |
+candidate | 173 394 922 937 |
+candidate | 173 431 798 834 |
+candidate | 173 431 922 937 |
+candidate | 328 341 623 723 |
+candidate | 329 341 383 736 |
+candidate | 329 341 622 994 |
+candidate | 329 454 622 648 |
+candidate | 337 355 394 406 |
+candidate | 337 355 406 431 |
+candidate | 341 355 406 736 |

@@ -1,0 +1,6 @@
+none | 25 770 | - | T=100 conic plans 146, witnesses 0
+witness | 49 999 | 13248 13271 318504 318504 | T=100 conic plans 144, witnesses 389
+none | 27 770 | - | T=100 conic plans 146, witnesses 0
+witness | 51 744 | 332929 7990272 13848 332352 | T=100 conic plans 141, witnesses 32
+none | 51 811 | - | T=100 conic plans 256, witnesses 0
+none | 51 901 | - | T=100 conic plans 256, witnesses 0

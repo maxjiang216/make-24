@@ -1,0 +1,80 @@
+proved | 24 541 | slot a | depth 2 0.08s | sign of c - d { ; t0<=30 { ; } ; }
+proved | 24 541 | slot c | depth 2 0.08s | sign of c - d { ; t0<=30 { ; } ; }
+proved | 24 541 | slot b | depth 2 0.09s | sign of c - d { ; t0<=30 { ; } ; }
+proved | 24 541 | slot d | depth 2 0.09s | sign of c - d { ; t0<=30 { ; } ; }
+proved | 25 506 | slot a | depth 2 0.10s | sign of c - d { ; t0<=30 { ; } ; }
+proved | 25 506 | slot b | depth 2 0.10s | sign of c - d { ; t0<=30 { ; } ; }
+proved | 25 506 | slot c | depth 2 0.10s | sign of c - d { ; t0<=30 { ; } ; }
+proved | 25 506 | slot d | depth 2 0.09s | sign of c - d { ; t0<=30 { ; } ; }
+proved | 47 730 | slot a | depth 1 0.08s | elim a { ; form ; }
+proved | 47 730 | slot b | depth 1 0.08s | elim a { ; form ; }
+proved | 47 730 | slot d | depth 1 0.08s | elim a { ; form ; }
+proved | 47 730 | slot c | depth 1 0.08s | elim a { ; form ; }
+proved | 47 731 | slot a | depth 1 0.05s | elim a { ; form ; }
+proved | 47 731 | slot b | depth 1 0.09s | elim a { ; form ; }
+proved | 47 731 | slot c | depth 1 0.09s | elim a { ; form ; }
+proved | 47 731 | slot d | depth 1 0.05s | elim a { ; form ; }
+proved | 47 746 | slot a | depth 1 0.05s | elim a { ; form ; }
+proved | 47 746 | slot b | depth 1 0.05s | elim a { ; form ; }
+proved | 47 747 | slot a | depth 1 0.06s | elim a { ; form ; }
+proved | 47 746 | slot c | depth 1 0.08s | elim a { ; form ; }
+proved | 47 746 | slot d | depth 1 0.08s | elim a { ; form ; }
+proved | 47 747 | slot b | depth 1 0.09s | elim a { ; form ; }
+proved | 47 747 | slot d | depth 1 0.08s | elim a { ; form ; }
+proved | 47 747 | slot c | depth 1 0.09s | elim a { ; form ; }
+proved | 517 730 | slot a | depth 3 34.15s | gcd a,b { ; t1 | 24 { ; t2 | 24 { ; mod 9 ; mod 9 ; mod 13 ; mod 9 ; mod 11 ; mod 9 ; mod 8 ; mod 4 ; } ; t2 | 12 { ; mod 9 ; mod 9 ; mod 11 ; mod 9 ; mod 8 ; mod 4 ; } ; t2 | 8 { ; mod 13 ; mod 11 ; mod 8 ; mod 4 ; } ; t2 | 6 { ; mod 9 ; mod 9 ; mod 8 ; mod 4 ; } ; t2 | 4 { ; mod 11 ; mod 8 ; mod 4 ; } ; t2 | 3 { ; mod 9 ; mod 4 ; } ; t2 | 2 { ; mod 8 ; mod 4 ; } ; t2 | 1 { ; mod 4 ; } ; } ; }
+proved | 517 730 | slot c | depth 3 37.63s | gcd a,b { ; t1 | 24 { ; t2 | 24 { ; mod 9 ; mod 9 ; mod 13 ; mod 9 ; mod 11 ; mod 9 ; mod 8 ; mod 4 ; } ; t2 | 12 { ; mod 9 ; mod 9 ; mod 11 ; mod 9 ; mod 8 ; mod 4 ; } ; t2 | 8 { ; mod 13 ; mod 11 ; mod 8 ; mod 4 ; } ; t2 | 6 { ; mod 9 ; mod 9 ; mod 8 ; mod 4 ; } ; t2 | 4 { ; mod 11 ; mod 8 ; mod 4 ; } ; t2 | 3 { ; mod 9 ; mod 4 ; } ; t2 | 2 { ; mod 8 ; mod 4 ; } ; t2 | 1 { ; mod 4 ; } ; } ; }
+proved | 530 551 | slot a | depth 1 0.05s | elim a { ; form ; }
+proved | 530 551 | slot b | depth 1 0.04s | elim a { ; form ; }
+proved | 530 551 | slot c | depth 1 0.05s | elim a { ; form ; }
+proved | 530 551 | slot d | depth 1 0.04s | elim a { ; form ; }
+proved | 530 554 | slot a | depth 1 0.06s | elim a { ; form ; }
+proved | 530 554 | slot b | depth 1 0.05s | elim a { ; form ; }
+proved | 530 554 | slot c | depth 1 0.05s | elim a { ; form ; }
+proved | 530 554 | slot d | depth 1 0.05s | elim a { ; form ; }
+proved | 530 555 | slot a | depth 1 0.05s | elim a { ; form ; }
+proved | 530 555 | slot b | depth 1 0.06s | elim a { ; form ; }
+proved | 530 555 | slot c | depth 1 0.05s | elim a { ; form ; }
+proved | 530 555 | slot d | depth 1 0.06s | elim a { ; form ; }
+proved | 517 730 | slot b | depth 3 40.74s | gcd a,b { ; t1 | 24 { ; t2 | 24 { ; mod 9 ; mod 9 ; mod 13 ; mod 9 ; mod 11 ; mod 9 ; mod 8 ; mod 4 ; } ; t2 | 12 { ; mod 9 ; mod 9 ; mod 11 ; mod 9 ; mod 8 ; mod 4 ; } ; t2 | 8 { ; mod 13 ; mod 11 ; mod 8 ; mod 4 ; } ; t2 | 6 { ; mod 9 ; mod 9 ; mod 8 ; mod 4 ; } ; t2 | 4 { ; mod 11 ; mod 8 ; mod 4 ; } ; t2 | 3 { ; mod 9 ; mod 4 ; } ; t2 | 2 { ; mod 8 ; mod 4 ; } ; t2 | 1 { ; mod 4 ; } ; } ; }
+proved | 183 1053 | slot a | depth 3 25.50s | gcd b,d { ; t2 | 24 { ; sign of 24*a - t0 { ; lp ; } ; sign of 12*a - t0 { ; lp ; } ; sign of 8*a - t0 { ; lp ; } ; sign of 6*a - t0 { ; lp ; } ; sign of 4*a - t0 { ; lp ; } ; sign of 3*a - t0 { ; lp ; } ; sign of 2*a - t0 { ; lp ; } ; sign of a - t0 { ; } ; } ; }
+proved | 517 730 | slot d | depth 3 36.76s | gcd a,b { ; t1 | 24 { ; t2 | 24 { ; mod 9 ; mod 9 ; mod 13 ; mod 9 ; mod 11 ; mod 9 ; mod 8 ; mod 4 ; } ; t2 | 12 { ; mod 9 ; mod 9 ; mod 11 ; mod 9 ; mod 8 ; mod 4 ; } ; t2 | 8 { ; mod 13 ; mod 11 ; mod 8 ; mod 4 ; } ; t2 | 6 { ; mod 9 ; mod 9 ; mod 8 ; mod 4 ; } ; t2 | 4 { ; mod 11 ; mod 8 ; mod 4 ; } ; t2 | 3 { ; mod 9 ; mod 4 ; } ; t2 | 2 { ; mod 8 ; mod 4 ; } ; t2 | 1 { ; mod 4 ; } ; } ; }
+open | 183 1053 | slot b | depth 3 60.21s | 
+proved | 531 1065 | slot a | depth 1 0.05s | elim a { ; form ; }
+proved | 531 1065 | slot b | depth 1 0.06s | elim a { ; form ; }
+proved | 531 1065 | slot c | depth 1 0.06s | elim a { ; form ; }
+proved | 531 1065 | slot d | depth 1 0.05s | elim a { ; form ; }
+proved | 531 1069 | slot a | depth 1 0.07s | elim a { ; form ; }
+proved | 531 1069 | slot b | depth 1 0.06s | elim a { ; form ; }
+proved | 531 1069 | slot c | depth 1 0.05s | elim a { ; form ; }
+proved | 531 1069 | slot d | depth 1 0.06s | elim a { ; form ; }
+proved | 12 1124 | slot a | depth 1 0.15s | a<=30 { ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 3 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 3 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; }
+proved | 12 1125 | slot a | depth 1 0.12s | a<=30 { ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 3 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 3 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; lp ; }
+proved | 35 797 | slot d | depth 1 0.19s | d<=30 { ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 3 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 3 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; }
+proved | 35 819 | slot d | depth 1 0.18s | d<=30 { ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 3 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 3 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; }
+proved | 39 797 | slot d | depth 1 0.17s | d<=30 { ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 3 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 3 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; }
+proved | 39 819 | slot d | depth 1 0.19s | d<=30 { ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 3 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 3 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; }
+proved | 183 1053 | slot c | depth 3 47.09s | sign of 24*a - d { ; (-24*a*t0 - t0^2 - 24) | 13824*t0^2 + 331776 { ; t1<=30 { ; mod 9 ; mod 9 ; mod 9 ; mod 9 ; mod 9 ; mod 9 ; mod 9 ; mod 9 ; mod 9 ; mod 9 ; mod 9 ; mod 9 ; mod 9 ; mod 9 ; mod 9 ; mod 9 ; mod 9 ; mod 9 ; mod 9 ; mod 9 ; mod 9 ; mod 9 ; mod 9 ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; } ; }
+open | 183 1053 | slot d | depth 3 60.40s | 
+proved | 51 1020 | slot a | depth 3 37.92s | gcd b,c { ; t2 | 24 { ; sign of 24*a - t0 { ; lp ; } ; sign of 12*a - t0 { ; lp ; } ; sign of 8*a - t0 { ; lp ; } ; sign of 6*a - t0 { ; lp ; } ; sign of 4*a - t0 { ; lp ; } ; sign of 3*a - t0 { ; lp ; } ; sign of 2*a - t0 { ; lp ; } ; sign of a - t0 { ; lp ; } ; } ; lp ; t2 | 24 { ; lp ; t1<=30 { ; mod 4 ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; t1<=30 { ; mod 3 ; mod 3 ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; t1<=30 { ; mod 2 ; mod 2 ; mod 2 ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; t1<=30 { ; mod 3 ; mod 3 ; mod 3 ; mod 3 ; mod 3 ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; t1<=30 { ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; t1<=30 { ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; t1<=30 { ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; } ; }
+proved | 54 462 | slot b | depth 3 27.79s | sign of a - d { ; b<=30 { ; squeeze t0<64 { ; } ; squeeze t0<128 { ; } ; squeeze t0<8 { ; } ; squeeze t0<32 { ; } ; squeeze t0<1 { ; } ; squeeze t0<32 { ; } ; squeeze t0<1 { ; } ; squeeze t0<8 { ; } ; squeeze t0<2 { ; } ; squeeze t0<4 { ; } ; squeeze t0<1 { ; } ; squeeze t0<8 { ; } ; squeeze t0<1 { ; } ; squeeze t0<2 { ; } ; squeeze t0<1 { ; } ; squeeze t0<2 { ; } ; squeeze t0<1 { ; } ; squeeze t0<4 { ; } ; squeeze t0<1 { ; } ; squeeze t0<1 { ; } ; squeeze t0<1 { ; } ; squeeze t0<1 { ; } ; squeeze t0<1 { ; } ; } ; sign of b - 24 { ; sign of d - t0*t1^2 - 24*t0*t1 { ; lp ; } ; } ; }
+open | 51 1053 | slot a | depth 3 60.41s | 
+open | 51 1053 | slot c | depth 3 60.98s | 
+open | 54 974 | slot b | depth 3 60.00s | 
+open | 54 977 | slot b | depth 3 60.00s | 
+open | 54 1049 | slot b | depth 3 60.32s | 
+open | 158 534 | slot a | depth 3 60.01s | 
+open | 158 534 | slot d | depth 3 60.04s | 
+proved | 164 486 | slot a | depth 3 41.07s | sign of b - c { ; t0=1 or more { ; squeeze a<64 { ; } ; sign of a^2*t0 - 24*a*t0 - c { ; lp ; lp ; } ; } ; a<=30 { ; squeeze t0<1024 { ; } ; squeeze t0<512 { ; } ; squeeze t0<128 { ; } ; squeeze t0<128 { ; } ; squeeze t0<32 { ; } ; squeeze t0<64 { ; } ; squeeze t0<16 { ; } ; squeeze t0<32 { ; } ; squeeze t0<8 { ; } ; squeeze t0<16 { ; } ; squeeze t0<8 { ; } ; squeeze t0<16 { ; } ; squeeze t0<4 { ; } ; squeeze t0<8 { ; } ; squeeze t0<4 { ; } ; squeeze t0<8 { ; } ; squeeze t0<4 { ; } ; squeeze t0<4 { ; } ; squeeze t0<2 { ; } ; squeeze t0<4 { ; } ; squeeze t0<2 { ; } ; squeeze t0<4 { ; } ; squeeze t0<2 { ; } ; } ; }
+proved | 165 486 | slot a | depth 3 39.04s | (-a^2*b - 24*a*b + 24*a + b + 576) | 576*a^2 + 27648*a + 331776 { ; a<=30 { ; t0 | 15000 { ; } ; t0<=30 { ; } ; t0 | 52488 { ; } ; t0<=30 { ; } ; t0 | 20184 { ; } ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; }
+open | 164 784 | slot a | depth 3 60.00s | 
+open | 164 1165 | slot a | depth 4 62.38s | 
+proved | 182 721 | slot d | depth 3 13.12s | (-24*a*d + a + 576) | -576*d^2 + 24*d + 331776 { ; d<=30 { ; t0<=30 { ; } ; t0<=30 { ; } ; t0<=30 { ; } ; t0<=30 { ; } ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; lp ; }
+proved | 167 486 | slot a | depth 3 42.34s | (-24*a^2*b + 576*a + b) | 331776*a^2 { ; a<=30 { ; t0<=30 { ; } ; t0<=30 { ; } ; t0<=30 { ; } ; t0<=30 { ; } ; t0<=30 { ; } ; t0<=30 { ; } ; t0<=30 { ; } ; t0<=30 { ; } ; t0<=30 { ; } ; t0<=30 { ; } ; t0<=30 { ; } ; t0<=200 { ; } ; t0<=200 { ; } ; t0<=200 { ; } ; t0<=200 { ; } ; t0<=200 { ; } ; t0<=200 { ; } ; t0<=200 { ; } ; t0<=200 { ; } ; t0<=200 { ; } ; t0<=200 { ; } ; t0=1 or more { ; lp ; } ; t0=1 or more { ; lp ; } ; t0=1 or more { ; lp ; } ; t0=1 or more { ; lp ; } ; t0=1 or more { ; lp ; } ; t0<=200 { ; } ; t0<=200 { ; } ; t0<=200 { ; } ; t0<=200 { ; } ; } ; }
+open | 166 404 | slot d | depth 3 60.00s | 
+proved | 182 1085 | slot d | depth 3 6.94s | (-24*a*d + a + 576) | 13824*d^2 - 576*d + 331776 { ; d<=30 { ; t0<=30 { ; } ; t0<=30 { ; } ; t0<=30 { ; } ; t0<=30 { ; } ; t0<=30 { ; } ; t0<=30 { ; } ; t0<=30 { ; } ; t0<=30 { ; } ; t0<=30 { ; } ; t0<=30 { ; } ; t0<=30 { ; } ; t0<=30 { ; } ; t0<=30 { ; } ; t0<=30 { ; } ; t0<=30 { ; } ; t0<=30 { ; } ; t0<=30 { ; } ; t0<=30 { ; } ; t0<=30 { ; } ; t0<=30 { ; } ; t0<=30 { ; } ; t0<=30 { ; } ; t0<=30 { ; } ; t0<=30 { ; } ; lp ; lp ; lp ; lp ; lp ; lp ; } ; }
+proved | 182 1087 | slot a | depth 2 9.20s | sign of b*d - c { ; t0<=30 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; }
+proved | 182 1087 | slot d | depth 2 6.06s | sign of b*d - c { ; t0<=30 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; mod 11 ; lp ; lp ; lp ; lp ; } ; }
+proved | 182 1077 | slot d | depth 3 54.39s | (-24*a*d^2 + a + 576*d) | 331776*d { ; d<=30 { ; t0<=30 { ; } ; t0<=30 { ; } ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; }
+open | 182 1113 | slot d | depth 3 60.42s | 
+open | 182 1115 | slot d | depth 3 60.03s | 

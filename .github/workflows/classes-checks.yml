@@ -1,0 +1,28 @@
+name: classes checks
+
+on:
+  pull_request:
+    paths: ['classes/**', '.github/workflows/classes-checks.yml']
+  push:
+    branches: [main]
+    paths: ['classes/**', '.github/workflows/classes-checks.yml']
+  workflow_dispatch:
+
+jobs:
+  proofs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Python packages (versions as in classes/.venv)
+        run: pip install sympy==1.14.0 mpmath==1.3.0 numpy==2.5.5 scipy==1.18.1 python-flint==0.9.0
+      - name: Install PARI/GP (elliptic curve ranks for hardec.py)
+        run: sudo apt-get update && sudo apt-get install -y pari-gp
+      - name: Run the proof checks
+        working-directory: classes
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+        run: ./run_checks.sh

@@ -1,0 +1,32 @@
+none | 25 770 | - | eqwit: 54 diagonals, 4 conics, witnesses 0
+none | 27 770 | - | eqwit: 54 diagonals, 13 conics, witnesses 0
+none | 37 730 | - | eqwit: 54 diagonals, 7 conics, witnesses 0
+none | 54 1049 | - | eqwit: 54 diagonals, 2 conics, witnesses 0
+none | 51 811 | - | eqwit: 54 diagonals, 23 conics, witnesses 0
+none | 51 901 | - | eqwit: 54 diagonals, 23 conics, witnesses 0
+none | 51 1097 | - | eqwit: 54 diagonals, 14 conics, witnesses 0
+none | 158 534 | - | eqwit: 54 diagonals, 18 conics, witnesses 0
+none | 164 746 | - | eqwit: 54 diagonals, 3 conics, witnesses 0
+none | 165 747 | - | eqwit: 54 diagonals, 3 conics, witnesses 0
+none | 181 530 | - | eqwit: 54 diagonals, 14 conics, witnesses 0
+witness | 181 1003 | 8323200 346200 346200 8323225 | eqwit: 54 diagonals, 20 conics, witnesses 87
+witness | 181 1064 | 14400 346200 346200 14425 | eqwit: 54 diagonals, 12 conics, witnesses 90
+none | 182 865 | - | eqwit: 54 diagonals, 20 conics, witnesses 0
+none | 182 1115 | - | eqwit: 54 diagonals, 2 conics, witnesses 0
+none | 183 730 | - | eqwit: 54 diagonals, 21 conics, witnesses 0
+witness | 183 747 | 7963776 4587466800 4587466800 191130625 | eqwit: 54 diagonals, 20 conics, witnesses 87
+witness | 183 1003 | 7963776 331800 331800 191130625 | eqwit: 54 diagonals, 21 conics, witnesses 87
+none | 183 1118 | - | eqwit: 54 diagonals, 14 conics, witnesses 0
+none | 530 781 | - | eqwit: 54 diagonals, 29 conics, witnesses 0
+none | 530 782 | - | eqwit: 54 diagonals, 29 conics, witnesses 0
+none | 530 833 | - | eqwit: 54 diagonals, 27 conics, witnesses 0
+none | 183 1053 | - | eqwit: 54 diagonals, 23 conics, witnesses 0
+witness | 167 747 | 331800 191130624 191130625 7963200 | eqwit: 54 diagonals, 21 conics, witnesses 30
+none | 531 782 | - | eqwit: 54 diagonals, 29 conics, witnesses 0
+none | 51 1053 | - | eqwit: 54 diagonals, 14 conics, witnesses 0
+none | 531 1154 | - | eqwit: 54 diagonals, 29 conics, witnesses 0
+witness | 167 1003 | 4587466800 191130624 191130625 110099203200 | eqwit: 54 diagonals, 19 conics, witnesses 29
+none | 531 1031 | - | eqwit: 54 diagonals, 29 conics, witnesses 0
+none | 531 1049 | - | eqwit: 54 diagonals, 29 conics, witnesses 0
+none | 530 1049 | - | eqwit: 54 diagonals, 29 conics, witnesses 0
+none | 35 690 | - | eqwit: 54 diagonals, 4 conics, witnesses 0

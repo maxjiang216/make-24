@@ -1,0 +1,16 @@
+none | 25 770 | - | T=1-50 conic plans 146, witnesses 0, skipped (roots) 0
+none | 27 770 | - | T=1-50 conic plans 146, witnesses 0, skipped (roots) 0
+none | 45 730 | - | T=1-50 conic plans 136, witnesses 0, skipped (roots) 0
+none | 51 901 | - | T=1-50 conic plans 256, witnesses 0, skipped (roots) 0
+witness | 51 999 | 332929 7990272 8004144 192099456 | T=1-50 conic plans 141, witnesses 14, skipped (roots) 0
+none | 51 811 | - | T=1-50 conic plans 256, witnesses 0, skipped (roots) 0
+none | 54 1049 | - | T=1-50 conic plans 0, witnesses 0, skipped (roots) 0
+witness | 54 977 | 13224 1 12673 12696 | T=1-50 conic plans 314, witnesses 1, skipped (roots) 0
+witness | 54 974 | 13272 1 12719 12742 | T=1-50 conic plans 316, witnesses 1, skipped (roots) 0
+none | 51 1053 | - | T=1-50 conic plans 256, witnesses 0, skipped (roots) 0
+none | 51 1097 | - | T=1-50 conic plans 256, witnesses 0, skipped (roots) 0
+none | 164 1165 | - | T=1-50 conic plans 257, witnesses 0, skipped (roots) 0
+none | 167 535 | - | T=1-50 conic plans 250, witnesses 0, skipped (roots) 0
+none | 530 782 | - | T=1-50 conic plans 0, witnesses 0, skipped (roots) 0
+none | 531 782 | - | T=1-50 conic plans 0, witnesses 0, skipped (roots) 0
+none | 530 781 | - | T=1-50 conic plans 0, witnesses 0, skipped (roots) 0

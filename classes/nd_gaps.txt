@@ -1,0 +1,86 @@
+proved | 4 24 72 | depth 1 0.00s | covered by 128 (((b-d)-c)+a): (24, 2*d, d, d)
+proved | 20 160 184 | depth 1 0.00s | covered by 64 (((c-d)+b)+a): (24, c, c, 2*c)
+proved | 24 36 72 | depth 1 0.00s | covered by 256 ((b-(d*c))+a): (24, d^2, d, d)
+proved | 24 72 132 | depth 1 0.00s | covered by 104 (((d-b)*c)+a): (24, d, d, d)
+proved | 329 723 | depth 2 0.13s | gap a,d { ; t0=1 or more { ; covered by 622 (((a-d)*b)+c): (a, 24*a + 24, 24*a + 48, a + 1) ; } ; }
+proved | 24 72 104 | depth 1 0.00s | covered by 132 (((b-d)*c)+a): (24, d, d, d)
+proved | 24 72 256 | depth 1 0.00s | covered by 36 (((d*c)-b)+a): (24, d^2, d, d)
+proved | 328 723 | depth 2 0.14s | gap a,d { ; t0=1 or more { ; covered by 623 (((a-d)*b)-c): (d + 1, 24*d, 24*d - 24, d) ; } ; }
+proved | 328 994 | depth 2 0.14s | gap a,d { ; t0=1 or more { ; covered by 623 (((a-d)*b)-c): (d + 1, 24*d + 48, 24*d + 24, d) ; } ; }
+proved | 356 517 | depth 2 0.14s | gap a,d { ; t0=1 or more { ; covered by 608 (((d-a)*b)+c): (d + 1, 24*d - 24, 24*d, d) ; } ; }
+proved | 329 994 | depth 2 0.15s | gap a,d { ; t0=1 or more { ; covered by 622 (((a-d)*b)+c): (a, 24*a - 24, 24*a, a + 1) ; } ; }
+proved | 24 72 568 | depth 1 0.01s | covered by 798 (d+((c-b)*a)): (24, b, d, d)
+proved | 24 72 329 | depth 1 0.01s | covered by 383 ((d*(c-a))-b): (24, d^2 - 24*d - 24, d, d)
+proved | 24 72 569 | depth 1 0.01s | covered by 910 (((c-b)*a)-d): (24, b, d, d)
+proved | 24 72 592 | depth 1 0.01s | covered by 799 (d-((c-b)*a)): (24, b, d, d)
+proved | 24 72 321 | depth 1 0.01s | covered by 375 ((d*(c+a))-b): (24, d^2 + 24*d - 24, d, d)
+proved | 24 72 337 | depth 1 0.01s | covered by 391 ((d+(c*a))-b): (24, 25*d - 24, d, d)
+proved | 356 1060 | depth 2 0.14s | gap a,d { ; t0=1 or more { ; covered by 608 (((d-a)*b)+c): (d + 1, 24*d + 24, 24*d + 48, d) ; } ; }
+proved | 24 72 593 | depth 1 0.01s | covered by 922 (((b-c)*a)-d): (24, b, d, d)
+proved | 24 72 355 | depth 1 0.01s | covered by 406 ((d*(a-c))+b): (24, d^2 - 24*d + 24, d, d)
+proved | 24 72 394 | depth 1 0.01s | covered by 454 ((c-(d*a))+b): (24, 23*d + 24, d, d)
+proved | 24 72 341 | depth 1 0.01s | covered by 431 (((c*a)-d)-b): (24, 23*d - 24, d, d)
+proved | 24 104 160 | depth 1 0.00s | covered by 72 (((c-d)*b)+a): (24, d, d, d)
+proved | 24 72 680 | depth 1 0.01s | covered by 736 ((b-d)-(c*a)): (24, 25*d + 24, d, d)
+proved | 24 104 476 | depth 1 0.01s | covered by 698 ((a-(d*b))-c): (2*d^2 + 3*d + 25, 2*d + 1, 2*d + 1, d)
+proved | 24 104 232 | depth 1 0.00s | covered by 256 ((b-(d*c))+a): (2*d^2 - 3*d + 25, 2*d - 1, 2*d - 1, d)
+proved | 24 383 | depth 3 0.61s | gap b,c { ; covered by 104 (((d-b)*c)+a): (c^2 - c*d + 24, c, c, d) ; t0=1 or more { ; gap c,d { ; } ; gap c,d { ; covered by 72 (((c-d)*b)+a): (24, d^2 - 24*d - 24, d, d) ; } ; } ; b = -24 mod d { ; t1=1 or more { ; covered by 309 (((c-d)*a)-b): (d, d - 24, d + 1, d) ; } ; } ; }
+proved | 24 72 1090 | depth 1 0.00s | covered by 1100 (b-(d*(c+a))): (24, d^2 + 24*d + 24, d, d)
+proved | 355 1060 | depth 3 0.58s | gap a,d { ; t0=1 or more { ; covered by 609 (((d-a)*b)-c): (a, 24*a, 24*a - 24, a + 1) ; a=1 or more { ; } ; } ; }
+proved | 24 476 698 | depth 2 0.32s | c = 0 mod b { ; gap b,d { ; covered by 104 (((d-b)*c)+a): (2*t1^2 - t1 + 24, 2*t1 - 1, 2*t1 - 1, t1 - 1) ; covered by 341 (((d*a)-c)-b): (t0^3*t1^2 + t0^2*t1^2 - 2*t0^2*t1 + t0 + t1 + 23, t0*t1 + t1 - 1, t0^2*t1 + t0*t1 - t0, t0*t1 - 1) ; } ; }
+proved | 25 37 185 | depth 1 0.00s | covered by 209 (((c*b)-d)-a): (2*c^2 - 3*c - 23, 2*c - 1, c, 2*c - 1)
+proved | 24 232 256 | depth 2 0.30s | c = 0 mod b { ; gap b,d { ; covered by 104 (((d-b)*c)+a): (2*t1^2 + t1 + 24, 2*t1 + 1, 2*t1 + 1, t1 + 1) ; } ; }
+proved | 25 33 185 | depth 1 0.00s | covered by 169 ((d+(c*b))-a): (2*c^2 + 3*c - 23, 2*c + 1, c, 2*c + 1)
+proved | 24 132 160 | depth 2 0.55s | gap c,d { ; covered by 72 (((c-d)*b)+a): (24, d, d, d) ; gap b,d { ; } ; }
+proved | 36 337 356 | depth 1 0.01s | covered by 309 (((c-d)*a)-b): (2*d + 1, 2*d^2 + 3*d - 23, 2*d + 1, d)
+proved | 24 910 | depth 3 0.41s | gap b,c { ; t0=1 or more { ; covered by 161 ((d*(c-b))-a): (c^2 - c*d + c - d + 24, c + 1, c, d) ; gap c,d { ; } ; } ; d = 24*t0 - 24 mod b { ; t0=1 or more { ; covered by 184 ((d*(b-c))+a): (b + 24, b, b + 1, b) ; } ; covered by 72 (((c-d)*b)+a): (24, 23*t0 - 24, 24*t0 - 24, 24*t0 - 24) ; t1 = 0 mod t0 { ; } ; } ; }
+proved | 36 285 391 | depth 1 0.00s | covered by 407 ((d*(a-c))-b): (2*c + 1, 2*c^2 + 3*c - 23, c, 2*c + 1)
+proved | 355 517 | depth 3 1.32s | gap a,d { ; t0=1 or more { ; covered by 609 (((d-a)*b)-c): (a, 24*a + 48, 24*a + 24, a + 1) ; a=1 or more { ; } ; } ; }
+proved | 25 37 209 | depth 2 0.69s | d = 0 mod b { ; gap b,c { ; covered by 185 ((d*(b-c))-a): (2*t1^2 + t1 - 24, 2*t1 + 1, t1 + 1, 2*t1 + 1) ; } ; }
+proved | 24 593 | depth 3 1.88s | gap c,d { ; covered by 72 (((c-d)*b)+a): (24, b, d, d) ; t0=1 or more { ; covered by 104 (((d-b)*c)+a): (d + 25, d + 1, d + 1, d) ; gap b,d { ; } ; } ; }
+proved | 37 341 356 | depth 1 0.01s | covered by 309 (((c-d)*a)-b): (2*d - 1, 2*d^2 - 3*d - 23, 2*d - 1, d)
+proved | 37 285 431 | depth 1 0.01s | covered by 407 ((d*(a-c))-b): (2*c - 1, 2*c^2 - 3*c - 23, c, 2*c - 1)
+proved | 284 328 454 | depth 1 0.00s | covered by 256 ((b-(d*c))+a): (2*d - 1, 2*d^2 - 3*d + 25, 2*d - 1, d)
+proved | 25 33 169 | depth 2 0.70s | d = 0 mod b { ; gap b,c { ; covered by 185 ((d*(b-c))-a): (2*t1^2 - t1 - 24, 2*t1 - 1, t1 - 1, 2*t1 - 1) ; covered by 97 (((d+b)*c)-a): (t0^3*t1^2 + t0^2*t1^2 - 2*t0^2*t1 + t0 + t1 - 25, t0*t1 + t1 - 1, t0*t1 - 1, t0^2*t1 + t0*t1 - t0) ; } ; }
+proved | 172 394 798 | depth 1 0.01s | covered by 834 (d+((c-a)*b)): (2*c - 1, 2*c - 1, c, 2*c^2 - 3*c + 25)
+proved | 173 395 798 | depth 1 0.01s | covered by 834 (d+((c-a)*b)): (2*c + 1, 2*c + 1, c, 2*c^2 + 3*c + 25)
+proved | 284 328 680 | depth 1 0.00s | covered by 257 ((b-(d*c))-a): (2*d + 1, 2*d^2 + 3*d + 25, 2*d + 1, d)
+proved | 36 285 407 | depth 3 2.22s | gap c,d { ; b = -24 mod d { ; gap d,t1 { ; } ; } ; (c + t0 - 1) | 2*t0 - 2 { ; t1=1 or more { ; covered by 391 ((d+(c*a))-b): (2*t0 - 1, 2*t0^2 - t0 - 24, t0 - 1, 2*t0 - 1) ; } ; } ; }
+proved | 172 394 834 | depth 1 0.00s | covered by 798 (d+((c-b)*a)): (2*c - 1, 2*c - 1, c, 2*c^2 - 3*c + 25)
+proved | 285 391 407 | depth 1 0.00s | covered by 36 (((d*c)-b)+a): (2*c + 1, 2*c^2 + 3*c - 23, c, 2*c + 1)
+proved | 329 337 383 | depth 1 0.00s | covered by 391 ((d+(c*a))-b): (a, 2*a^2 + 3*a - 23, 2*a + 1, 2*a + 1)
+proved | 285 407 431 | depth 1 0.00s | covered by 37 (((d*c)-b)-a): (2*c - 1, 2*c^2 - 3*c - 23, c, 2*c - 1)
+proved | 173 395 834 | depth 1 0.00s | covered by 798 (d+((c-b)*a)): (2*c + 1, 2*c + 1, c, 2*c^2 + 3*c + 25)
+proved | 329 341 383 | depth 1 0.00s | covered by 431 (((c*a)-d)-b): (a, 2*a^2 - 3*a - 23, 2*a - 1, 2*a - 1)
+proved | 37 285 407 | depth 3 2.22s | gap c,d { ; b = -24 mod d { ; gap d,t1 { ; } ; } ; (c + t0 + 1) | 2*t0 + 2 { ; t1=1 or more { ; covered by 431 (((c*a)-d)-b): (2*t0 + 1, 2*t0^2 + t0 - 24, t0 + 1, 2*t0 + 1) ; } ; } ; }
+proved | 355 394 406 | depth 1 0.00s | covered by 454 ((c-(d*a))+b): (a, 2*a^2 - 3*a + 25, 2*a - 1, 2*a - 1)
+proved | 329 337 391 | depth 2 0.42s | d = 0 mod c { ; gap a,c { ; covered by 383 ((d*(c-a))-b): (t1 - 1, 2*t1^2 - t1 - 24, 2*t1 - 1, 2*t1 - 1) ; covered by 6 (((d+c)-b)*a): (t0*t1 - 1, t0^3*t1^2 + t0^2*t1^2 - 2*t0^2*t1 + t0 + t1 - 25, t0*t1 + t1 - 1, t0^2*t1 + t0*t1 - t0) ; } ; }
+proved | 355 406 680 | depth 1 0.00s | covered by 736 ((b-d)-(c*a)): (a, 2*a^2 + 3*a + 25, 2*a + 1, 2*a + 1)
+proved | 24 72 104 132 | depth 1 0.00s | covered by 160 ((d*(c-b))+a): (24, d, d, d)
+proved | 6 277 337 391 | depth 1 0.00s | covered by 493 ((d+c)-(b*a)): (1, c + d - 24, c, d)
+proved | 355 394 454 | depth 2 0.40s | d = 0 mod c { ; gap a,c { ; covered by 406 ((d*(a-c))+b): (t1 + 1, 2*t1^2 + t1 + 24, 2*t1 + 1, 2*t1 + 1) ; } ; }
+proved | 355 680 736 | depth 2 0.41s | d = 0 mod c { ; gap a,c { ; covered by 406 ((d*(a-c))+b): (t1 - 1, 2*t1^2 - t1 + 24, 2*t1 - 1, 2*t1 - 1) ; covered by 130 (((b-d)-c)*a): (t0*t1 - 1, t0^3*t1^2 + t0^2*t1^2 - 2*t0^2*t1 + t0 + t1 + 23, t0*t1 + t1 - 1, t0^2*t1 + t0*t1 - t0) ; } ; }
+proved | 24 72 104 160 | depth 1 0.00s | covered by 132 (((b-d)*c)+a): (24, d, d, d)
+proved | 24 72 104 184 | depth 1 0.00s | covered by 132 (((b-d)*c)+a): (24, d, d, d)
+proved | 24 72 132 184 | depth 1 0.00s | covered by 104 (((d-b)*c)+a): (24, d, d, d)
+proved | 25 308 502 718 | depth 1 0.01s | covered by 382 ((d*(c-a))+b): (d, d + 24, d - 1, d) ; covered by 105 (((d-b)*c)-a): (d - 25, d - 1, d - 1, d) ; covered by 24 (((d-c)*b)+a): (-b*c + b*d - 24, b, c, d)
+proved | 328 508 623 756 | depth 1 0.01s | covered by 73 (((c-d)*b)-a): (d + 1, d + 25, d + 1, d) ; covered by 649 ((d*(a-b))-c): (d + 1, d, d - 24, d) ; covered by 329 (((d-a)*c)-b): (a, a*c - c*d + 24, c, d)
+proved | 25 308 502 758 | depth 1 0.01s | covered by 185 ((d*(b-c))-a): (d - 24, d, d - 1, d) ; covered by 355 (((a-d)*c)+b): (d - 1, d + 23, d - 1, d) ; covered by 24 (((d-c)*b)+a): (-b*c + b*d - 24, b, c, d)
+proved | 24 309 502 758 | depth 1 0.01s | covered by 184 ((d*(b-c))+a): (d + 24, d, d + 1, d) ; covered by 356 (((a-d)*c)-b): (d + 1, d - 23, d + 1, d) ; covered by 25 (((d-c)*b)-a): (b*c - b*d + 24, b, c, d)
+proved | 328 623 718 756 | depth 1 0.01s | covered by 382 ((d*(c-a))+b): (d + 1, d + 24, d, d) ; covered by 104 (((d-b)*c)+a): (d + 1, d + 1, d - 23, d) ; covered by 329 (((d-a)*c)-b): (a, a*c - c*d + 24, c, d)
+proved | 6 277 337 391 493 | depth 1 0.00s | covered by 568 (((d-b)*a)+c): (1, c + d - 24, c, d)
+proved | 329 508 622 756 | depth 1 0.01s | covered by 648 ((d*(a-b))+c): (d - 1, d, d + 24, d) ; covered by 72 (((c-d)*b)+a): (d - 1, d - 25, d - 1, d) ; covered by 328 (((d-a)*c)+b): (a, -a*c + c*d - 24, c, d)
+proved | 24 309 502 718 | depth 1 0.01s | covered by 104 (((d-b)*c)+a): (d + 25, d + 1, d + 1, d) ; covered by 383 ((d*(c-a))-b): (d, d - 24, d + 1, d) ; covered by 25 (((d-c)*b)-a): (b*c - b*d + 24, b, c, d)
+proved | 6 277 337 391 568 | depth 1 0.00s | covered by 493 ((d+c)-(b*a)): (1, c + d - 24, c, d)
+proved | 329 622 718 756 | depth 1 0.01s | covered by 383 ((d*(c-a))-b): (d - 1, d - 24, d, d) ; covered by 105 (((d-b)*c)-a): (d - 1, d - 1, d + 23, d) ; covered by 328 (((d-a)*c)+b): (a, -a*c + c*d - 24, c, d)
+proved | 6 277 337 391 493 568 | depth 1 0.00s | covered by 798 (d+((c-b)*a)): (1, c + d - 24, c, d)
+proved | 24 72 104 132 160 | depth 1 0.00s | covered by 184 ((d*(b-c))+a): (24, d, d, d)
+proved | 6 277 337 391 568 798 | depth 1 0.00s | covered by 493 ((d+c)-(b*a)): (1, c + d - 24, c, d)
+proved | 22 285 341 569 | depth 1 0.01s | covered by 395 ((d-(c*a))-b): (1, -c + d - 24, c, d) ; covered by 395 ((d-(c*a))-b): (1, c, c, 2*c + 24)
+proved | 22 285 341 395 569 | depth 1 0.01s | covered by 505 ((d-c)-(b*a)): (1, -c + d - 24, c, d) ; covered by 505 ((d-c)-(b*a)): (1, c, c, 2*c + 24)
+proved | 22 285 341 395 505 569 | depth 1 0.02s | covered by 791 (d-((c+b)*a)): (1, -c + d - 24, c, d) ; covered by 791 (d-((c+b)*a)): (1, c, c, 2*c + 24)
+proved | 22 285 341 569 791 | depth 1 0.02s | covered by 395 ((d-(c*a))-b): (1, -c + d - 24, c, d) ; covered by 395 ((d-(c*a))-b): (1, c, c, 2*c + 24)
+proved | 22 285 341 395 569 791 | depth 1 0.02s | covered by 505 ((d-c)-(b*a)): (1, -c + d - 24, c, d) ; covered by 505 ((d-c)-(b*a)): (1, c, c, 2*c + 24)
+proved | 329 341 431 | depth 2 0.42s | d = 0 mod c { ; gap a,c { ; covered by 383 ((d*(c-a))-b): (t1 + 1, 2*t1^2 + t1 - 24, 2*t1 + 1, 2*t1 + 1) ; } ; }
+proved | 172 798 834 | depth 3 2.45s | gap b,c { ; (-c - t0 - 1) | 2*t0 + 2 { ; t1=1 or more { ; covered by 394 ((d-(c*a))+b): (2*t0 + 1, 2*t0 + 1, t0 + 1, 2*t0^2 + t0 + 24) ; } ; } ; d = 24 mod b { ; gap b,t1 { ; } ; } ; }
+proved | 173 798 834 | depth 3 2.51s | gap b,c { ; (-c - t0 + 1) | 2*t0 - 2 { ; t1=1 or more { ; covered by 395 ((d-(c*a))-b): (2*t0 - 1, 2*t0 - 1, t0 - 1, 2*t0^2 - t0 + 24) ; } ; } ; d = 24 mod b { ; gap b,t1 { ; } ; } ; }

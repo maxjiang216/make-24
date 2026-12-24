@@ -1,0 +1,86 @@
+proved | 20 160 184 | 64
+proved | 24 72 104 | 132
+not over C | 329 723 | 622 v 756
+not over C | 24 383 | 72 v 329
+not over C | 329 994 | 622 v 756
+proved | 24 36 72 | 256
+not over C | 24 72 568 | 798
+proved | 24 72 256 | 36
+proved | 24 72 132 | 104
+proved | 4 24 72 | 128
+not over C | 355 1060 | 609 v 758
+not over C | 24 72 329 | 383
+not over C | 24 72 569 | 910
+not over C | 24 72 321 | 375
+not over C | 24 72 337 | 391
+not over C | 24 72 355 | 406
+not over C | 24 72 592 | 799
+not over C | 356 1060 | 608 v 758
+not over C | 24 72 394 | 454
+not over C | 356 517 | 608 v 758
+not over C | 24 72 593 | 922
+not over C | 24 72 341 | 431
+proved | 24 104 160 | 72
+not over C | 328 723 | 623 v 756
+proved | 24 132 160 | 72
+not over C | 24 72 1090 | 1100
+not over C | 24 72 680 | 736
+not over C | 24 104 476 | 698
+not over C | 25 37 185 | 209
+not over C | 24 476 698 | 104
+not over C | 328 994 | 623 v 756
+not over C | 24 104 232 | 256
+not over C | 36 285 407 | 391
+not over C | 24 232 256 | 104
+not over C | 36 337 356 | 309
+not over C | 36 285 391 | 407
+not over C | 25 33 185 | 169
+not over C | 37 285 407 | 431
+not over C | 355 517 | 609 v 758
+not over C | 25 37 209 | 185
+not over C | 172 798 834 | 394
+not over C | 37 285 431 | 407
+not over C | 37 341 356 | 309
+not over C | 25 33 169 | 185
+not over C | 284 328 454 | 256
+not over C | 172 394 834 | 798
+not over C | 329 337 383 | 391
+not over C | 284 328 680 | 257
+not over C | 285 391 407 | 36
+not over C | 172 394 798 | 834
+not over C | 173 395 798 | 834
+not over C | 173 798 834 | 395
+not over C | 24 910 | 184 v 309 v 502 v 758
+not over C | 285 407 431 | 37
+not over C | 329 337 391 | 383
+not over C | 173 395 834 | 798
+proved | 24 72 104 132 | 160
+not over C | 355 394 406 | 454
+proved | 6 277 337 391 | 493
+not over C | 355 406 680 | 736
+not over C | 329 341 383 | 431
+proved | 24 72 104 184 | 132
+proved | 24 72 104 160 | 132
+not over C | 329 341 431 | 383
+not over C | 355 394 454 | 406
+not over C | 355 680 736 | 406
+proved | 24 72 132 184 | 104
+proved | 6 277 337 391 493 | 568
+proved | 24 309 502 758 | 608 v 184
+proved | 328 508 623 756 | 73 v 649
+proved | 24 72 104 132 160 | 184
+proved | 6 277 337 391 568 | 493
+proved | 24 309 502 718 | 835 v 104
+proved | 25 308 502 718 | 592 v 937
+proved | 6 277 337 391 568 798 | 493
+proved | 6 277 337 391 493 568 | 798
+proved | 25 308 502 758 | 185 v 609
+proved | 22 285 341 395 505 569 | 791
+proved | 328 623 718 756 | 937 v 104
+not over C | 24 593 | 104 v 309 v 502 v 718
+proved | 22 285 341 395 569 | 505
+proved | 22 285 341 569 791 | 395
+proved | 329 508 622 756 | 648 v 72
+proved | 329 622 718 756 | 592 v 835
+proved | 22 285 341 395 569 791 | 505
+not over C | 22 285 341 569 | 395 v 505 v 791

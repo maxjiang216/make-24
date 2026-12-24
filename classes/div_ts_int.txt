@@ -1,0 +1,18 @@
+open | 51 811 | intratio 1*d/c=m0, 24*c/b=m1 | 0/1 cases proved
+    open | intratio 1*d/c=m0, 24*c/b=m1 | 
+proved | 51 901 | intratio 1*d/c=m0, 24*c/b=m1 | 1/1 cases proved
+    proved | intratio 1*d/c=m0, 24*c/b=m1 | gcd a,c { ; sign of 24*t0*t2 - t5 { ; elim t2 { ; t6 | 576 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; mod 3 ; mod 2 ; mod 2 ; mod 2 ; } ; } ; lp ; } ; t0<=30 { ; sign of 24*t3 - t4 { ; t6<=30 { ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 2 ; mod 3 ; mod 2 ; mod 2 ; mod 2 ; mod 2 
+open | 54 1049 | intratio 24*a/d=m0 | 0/1 cases proved
+    open | intratio 24*a/d=m0 | 
+open | 182 1115 | intratio 24*a/d=m0 | 0/1 cases proved
+    open | intratio 24*a/d=m0 | 
+open | 183 730 | intratio 1*c/b=m0 | 0/1 cases proved
+    open | intratio 1*c/b=m0 | 
+open | 530 1049 | intratio 24*a/d=m0 | 0/1 cases proved
+    open | intratio 24*a/d=m0 | 
+open | 531 1031 | intratio 24*a/d=m0 | 0/1 cases proved
+    open | intratio 24*a/d=m0 | 
+open | 531 1049 | intratio 24*a/d=m0 | 0/1 cases proved
+    open | intratio 24*a/d=m0 | 
+open | 531 1154 | intratio 24*c/b=m0 | 0/1 cases proved
+    open | intratio 24*c/b=m0 | 

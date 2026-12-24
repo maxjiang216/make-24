@@ -1,0 +1,23 @@
+undecided | 4 24 72 |  | x
+undecided | 20 160 184 |  | x
+undecided | 24 36 72 |  | x
+undecided | 24 72 104 |  | x
+undecided | 24 72 132 |  | x
+undecided | 24 72 256 |  | x
+undecided | 24 72 321 |  | x
+undecided | 24 72 329 |  | x
+undecided | 24 72 337 |  | x
+undecided | 24 72 341 |  | x
+undecided | 24 72 355 |  | x
+undecided | 24 72 394 |  | x
+undecided | 328 723 |  | x
+undecided | 329 723 |  | x
+undecided | 356 517 |  | x
+undecided | 328 994 |  | x
+undecided | 24 383 |  | x
+undecided | 329 994 |  | x
+undecided | 355 517 |  | x
+undecided | 356 1060 |  | x
+undecided | 355 1060 |  | x
+undecided | 24 910 |  | x
+undecided | 24 593 |  | x

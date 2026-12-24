@@ -1,0 +1,32 @@
+open | 25 770 | gcd ((d/a)+(b/c)) | 0/1 cases proved
+    open | gcd ((d/a)+(b/c)) | 
+open | 27 770 | gcd ((d/a)+(b/c)) | 0/1 cases proved
+    open | gcd ((d/a)+(b/c)) | 
+open | 164 746 | gcd ((b/d)+(a/c)) | 0/1 cases proved
+    open | gcd ((b/d)+(a/c)) | 
+open | 165 747 | gcd ((b/d)-(a/c)) | 0/1 cases proved
+    open | gcd ((b/d)-(a/c)) | 
+open | 183 730 | gcd ((d/b)+(c/a)) | 0/1 cases proved
+    open | gcd ((d/b)+(c/a)) | 
+open | 530 781 | gcd ((a/d)+(c/b)) | 0/1 cases proved
+    open | gcd ((a/d)+(c/b)) | 
+open | 530 781 | gcd ((d/c)+(b/a)) | 0/1 cases proved
+    open | gcd ((d/c)+(b/a)) | 
+open | 530 782 | gcd ((a/d)-(c/b)) | 0/1 cases proved
+    open | gcd ((a/d)-(c/b)) | 
+open | 530 782 | gcd ((d/c)+(b/a)) | 0/1 cases proved
+    open | gcd ((d/c)+(b/a)) | 
+open | 530 833 | gcd ((d/c)+(b/a)) | 0/1 cases proved
+    open | gcd ((d/c)+(b/a)) | 
+open | 530 1049 | gcd ((d/c)+(b/a)) | 0/1 cases proved
+    open | gcd ((d/c)+(b/a)) | 
+open | 531 782 | gcd ((a/d)-(c/b)) | 0/1 cases proved
+    open | gcd ((a/d)-(c/b)) | 
+open | 531 782 | gcd ((d/c)-(b/a)) | 0/1 cases proved
+    open | gcd ((d/c)-(b/a)) | 
+open | 531 1031 | gcd ((d/c)-(b/a)) | 0/1 cases proved
+    open | gcd ((d/c)-(b/a)) | 
+open | 531 1049 | gcd ((d/c)-(b/a)) | 0/1 cases proved
+    open | gcd ((d/c)-(b/a)) | 
+open | 531 1154 | gcd ((d/c)-(b/a)) | 0/1 cases proved
+    open | gcd ((d/c)-(b/a)) | 

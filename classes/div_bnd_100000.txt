@@ -1,0 +1,58 @@
+open | 25 770 | slot a | depth 4 60.02s | 
+open | 25 770 | slot c | depth 4 60.15s | 
+open | 25 770 | slot b | depth 4 60.27s | 
+open | 25 770 | slot d | depth 4 62.04s | 
+proved | 51 811 | slot d | depth 2 0.72s | sign of 24*a - b { ; (-24*a*t0 + t0^2 + 24) | 13824*t0^2 + 331776 { ; lp ; lp ; } ; }
+proved | 51 901 | slot a | depth 3 22.80s | sign of 24*a - b { ; t0=1 or more { ; squeeze c<100000 { ; } ; (-24*a*t0 + t0^2 - 24) | -13824*t0^2 + 331776 { ; lp ; lp ; } ; } ; }
+proved | 51 811 | slot b | depth 3 25.51s | sign of 24*a - b { ; (-24*a*t0 + t0^2 + 24) | 13824*t0^2 + 331776 { ; t1<=30 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; t0<=30 { ; } ; } ; }
+proved | 51 811 | slot a | depth 3 29.48s | sign of 24*a - b { ; t0=1 or more { ; squeeze c<100000 { ; } ; (-24*a*t0 + t0^2 + 24) | 13824*t0^2 + 331776 { ; lp ; lp ; } ; } ; }
+proved | 51 901 | slot b | depth 3 22.12s | gap a,b { ; sign of 23*a - t0 { ; (-24*a*t1 + t1^2 - 24) | -13824*t1^2 + 331776 { ; lp ; lp ; } ; } ; }
+proved | 54 1049 | slot b | depth 2 6.39s | sign of b*c - d { ; sign of 24*b - c { ; lp ; } ; }
+proved | 51 901 | slot d | depth 3 30.01s | sign of 24*a - b { ; (-24*a*t0 + t0^2 - 24) | -13824*t0^2 + 331776 { ; lp ; t0<=200 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; } ; }
+open | 51 811 | slot c | depth 4 60.06s | 
+open | 51 901 | slot c | depth 3 60.09s | 
+open | 164 746 | slot a | depth 4 60.01s | 
+open | 164 746 | slot b | depth 3 60.01s | 
+open | 164 746 | slot c | depth 4 60.00s | 
+open | 164 746 | slot d | depth 3 60.03s | 
+open | 165 747 | slot a | depth 3 60.09s | 
+proved | 182 1115 | slot d | depth 2 1.48s | elim b { ; (-24*a*d^2 + a*d + 576*d) | 331776*d^2 { ; } ; }
+open | 165 747 | slot b | depth 3 60.08s | 
+open | 165 747 | slot c | depth 4 60.01s | 
+open | 165 747 | slot d | depth 3 60.02s | 
+open | 183 730 | slot a | depth 4 60.13s | 
+open | 183 730 | slot b | depth 4 60.01s | 
+open | 183 730 | slot c | depth 4 60.04s | 
+open | 183 730 | slot d | depth 4 61.59s | 
+open | 530 781 | slot a | depth 3 60.01s | 
+open | 530 781 | slot b | depth 3 60.00s | 
+open | 530 781 | slot c | depth 3 60.01s | 
+open | 530 781 | slot d | depth 3 60.13s | 
+open | 530 782 | slot a | depth 3 60.01s | 
+open | 530 782 | slot b | depth 3 60.14s | 
+open | 530 782 | slot c | depth 3 60.01s | 
+open | 530 782 | slot d | depth 3 60.04s | 
+open | 530 833 | slot a | depth 4 60.00s | 
+open | 530 833 | slot b | depth 3 60.02s | 
+open | 530 833 | slot c | depth 4 60.01s | 
+open | 530 833 | slot d | depth 4 60.43s | 
+open | 530 1049 | slot a | depth 3 60.35s | 
+open | 530 1049 | slot b | depth 3 60.03s | 
+open | 530 1049 | slot c | depth 3 60.56s | 
+open | 530 1049 | slot d | depth 3 60.00s | 
+open | 531 782 | slot a | depth 3 60.02s | 
+open | 531 782 | slot b | depth 3 60.08s | 
+open | 531 782 | slot c | depth 3 60.06s | 
+open | 531 782 | slot d | depth 3 60.12s | 
+open | 531 1031 | slot a | depth 3 60.02s | 
+open | 531 1031 | slot b | depth 3 60.01s | 
+open | 531 1031 | slot c | depth 3 60.47s | 
+open | 531 1031 | slot d | depth 3 60.01s | 
+open | 531 1049 | slot a | depth 3 60.10s | 
+open | 531 1049 | slot b | depth 3 60.01s | 
+open | 531 1049 | slot c | depth 3 60.00s | 
+open | 531 1049 | slot d | depth 3 60.36s | 
+open | 531 1154 | slot a | depth 3 60.01s | 
+open | 531 1154 | slot b | depth 3 60.01s | 
+open | 531 1154 | slot c | depth 3 60.04s | 
+open | 531 1154 | slot d | depth 3 60.29s | 
