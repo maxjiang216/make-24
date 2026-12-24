@@ -1,7 +1,36 @@
-# Handoff (2026-12-24, updated night) -- read this first
+# Handoff (2026-12-24, updated late night) -- read this first
 
 **Goal.** Classify 4-number 24 puzzles by their whole solution set up to relabeling (definition fixed, see below).
 Current sub-goal: prove the division-free count, **2,079 classes**, then carry the method to division.
+
+**Update (late night, 2026-12-24). All 2,466 division pairs decided: 2,437 impossible, 29 solvable, 0 open.** Every
+decision is a witness (`check_witnesses.py`) or a hand proof with a checker in `run_checks.sh` (all pass locally).
+- **Elliptic curves (`hardec.py`, PARI/GP now installed, also in CI):** `530/781`, `530/782`, `531/782`: eliminate b ->
+  smooth plane cubic a(24c-d)(a-24d) +- c^2 d = 0, rank 0 (2-descent bound 0 on an isogenous curve, L(E,1) != 0),
+  #E(Q) = 4 = the 4 visible points, all with a zero coordinate.
+- **User's integral ratio + gcd split:** `51/901`, `51/811` (`hard51div.py`: k = d/c = 24a-b, kgBC = 24(aB +- C), B | 24,
+  positivity bounds the rest); `164/746` (`hard164_746.py`: t = |24-a|, M | g; a < 24 finite, a > 24 Vieta descent);
+  `54/1049` (`hard54_1049.py`: m = 24a/d, u = d - bc, mdu = 576c and d > bc give mbu < 576); `182/1115`
+  (`hard182_1115.py`: b = m^2 d/K, K | 24^3 m -> (qL - 24^3)(mL - 24^3) = 24^6).
+- **`25/770` (`hard25_770.py`):** m = 24c - b >= 1 (b near the asymptote 24c), H = c^2 - k(24m-1)c + km^2 + 24m = 0 has
+  two integral Vieta jumps on the exact solution set; minimal point forces min(b, m) small -> k <= 53 -> finite.
+- **`183/730` (`hard183_730.py` + `conicdec.py`):** k = c/b <= 5 (AM-GM on d/b + c/a = 24), five conics; Pell form
+  Y^2 - Disc X^2 = 96k^3, no orbit integral on the positive branch (periodic mod 48 Disc).
+- **Witnesses:** `531/1031` (333506, 13872, 332929, 8004144), `531/1049` (7963200, 13825, 331776, 7963200), `165/747`
+  (27672, 1330560, 1330562, 55392; family a = 24(x-1)(576x+1), ... in `hard165_747.py`). Found via gcd splits ->
+  Pell conics with negative Vieta products.
+- **`conicdec.py` (new, reusable):** exact decision of positive integer points on a conic with congruence conditions
+  (hyperbola: unit orbits + period + exact sign tails; ellipse, parabola, split cases). Validated: 1000 random conics
+  vs brute, 298 planted, Pell hard cases. Slow (pure Python period loop) only for big coefficients with m = 24.
+- Every proof via a relaxation carries a positive control (24 -> T vs brute force); it caught degenerate cases once.
+- Obsolete jobs stopped (`b3big`, `conwit3`, `gcdbrute1`; partial outputs not committed).
+- **NEXT: division sets of size >= 3 and "never alone" (functional dependencies), as done division-free.**
+  (1) Level search over sets containing division formulas: solvable pairs (29 + division-free ones) extend to triples;
+  minimal impossible sets via the same machinery (`big.cpp`-style level search with witness pools, `gaps3.py`/hand
+  for leftovers); expect few, since only 29 division pairs are solvable. (2) For each solvable set, prove which other
+  formulas it forces ("never alone" rules, `gaps.py`-style), giving the exact solution-set classes with division.
+  (3) Count the classes; (4) Lean. Also `intgcd.py` (automate integral ratio -> gcd split -> bound/conic via
+  conicdec) is still worth building for the triple level.
 
 **Update (night, 2026-12-24).** Division pairs: **13 open** (2,427 impossible, 26 solvable). User is thinking about the
 long ones (25/770, 183/730, 165/747, the three genus-1 pairs, slot c of 51/811 and 51/901).

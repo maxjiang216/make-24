@@ -19,7 +19,7 @@ run() {   # name, then the command; the command must exit 0
     fi
 }
 run witnesses "$PY" check_witnesses.py
-for f in lemmaL_check hard51_check hard3_check hard530 hard45 hard164 hard1165 hard166 hard35 hard158 hard182 hard1118 hard1097 hard181 hard37 hard27 hard833 hard1049; do run "$f" "$PY" "$f.py"; done
+for f in lemmaL_check hard51_check hard3_check hard530 hard45 hard164 hard1165 hard166 hard35 hard158 hard182 hard1118 hard1097 hard181 hard37 hard27 hard833 hard1049 hardec hard51div hard25_770 hard164_746 hard165_747 hard54_1049 hard182_1115 hard183_730; do run "$f" "$PY" "$f.py"; done
 never_alone() {
     WORKER_MB=${WORKER_MB:-1000} "$PY" gaps.py nd_gaps.txt "$tmp/gaps.txt" "${WORKERS:-4}" >/dev/null || return 1
     diff <(cut -d'|' -f1,2 nd_gaps.txt | sort) <(cut -d'|' -f1,2 "$tmp/gaps.txt" | sort) || return 1

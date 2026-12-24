@@ -1,0 +1,225 @@
+open | 25 770 | gcd+floor ((d/a)+(b/c)) | 0/24 cases proved
+    open | gcd+floor(al/g)=0 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=1 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=2 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=3 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=4 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=5 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=6 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=7 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=8 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=9 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=10 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=11 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=12 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=13 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=14 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=15 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=16 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=17 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=18 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=19 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=20 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=21 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=22 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=23 ((d/a)+(b/c)) | 
+open | 27 770 | gcd+floor ((d/a)+(b/c)) | 0/24 cases proved
+    open | gcd+floor(al/g)=0 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=1 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=2 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=3 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=4 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=5 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=6 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=7 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=8 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=9 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=10 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=11 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=12 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=13 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=14 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=15 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=16 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=17 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=18 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=19 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=20 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=21 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=22 ((d/a)+(b/c)) | 
+    open | gcd+floor(al/g)=23 ((d/a)+(b/c)) | 
+open | 164 746 | gcd+floor ((b/d)+(a/c)) | 0/24 cases proved
+    open | gcd+floor(al/g)=0 ((b/d)+(a/c)) | 
+    open | gcd+floor(al/g)=1 ((b/d)+(a/c)) | 
+    open | gcd+floor(al/g)=2 ((b/d)+(a/c)) | 
+    open | gcd+floor(al/g)=3 ((b/d)+(a/c)) | 
+    open | gcd+floor(al/g)=4 ((b/d)+(a/c)) | 
+    open | gcd+floor(al/g)=5 ((b/d)+(a/c)) | 
+    open | gcd+floor(al/g)=6 ((b/d)+(a/c)) | 
+    open | gcd+floor(al/g)=7 ((b/d)+(a/c)) | 
+    open | gcd+floor(al/g)=8 ((b/d)+(a/c)) | 
+    open | gcd+floor(al/g)=9 ((b/d)+(a/c)) | 
+    open | gcd+floor(al/g)=10 ((b/d)+(a/c)) | 
+    open | gcd+floor(al/g)=11 ((b/d)+(a/c)) | 
+    open | gcd+floor(al/g)=12 ((b/d)+(a/c)) | 
+    open | gcd+floor(al/g)=13 ((b/d)+(a/c)) | 
+    open | gcd+floor(al/g)=14 ((b/d)+(a/c)) | 
+    open | gcd+floor(al/g)=15 ((b/d)+(a/c)) | 
+    open | gcd+floor(al/g)=16 ((b/d)+(a/c)) | 
+    open | gcd+floor(al/g)=17 ((b/d)+(a/c)) | 
+    open | gcd+floor(al/g)=18 ((b/d)+(a/c)) | 
+    open | gcd+floor(al/g)=19 ((b/d)+(a/c)) | 
+    open | gcd+floor(al/g)=20 ((b/d)+(a/c)) | 
+    open | gcd+floor(al/g)=21 ((b/d)+(a/c)) | 
+    open | gcd+floor(al/g)=22 ((b/d)+(a/c)) | 
+    open | gcd+floor(al/g)=23 ((b/d)+(a/c)) | 
+open | 183 730 | gcd+floor ((d/b)+(c/a)) | 2/24 cases proved
+    proved | gcd+floor(al/g)=0 ((d/b)+(c/a)) | gcd t0,t2 { ; (-24*t1*t5^2*t6 - t8) | 24*t5*t6*t8^2 - t6*t8^3 { ; lp ; lp ; } ; }
+    open | gcd+floor(al/g)=1 ((d/b)+(c/a)) | 
+    open | gcd+floor(al/g)=2 ((d/b)+(c/a)) | 
+    open | gcd+floor(al/g)=3 ((d/b)+(c/a)) | 
+    open | gcd+floor(al/g)=4 ((d/b)+(c/a)) | 
+    open | gcd+floor(al/g)=5 ((d/b)+(c/a)) | 
+    open | gcd+floor(al/g)=6 ((d/b)+(c/a)) | 
+    open | gcd+floor(al/g)=7 ((d/b)+(c/a)) | 
+    open | gcd+floor(al/g)=8 ((d/b)+(c/a)) | 
+    open | gcd+floor(al/g)=9 ((d/b)+(c/a)) | 
+    open | gcd+floor(al/g)=10 ((d/b)+(c/a)) | 
+    open | gcd+floor(al/g)=11 ((d/b)+(c/a)) | 
+    open | gcd+floor(al/g)=12 ((d/b)+(c/a)) | 
+    open | gcd+floor(al/g)=13 ((d/b)+(c/a)) | 
+    open | gcd+floor(al/g)=14 ((d/b)+(c/a)) | 
+    open | gcd+floor(al/g)=15 ((d/b)+(c/a)) | 
+    open | gcd+floor(al/g)=16 ((d/b)+(c/a)) | 
+    open | gcd+floor(al/g)=17 ((d/b)+(c/a)) | 
+    open | gcd+floor(al/g)=18 ((d/b)+(c/a)) | 
+    open | gcd+floor(al/g)=19 ((d/b)+(c/a)) | 
+    open | gcd+floor(al/g)=20 ((d/b)+(c/a)) | 
+    open | gcd+floor(al/g)=21 ((d/b)+(c/a)) | 
+    open | gcd+floor(al/g)=22 ((d/b)+(c/a)) | 
+    proved | gcd+floor(al/g)=23 ((d/b)+(c/a)) | gcd t0,t2 { ; (-24*t1*t5^2*t6 - t8) | 24*t5*t6*t8^2 - t6*t8^3 { ; lp ; lp ; } ; }
+open | 530 781 | gcd+floor ((a/d)+(c/b)) | 0/24 cases proved
+    open | gcd+floor(al/g)=0 ((a/d)+(c/b)) | 
+    open | gcd+floor(al/g)=1 ((a/d)+(c/b)) | 
+    open | gcd+floor(al/g)=2 ((a/d)+(c/b)) | 
+    open | gcd+floor(al/g)=3 ((a/d)+(c/b)) | 
+    open | gcd+floor(al/g)=4 ((a/d)+(c/b)) | 
+    open | gcd+floor(al/g)=5 ((a/d)+(c/b)) | 
+    open | gcd+floor(al/g)=6 ((a/d)+(c/b)) | 
+    open | gcd+floor(al/g)=7 ((a/d)+(c/b)) | 
+    open | gcd+floor(al/g)=8 ((a/d)+(c/b)) | 
+    open | gcd+floor(al/g)=9 ((a/d)+(c/b)) | 
+    open | gcd+floor(al/g)=10 ((a/d)+(c/b)) | 
+    open | gcd+floor(al/g)=11 ((a/d)+(c/b)) | 
+    open | gcd+floor(al/g)=12 ((a/d)+(c/b)) | 
+    open | gcd+floor(al/g)=13 ((a/d)+(c/b)) | 
+    open | gcd+floor(al/g)=14 ((a/d)+(c/b)) | 
+    open | gcd+floor(al/g)=15 ((a/d)+(c/b)) | 
+    open | gcd+floor(al/g)=16 ((a/d)+(c/b)) | 
+    open | gcd+floor(al/g)=17 ((a/d)+(c/b)) | 
+    open | gcd+floor(al/g)=18 ((a/d)+(c/b)) | 
+    open | gcd+floor(al/g)=19 ((a/d)+(c/b)) | 
+    open | gcd+floor(al/g)=20 ((a/d)+(c/b)) | 
+    open | gcd+floor(al/g)=21 ((a/d)+(c/b)) | 
+    open | gcd+floor(al/g)=22 ((a/d)+(c/b)) | 
+    open | gcd+floor(al/g)=23 ((a/d)+(c/b)) | 
+open | 530 781 | gcd+floor ((d/c)+(b/a)) | 0/24 cases proved
+    open | gcd+floor(al/g)=0 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=1 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=2 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=3 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=4 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=5 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=6 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=7 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=8 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=9 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=10 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=11 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=12 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=13 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=14 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=15 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=16 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=17 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=18 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=19 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=20 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=21 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=22 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=23 ((d/c)+(b/a)) | 
+open | 530 782 | gcd+floor ((d/c)+(b/a)) | 0/24 cases proved
+    open | gcd+floor(al/g)=0 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=1 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=2 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=3 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=4 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=5 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=6 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=7 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=8 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=9 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=10 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=11 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=12 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=13 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=14 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=15 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=16 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=17 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=18 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=19 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=20 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=21 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=22 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=23 ((d/c)+(b/a)) | 
+open | 530 833 | gcd+floor ((d/c)+(b/a)) | 23/24 cases proved
+    open | gcd+floor(al/g)=0 ((d/c)+(b/a)) | 
+    proved | gcd+floor(al/g)=1 ((d/c)+(b/a)) | t0<=30 { ; t1<=30 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; t2 | 25 { ; } ; lp ; lp ; lp ; lp ; lp ; } ; t1<=30 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; t2 | 18 { ; } ; t2 | 10 { ; } ; t2 | 22 { ; } ; t2 | 12 { ; } ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; t1<=30 { 
+    proved | gcd+floor(al/g)=2 ((d/c)+(b/a)) | t0<=30 { ; t1<=30 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; t1<=30 { ; lp ; lp ; lp ; lp ; t2 | 10 { ; } ; t2 | 6 { ; } ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; t1<=30 { ; lp ; lp ; lp ; t2 | 12 { ; } ; l
+    proved | gcd+floor(al/g)=3 ((d/c)+(b/a)) | t0<=30 { ; t1<=30 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; t1<=30 { ; lp ; lp ; lp ; t2 | 4 { ; } ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; t1<=30 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp 
+    proved | gcd+floor(al/g)=4 ((d/c)+(b/a)) | t0<=30 { ; t1<=30 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; t1<=30 { ; lp ; lp ; t2 | 6 { ; } ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; t1<=30 { ; lp ; t2 | 6 { ; } ; lp ; lp ; lp ; lp ; lp 
+    proved | gcd+floor(al/g)=5 ((d/c)+(b/a)) | t0<=30 { ; t1<=30 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; t1<=30 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; t1<=30 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp 
+    proved | gcd+floor(al/g)=6 ((d/c)+(b/a)) | t0<=30 { ; t1<=30 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; t1<=30 { ; lp ; t2 | 2 { ; } ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; t1<=30 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp 
+    proved | gcd+floor(al/g)=7 ((d/c)+(b/a)) | t0<=30 { ; t1<=30 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; t1<=30 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; t1<=30 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp 
+    proved | gcd+floor(al/g)=8 ((d/c)+(b/a)) | t0<=30 { ; t1<=30 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; t1<=30 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; t1<=30 { ; t2 | 3 { ; } ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp 
+    proved | gcd+floor(al/g)=9 ((d/c)+(b/a)) | t0<=30 { ; t1<=30 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; t1<=30 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ;
+    proved | gcd+floor(al/g)=10 ((d/c)+(b/a)) | t0<=30 { ; t1<=30 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; t1<=30 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ;
+    proved | gcd+floor(al/g)=11 ((d/c)+(b/a)) | t0<=30 { ; t1<=30 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; t1<=30 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ;
+    proved | gcd+floor(al/g)=12 ((d/c)+(b/a)) | t0<=30 { ; t1<=30 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; t1<=30 { ; t2 | 2 { ; } ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ;
+    proved | gcd+floor(al/g)=13 ((d/c)+(b/a)) | t0<=30 { ; t1<=30 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; }
+    proved | gcd+floor(al/g)=14 ((d/c)+(b/a)) | t0<=30 { ; t1<=30 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; }
+    proved | gcd+floor(al/g)=15 ((d/c)+(b/a)) | t0<=30 { ; t1<=30 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; }
+    proved | gcd+floor(al/g)=16 ((d/c)+(b/a)) | t0<=30 { ; t1<=30 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; }
+    proved | gcd+floor(al/g)=17 ((d/c)+(b/a)) | t0<=30 { ; t1<=30 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; }
+    proved | gcd+floor(al/g)=18 ((d/c)+(b/a)) | t0<=30 { ; t1<=30 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; }
+    proved | gcd+floor(al/g)=19 ((d/c)+(b/a)) | t0<=30 { ; t1<=30 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; }
+    proved | gcd+floor(al/g)=20 ((d/c)+(b/a)) | t0<=30 { ; t1<=30 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; }
+    proved | gcd+floor(al/g)=21 ((d/c)+(b/a)) | t0<=30 { ; t1<=30 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; }
+    proved | gcd+floor(al/g)=22 ((d/c)+(b/a)) | t4<=30 { ; t1<=30 { ; lp ; } ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; }
+    proved | gcd+floor(al/g)=23 ((d/c)+(b/a)) | t0<=30 { ; t1<=30 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; t2<=200 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp
+open | 530 1049 | gcd+floor ((d/c)+(b/a)) | 20/24 cases proved
+    open | gcd+floor(al/g)=0 ((d/c)+(b/a)) | 
+    proved | gcd+floor(al/g)=1 ((d/c)+(b/a)) | gcd t1,t2 { ; (24*t0^2*t5 - t0*t4*t5) | -t0*t5*t7*t8 { ; lp ; lp ; } ; }
+    proved | gcd+floor(al/g)=2 ((d/c)+(b/a)) | gcd t1,t2 { ; (24*t0^2*t5 - t0*t4*t5) | -t0*t5*t7*t8 { ; lp ; lp ; } ; }
+    proved | gcd+floor(al/g)=3 ((d/c)+(b/a)) | gcd t1,t2 { ; (24*t0^2*t5 - t0*t4*t5) | -t0*t5*t7*t8 { ; lp ; lp ; } ; }
+    proved | gcd+floor(al/g)=4 ((d/c)+(b/a)) | t1=1 or more { ; lp ; gcd t1,t2 { ; (24*t0^2*t5 - t0*t4*t5) | -t0*t5*t7*t8 { ; lp ; lp ; } ; } ; }
+    proved | gcd+floor(al/g)=5 ((d/c)+(b/a)) | t4=1 or more { ; gcd t1,t2 { ; (24*t0^2*t5 - t0*t4*t5) | -t0*t5*t7*t8 { ; lp ; lp ; } ; } ; }
+    open | gcd+floor(al/g)=6 ((d/c)+(b/a)) | 
+    open | gcd+floor(al/g)=7 ((d/c)+(b/a)) | 
+    proved | gcd+floor(al/g)=8 ((d/c)+(b/a)) | t4=1 or more { ; gcd t1,t2 { ; (24*t0^2*t5 - t0*t4*t5) | -t0*t5*t7*t8 { ; lp ; lp ; } ; } ; }
+    proved | gcd+floor(al/g)=9 ((d/c)+(b/a)) | t1=1 or more { ; lp ; gcd t1,t2 { ; (24*t0^2*t5 - t0*t4*t5) | -t0*t5*t7*t8 { ; lp ; lp ; } ; } ; }
+    proved | gcd+floor(al/g)=10 ((d/c)+(b/a)) | t1=1 or more { ; lp ; gcd t1,t2 { ; (24*t0^2*t5 - t0*t4*t5) | -t0*t5*t7*t8 { ; lp ; lp ; } ; } ; }
+    proved | gcd+floor(al/g)=11 ((d/c)+(b/a)) | t1=1 or more { ; lp ; gcd t1,t2 { ; (24*t0^2*t5 - t0*t4*t5) | -t0*t5*t7*t8 { ; lp ; lp ; } ; } ; }
+    proved | gcd+floor(al/g)=12 ((d/c)+(b/a)) | t0=1 or more { ; t4<=30 { ; squeeze t2<1 { ; } ; } ; gcd t1,t2 { ; (24*t0^2*t5 - t0*t4*t5) | -t0*t5*t7*t8 { ; lp ; lp ; } ; } ; }
+    proved | gcd+floor(al/g)=13 ((d/c)+(b/a)) | t0=1 or more { ; t4<=30 { ; squeeze t2<1 { ; } ; } ; gcd t1,t2 { ; (24*t0^2*t5 - t0*t4*t5) | -t0*t5*t7*t8 { ; lp ; lp ; } ; } ; }
+    proved | gcd+floor(al/g)=14 ((d/c)+(b/a)) | gcd t1,t2 { ; (24*t0^2*t5 - t0*t4*t5) | -t0*t5*t7*t8 { ; lp ; lp ; } ; }
+    proved | gcd+floor(al/g)=15 ((d/c)+(b/a)) | gcd t1,t2 { ; (24*t0^2*t5 - t0*t4*t5) | -t0*t5*t7*t8 { ; lp ; lp ; } ; }
+    proved | gcd+floor(al/g)=16 ((d/c)+(b/a)) | t0=1 or more { ; t4<=30 { ; squeeze t2<1 { ; } ; } ; gcd t1,t2 { ; (24*t0^2*t5 - t0*t4*t5) | -t0*t5*t7*t8 { ; lp ; lp ; } ; } ; }
+    proved | gcd+floor(al/g)=17 ((d/c)+(b/a)) | gcd t1,t2 { ; (24*t0^2*t5 - t0*t4*t5) | -t0*t5*t7*t8 { ; lp ; lp ; } ; }
+    proved | gcd+floor(al/g)=18 ((d/c)+(b/a)) | gcd t1,t2 { ; (24*t0^2*t5 - t0*t4*t5) | -t0*t5*t7*t8 { ; lp ; lp ; } ; }
+    proved | gcd+floor(al/g)=19 ((d/c)+(b/a)) | gcd t1,t2 { ; (24*t0^2*t5 - t0*t4*t5) | -t0*t5*t7*t8 { ; lp ; lp ; } ; }
+    proved | gcd+floor(al/g)=20 ((d/c)+(b/a)) | gcd t1,t2 { ; (24*t0^2*t5 - t0*t4*t5) | -t0*t5*t7*t8 { ; lp ; lp ; } ; }
+    proved | gcd+floor(al/g)=21 ((d/c)+(b/a)) | gcd t1,t2 { ; (24*t0^2*t5 - t0*t4*t5) | -t0*t5*t7*t8 { ; lp ; lp ; } ; }
+    proved | gcd+floor(al/g)=22 ((d/c)+(b/a)) | gcd t1,t2 { ; (24*t0^2*t5 - t0*t4*t5) | -t0*t5*t7*t8 { ; lp ; lp ; } ; }
+    open | gcd+floor(al/g)=23 ((d/c)+(b/a)) | 
