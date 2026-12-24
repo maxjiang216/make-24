@@ -1,0 +1,368 @@
+proved | 9 132 184 | depth 1 0.04s | elim b { ; mod 9 ; }
+proved | 20 329 994 | depth 2 0.37s | elim a { ; squeeze d<601 { ; } ; }
+proved | 20 798 978 | depth 2 1.29s | sign of b - c { ; t0<=30 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; }
+proved | 24 33 104 | depth 1 0.05s | c | 48 { ; }
+proved | 21 761 910 | depth 1 0.03s | mod 9
+proved | 24 33 113 | depth 1 0.12s | sign of c - 2*d { ; lp ; }
+proved | 20 761 910 | depth 2 1.26s | sign of b - c { ; t0<=30 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; }
+proved | 24 33 117 | depth 2 0.24s | elim b { ; squeeze d<601 { ; } ; }
+proved | 24 33 232 | depth 1 0.15s | gcd b,c { ; lp ; }
+proved | 24 37 104 | depth 1 0.05s | c | 48 { ; }
+proved | 24 33 185 | depth 2 0.57s | elim b { ; d | 48 { ; } ; }
+proved | 4 329 341 | depth 1 0.13s | sign of a - d + 1 { ; lp ; }
+proved | 24 37 117 | depth 2 0.26s | elim b { ; c | 48 { ; } ; }
+proved | 21 910 978 | depth 1 0.04s | mod 9
+proved | 24 33 160 | depth 2 0.83s | elim b { ; squeeze d<601 { ; } ; }
+proved | 24 37 160 | depth 2 0.55s | elim b { ; squeeze d<601 { ; } ; }
+proved | 24 37 185 | depth 2 0.56s | elim b { ; d | 48 { ; } ; }
+proved | 24 105 113 | depth 2 0.33s | elim b { ; squeeze d<601 { ; } ; }
+proved | 4 394 517 | depth 1 0.03s | mod 9
+proved | 4 394 1060 | depth 1 0.03s | mod 9
+proved | 24 37 698 | depth 2 0.43s | elim b { ; squeeze d<601 { ; } ; }
+proved | 24 105 117 | depth 2 0.26s | elim b { ; squeeze d<601 { ; } ; }
+proved | 24 105 698 | depth 2 0.46s | elim b { ; squeeze d<601 { ; } ; }
+proved | 24 113 184 | depth 1 0.03s | squeeze c<601 { ; }
+proved | 24 105 232 | depth 2 0.60s | elim b { ; squeeze d<601 { ; } ; }
+proved | 4 341 517 | depth 1 0.05s | mod 9
+proved | 4 341 1060 | depth 1 0.03s | mod 9
+proved | 24 113 256 | depth 1 0.12s | sign of c - 2*d { ; lp ; }
+proved | 24 132 232 | depth 2 0.24s | elim b { ; squeeze c<601 { ; } ; }
+proved | 24 117 184 | depth 1 0.03s | squeeze c<601 { ; }
+proved | 24 117 476 | depth 2 0.32s | elim b { ; squeeze d<601 { ; } ; }
+proved | 24 132 698 | depth 2 0.28s | elim b { ; squeeze c<601 { ; } ; }
+proved | 4 341 355 | depth 2 0.34s | elim a { ; squeeze d<601 { ; } ; }
+proved | 4 329 454 | depth 1 0.11s | sign of a - d + 1 { ; lp ; }
+proved | 24 184 232 | depth 1 0.05s | squeeze c<601 { ; }
+proved | 24 184 698 | depth 1 0.05s | squeeze c<601 { ; }
+proved | 24 185 256 | depth 2 0.53s | elim b { ; squeeze d<601 { ; } ; }
+proved | 24 232 476 | depth 1 0.10s | gcd b,c { ; lp ; }
+proved | 24 185 476 | depth 2 0.59s | elim b { ; squeeze d<601 { ; } ; }
+proved | 25 33 172 | depth 1 0.13s | sign of 2*c - d { ; lp ; }
+proved | 24 256 698 | depth 2 0.32s | elim b { ; squeeze c<601 { ; } ; }
+proved | 25 33 209 | depth 1 0.14s | gcd b,d { ; lp ; }
+proved | 25 33 133 | depth 2 0.68s | elim c { ; squeeze b<601 { ; } ; }
+proved | 25 37 774 | depth 2 0.62s | elim b { ; squeeze d<1202 { ; } ; }
+proved | 25 105 169 | depth 1 0.03s | squeeze d<601 { ; }
+proved | 25 105 209 | depth 1 0.03s | squeeze d<601 { ; }
+proved | 25 105 172 | depth 1 0.04s | squeeze d<601 { ; }
+proved | 25 105 774 | depth 1 0.03s | squeeze d<601 { ; }
+proved | 24 117 517 | depth 2 0.29s | elim c { ; squeeze b<601 { ; } ; }
+proved | 25 37 133 | depth 2 0.72s | elim c { ; squeeze b<601 { ; } ; }
+proved | 24 117 1060 | depth 2 0.30s | elim c { ; squeeze b<601 { ; } ; }
+proved | 25 133 476 | depth 2 0.59s | elim b { ; squeeze d<601 { ; } ; }
+proved | 25 169 256 | depth 2 0.40s | elim b { ; squeeze d<601 { ; } ; }
+proved | 25 133 256 | depth 2 0.83s | elim b { ; squeeze d<601 { ; } ; }
+proved | 25 172 185 | depth 1 0.04s | d | 48 { ; }
+proved | 25 172 256 | depth 1 0.11s | sign of 2*c - d { ; lp ; }
+proved | 24 232 517 | depth 2 0.34s | elim c { ; b | 24 { ; } ; }
+proved | 24 517 698 | depth 2 0.28s | elim c { ; b | 24 { ; } ; }
+proved | 25 185 1140 | depth 1 0.01s | mod 9
+proved | 25 172 476 | depth 1 0.09s | sign of 2*c - d { ; lp ; }
+proved | 25 185 476 | depth 1 0.03s | d | 48 { ; }
+proved | 24 113 1060 | depth 2 0.30s | elim c { ; squeeze b<601 { ; } ; }
+proved | 24 113 517 | depth 2 0.26s | elim c { ; squeeze b<601 { ; } ; }
+proved | 25 209 476 | depth 1 0.15s | sign of 2*c - d { ; lp ; }
+proved | 25 476 774 | depth 2 0.27s | elim b { ; d | 48 { ; } ; }
+proved | 25 256 774 | depth 2 0.23s | elim b { ; squeeze d<601 { ; } ; }
+proved | 24 232 1060 | depth 2 0.20s | elim c { ; b | 24 { ; } ; }
+proved | 24 698 1060 | depth 2 0.24s | elim c { ; b | 24 { ; } ; }
+proved | 25 169 1060 | depth 2 0.27s | elim c { ; squeeze b<601 { ; } ; }
+proved | 25 172 517 | depth 2 0.27s | elim c { ; squeeze b<601 { ; } ; }
+proved | 25 517 930 | depth 2 0.18s | elim c { ; squeeze b<601 { ; } ; }
+proved | 33 113 761 | depth 1 0.04s | squeeze d<601 { ; }
+proved | 33 113 978 | depth 1 0.03s | squeeze d<601 { ; }
+proved | 25 172 1060 | depth 2 0.24s | elim c { ; squeeze b<601 { ; } ; }
+proved | 25 209 1060 | depth 2 0.32s | elim c { ; squeeze b<601 { ; } ; }
+proved | 25 930 1060 | depth 2 0.65s | sign of c - d { ; t0<=30 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; }
+proved | 36 284 328 | depth 1 0.18s | (c - 1) | -2*d + 48 { ; lp ; }
+proved | 36 284 337 | depth 1 0.04s | c | 48 { ; }
+proved | 25 169 517 | depth 2 0.27s | elim c { ; squeeze b<601 { ; } ; }
+proved | 25 774 1060 | depth 2 0.22s | elim c { ; squeeze b<601 { ; } ; }
+proved | 36 284 382 | depth 2 0.19s | elim b { ; squeeze d<601 { ; } ; }
+proved | 36 284 341 | depth 2 0.17s | elim b { ; squeeze d<601 { ; } ; }
+proved | 36 284 407 | depth 2 0.13s | elim b { ; d | 48 { ; } ; }
+proved | 36 285 394 | depth 2 0.24s | elim b { ; squeeze d<601 { ; } ; }
+proved | 36 284 454 | depth 2 0.29s | elim b { ; squeeze d<601 { ; } ; }
+proved | 36 285 328 | depth 2 0.21s | elim b { ; squeeze d<601 { ; } ; }
+proved | 36 328 337 | depth 1 0.04s | c | 48 { ; }
+proved | 25 209 517 | depth 2 0.26s | elim c { ; squeeze b<601 { ; } ; }
+proved | 36 285 431 | depth 2 0.28s | elim b { ; squeeze d<601 { ; } ; }
+proved | 36 328 382 | depth 2 0.14s | elim b { ; (d - 1) | 46 { ; } ; }
+proved | 36 328 341 | depth 2 0.19s | elim b { ; squeeze d<601 { ; } ; }
+proved | 25 517 774 | depth 2 0.28s | elim c { ; squeeze b<601 { ; } ; }
+proved | 36 328 454 | depth 1 0.14s | (c - 1) | -2*d + 48 { ; lp ; }
+proved | 36 341 356 | depth 2 0.19s | elim b { ; squeeze c<601 { ; } ; }
+proved | 33 117 761 | depth 2 0.18s | elim b { ; squeeze d<601 { ; } ; }
+proved | 36 356 454 | depth 2 0.30s | elim b { ; c | 48 { ; } ; }
+proved | 36 356 407 | depth 2 0.13s | elim b { ; (d - 1) | -2 { ; } ; }
+proved | 33 117 978 | depth 2 0.15s | elim b { ; squeeze d<601 { ; } ; }
+proved | 36 285 356 | depth 2 3.23s | (c - 1) | -2*d { ; t0<=30 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; }
+proved | 33 172 723 | depth 2 0.45s | elim b { ; squeeze c<601 { ; } ; }
+proved | 33 172 994 | depth 2 0.53s | elim b { ; squeeze c<601 { ; } ; }
+proved | 36 328 978 | depth 2 0.31s | elim b { ; squeeze c<601 { ; } ; }
+proved | 36 341 723 | depth 2 0.28s | elim b { ; squeeze d<601 { ; } ; }
+proved | 36 356 761 | depth 2 0.27s | elim b { ; c | 24 { ; } ; }
+proved | 37 117 761 | depth 1 0.04s | squeeze d<601 { ; }
+proved | 37 284 328 | depth 2 0.16s | elim b { ; c | 48 { ; } ; }
+proved | 37 117 978 | depth 1 0.05s | squeeze d<601 { ; }
+proved | 37 284 341 | depth 1 0.03s | c | 48 { ; }
+proved | 36 356 978 | depth 2 0.31s | elim b { ; c | 24 { ; } ; }
+proved | 37 284 337 | depth 2 0.21s | elim b { ; squeeze d<601 { ; } ; }
+proved | 37 284 680 | depth 2 0.21s | elim b { ; squeeze d<601 { ; } ; }
+proved | 36 328 761 | depth 2 0.35s | elim b { ; squeeze c<601 { ; } ; }
+proved | 37 284 382 | depth 2 0.19s | elim b { ; squeeze d<601 { ; } ; }
+proved | 37 285 391 | depth 2 0.28s | elim b { ; squeeze d<601 { ; } ; }
+proved | 37 285 356 | depth 2 0.65s | sign of c - d { ; lp ; (d - t0 + 1) | -2*t0 + 2 { ; lp ; lp ; } ; }
+proved | 37 284 407 | depth 2 0.19s | elim b { ; d | 48 { ; } ; }
+proved | 36 394 978 | depth 2 0.43s | elim b { ; squeeze c<601 { ; } ; }
+proved | 36 337 994 | depth 1 0.03s | squeeze d<601 { ; }
+proved | 36 337 723 | depth 1 0.05s | squeeze d<601 { ; }
+proved | 37 285 328 | depth 2 0.22s | elim b { ; squeeze d<601 { ; } ; }
+proved | 37 328 337 | depth 2 0.22s | elim b { ; squeeze d<601 { ; } ; }
+proved | 37 328 382 | depth 2 0.16s | elim b { ; (d + 1) | -46 { ; } ; }
+proved | 37 328 680 | depth 2 0.15s | elim b { ; squeeze d<601 { ; } ; }
+proved | 37 328 341 | depth 1 0.04s | c | 48 { ; }
+proved | 37 285 736 | depth 2 0.57s | elim b { ; squeeze d<1202 { ; } ; }
+proved | 37 356 407 | depth 2 0.15s | elim b { ; (d + 1) | 2 { ; } ; }
+proved | 37 337 356 | depth 1 0.22s | (c + 1) | -2*d { ; lp ; }
+proved | 37 356 680 | depth 1 0.29s | (c + 1) | -2*d { ; lp ; }
+proved | 36 341 994 | depth 2 0.32s | elim b { ; squeeze d<601 { ; } ; }
+proved | 37 328 761 | depth 2 0.31s | elim b { ; squeeze c<601 { ; } ; }
+proved | 37 341 723 | depth 1 0.03s | squeeze d<601 { ; }
+proved | 36 394 761 | depth 2 0.42s | elim b { ; squeeze c<601 { ; } ; }
+proved | 172 232 517 | depth 1 0.04s | squeeze b<601 { ; }
+proved | 172 232 1060 | depth 1 0.04s | squeeze b<601 { ; }
+proved | 37 356 761 | depth 2 0.32s | elim b { ; c | 24 { ; } ; }
+proved | 37 328 978 | depth 2 0.41s | elim b { ; squeeze c<601 { ; } ; }
+proved | 37 680 723 | depth 2 0.39s | elim b { ; squeeze d<601 { ; } ; }
+proved | 37 341 994 | depth 1 0.04s | squeeze d<601 { ; }
+proved | 172 394 937 | depth 1 0.04s | b | 48 { ; }
+proved | 172 394 922 | depth 1 0.05s | b | 48 { ; }
+proved | 37 680 994 | depth 2 0.44s | elim b { ; squeeze d<601 { ; } ; }
+proved | 37 337 994 | depth 2 0.29s | elim b { ; squeeze d<601 { ; } ; }
+proved | 37 337 723 | depth 2 0.37s | elim b { ; squeeze d<601 { ; } ; }
+proved | 172 394 517 | depth 1 0.04s | squeeze c<601 { ; }
+proved | 37 356 978 | depth 2 0.27s | elim b { ; c | 24 { ; } ; }
+proved | 172 395 798 | depth 2 0.30s | elim d { ; squeeze b<601 { ; } ; }
+proved | 172 394 1060 | depth 1 0.04s | squeeze c<601 { ; }
+proved | 172 395 922 | depth 2 0.20s | elim d { ; squeeze c<601 { ; } ; }
+proved | 172 395 834 | depth 1 0.15s | (-b - 1) | 2*c { ; lp ; }
+proved | 172 395 937 | depth 1 0.16s | (-b - 1) | 2*c - 48 { ; lp ; }
+proved | 37 698 761 | depth 2 0.63s | elim b { ; squeeze d<601 { ; } ; }
+proved | 172 430 834 | depth 1 0.28s | (-b - 1) | 2*c { ; lp ; }
+proved | 172 430 937 | depth 1 0.12s | (-b - 1) | 2*c - 48 { ; lp ; }
+proved | 172 430 922 | depth 2 0.19s | elim d { ; squeeze c<601 { ; } ; }
+proved | 172 430 798 | depth 2 0.16s | elim d { ; squeeze c<601 { ; } ; }
+proved | 37 698 978 | depth 2 0.60s | elim b { ; squeeze d<601 { ; } ; }
+proved | 172 798 858 | depth 2 0.52s | sign of b - c { ; (-c - 1) | -2*t0 + 2 { ; lp ; } ; lp ; }
+proved | 172 798 950 | depth 2 0.13s | elim d { ; squeeze c<601 { ; } ; }
+proved | 172 834 858 | depth 2 0.11s | elim d { ; (-c - 1) | 2 { ; } ; }
+proved | 172 834 910 | depth 2 0.30s | elim d { ; b | 48 { ; } ; }
+proved | 172 395 517 | depth 2 0.24s | elim d { ; squeeze c<601 { ; } ; }
+proved | 172 910 937 | depth 2 0.19s | elim d { ; squeeze c<601 { ; } ; }
+proved | 172 910 950 | depth 1 0.18s | (-c - 1) | 2*b - 48 { ; lp ; }
+proved | 172 517 858 | depth 2 0.14s | elim d { ; c | 24 { ; } ; }
+proved | 172 937 950 | depth 2 0.10s | elim d { ; (-c - 1) | 50 { ; } ; }
+proved | 172 517 950 | depth 2 0.40s | elim d { ; squeeze c<601 { ; } ; }
+proved | 172 430 1060 | depth 2 0.28s | elim d { ; squeeze c<601 { ; } ; }
+proved | 173 394 834 | depth 2 0.17s | elim d { ; squeeze b<601 { ; } ; }
+proved | 173 394 922 | depth 2 0.13s | elim d { ; squeeze c<601 { ; } ; }
+proved | 172 395 1060 | depth 2 0.17s | elim d { ; squeeze c<601 { ; } ; }
+proved | 173 394 798 | depth 2 0.13s | elim d { ; squeeze b<601 { ; } ; }
+proved | 172 834 994 | depth 2 0.25s | elim d { ; b | 24 { ; } ; }
+proved | 172 476 994 | depth 2 0.19s | elim b { ; squeeze c<601 { ; } ; }
+proved | 172 476 723 | depth 2 0.19s | elim b { ; squeeze c<601 { ; } ; }
+proved | 172 430 517 | depth 2 0.46s | elim d { ; squeeze c<601 { ; } ; }
+proved | 173 395 922 | depth 1 0.04s | b | 48 { ; }
+proved | 173 395 937 | depth 1 0.04s | b | 48 { ; }
+proved | 173 394 937 | depth 2 0.18s | elim d { ; squeeze c<601 { ; } ; }
+proved | 173 431 834 | depth 2 0.20s | elim d { ; b | 48 { ; } ; }
+proved | 173 431 798 | depth 2 0.21s | elim d { ; squeeze c<601 { ; } ; }
+proved | 173 394 517 | depth 2 0.17s | elim d { ; squeeze c<601 { ; } ; }
+proved | 172 937 994 | depth 2 0.25s | elim d { ; squeeze b<601 { ; } ; }
+proved | 173 431 937 | depth 2 0.11s | elim d { ; squeeze c<601 { ; } ; }
+proved | 173 395 517 | depth 1 0.03s | squeeze c<601 { ; }
+proved | 173 431 922 | depth 2 0.17s | elim d { ; squeeze c<601 { ; } ; }
+proved | 173 395 1060 | depth 1 0.03s | squeeze c<601 { ; }
+proved | 173 834 858 | depth 2 0.18s | elim d { ; (-c + 1) | -2 { ; } ; }
+proved | 173 394 1060 | depth 2 0.20s | elim d { ; squeeze c<601 { ; } ; }
+proved | 173 910 937 | depth 2 0.15s | elim d { ; squeeze c<601 { ; } ; }
+proved | 173 798 950 | depth 2 0.18s | elim d { ; squeeze c<601 { ; } ; }
+proved | 173 834 910 | depth 2 0.21s | elim d { ; b | 48 { ; } ; }
+proved | 173 910 950 | depth 2 0.15s | elim d { ; c | 48 { ; } ; }
+proved | 173 937 950 | depth 2 0.13s | elim d { ; (-c + 1) | -50 { ; } ; }
+proved | 284 328 337 | depth 1 0.03s | c | 48 { ; }
+proved | 277 355 406 | depth 1 0.05s | elim a { ; mod 9 ; }
+proved | 284 329 337 | depth 2 0.34s | elim a { ; squeeze d<601 { ; } ; }
+proved | 284 328 341 | depth 1 0.03s | c | 48 { ; }
+proved | 284 328 375 | depth 1 0.01s | mod 9
+proved | 173 798 858 | depth 2 1.49s | (-c + 1) | 2*b { ; t0<=30 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; }
+proved | 284 329 341 | depth 2 0.32s | elim a { ; squeeze d<601 { ; } ; }
+proved | 284 329 454 | depth 2 0.49s | elim a { ; squeeze d<601 { ; } ; }
+proved | 284 337 355 | depth 2 0.25s | elim a { ; squeeze d<601 { ; } ; }
+proved | 284 337 406 | depth 1 0.04s | squeeze c<601 { ; }
+proved | 284 341 355 | depth 2 0.25s | elim a { ; squeeze d<601 { ; } ; }
+proved | 173 431 1060 | depth 2 0.36s | elim d { ; squeeze c<601 { ; } ; }
+proved | 284 341 406 | depth 1 0.04s | squeeze c<601 { ; }
+proved | 284 329 680 | depth 2 0.43s | elim a { ; squeeze d<601 { ; } ; }
+proved | 284 355 454 | depth 2 0.33s | elim a { ; squeeze c<601 { ; } ; }
+proved | 284 406 454 | depth 1 0.04s | squeeze c<601 { ; }
+proved | 173 517 950 | depth 2 0.24s | elim d { ; squeeze c<601 { ; } ; }
+proved | 284 406 680 | depth 1 0.03s | squeeze c<601 { ; }
+proved | 284 355 680 | depth 2 0.31s | elim a { ; squeeze c<601 { ; } ; }
+proved | 173 937 994 | depth 2 0.22s | elim d { ; squeeze b<601 { ; } ; }
+proved | 173 517 858 | depth 2 0.13s | elim d { ; c | 24 { ; } ; }
+proved | 173 431 517 | depth 2 0.39s | elim d { ; squeeze c<601 { ; } ; }
+proved | 285 329 394 | depth 1 0.03s | squeeze d<601 { ; }
+proved | 285 329 391 | depth 1 0.04s | squeeze d<601 { ; }
+proved | 285 329 736 | depth 1 0.04s | squeeze d<601 { ; }
+proved | 285 329 431 | depth 1 0.08s | squeeze d<601 { ; }
+proved | 173 834 994 | depth 2 0.26s | elim d { ; b | 24 { ; } ; }
+proved | 284 337 1060 | depth 2 0.48s | elim c { ; squeeze a<128 { ; } ; }
+proved | 285 383 391 | depth 2 0.34s | elim a { ; squeeze d<601 { ; } ; }
+proved | 285 383 394 | depth 2 0.33s | elim a { ; squeeze c<601 { ; } ; }
+proved | 284 341 1060 | depth 2 0.41s | elim c { ; squeeze a<128 { ; } ; }
+proved | 285 383 431 | depth 2 0.32s | elim a { ; squeeze d<601 { ; } ; }
+proved | 285 383 736 | depth 2 0.30s | elim a { ; squeeze c<601 { ; } ; }
+proved | 285 394 407 | depth 1 0.01s | d | 48 { ; }
+proved | 285 391 406 | depth 2 0.38s | elim a { ; squeeze d<601 { ; } ; }
+proved | 284 454 517 | depth 2 0.27s | elim c { ; a | 24 { ; } ; }
+proved | 284 680 1060 | depth 2 0.26s | elim c { ; a | 24 { ; } ; }
+proved | 284 517 680 | depth 2 0.31s | elim c { ; a | 24 { ; } ; }
+proved | 285 394 406 | depth 2 1.15s | elim a { ; squeeze d<2404 { ; } ; }
+proved | 284 337 517 | depth 2 0.34s | elim c { ; squeeze a<128 { ; } ; }
+proved | 285 406 431 | depth 2 0.47s | elim a { ; squeeze d<601 { ; } ; }
+proved | 285 407 736 | depth 1 0.01s | d | 48 { ; }
+proved | 285 407 1090 | depth 1 0.01s | mod 9
+proved | 284 341 517 | depth 2 0.41s | elim c { ; squeeze a<128 { ; } ; }
+proved | 285 406 736 | depth 2 0.98s | elim a { ; squeeze d<2404 { ; } ; }
+proved | 328 337 383 | depth 2 0.37s | elim a { ; squeeze d<601 { ; } ; }
+proved | 328 337 406 | depth 2 0.31s | elim a { ; squeeze d<601 { ; } ; }
+proved | 284 454 1060 | depth 2 0.19s | elim c { ; a | 24 { ; } ; }
+proved | 328 341 383 | depth 2 0.34s | elim a { ; squeeze d<601 { ; } ; }
+proved | 285 391 1060 | depth 2 0.26s | elim c { ; squeeze a<128 { ; } ; }
+proved | 328 341 406 | depth 2 0.38s | elim a { ; squeeze d<601 { ; } ; }
+proved | 328 383 454 | depth 2 0.27s | elim a { ; squeeze d<601 { ; } ; }
+proved | 328 383 680 | depth 2 0.34s | elim a { ; squeeze d<601 { ; } ; }
+proved | 328 406 454 | depth 2 0.35s | elim a { ; squeeze c<601 { ; } ; }
+proved | 285 431 517 | depth 2 0.26s | elim c { ; squeeze a<128 { ; } ; }
+proved | 328 406 680 | depth 2 0.29s | elim a { ; squeeze c<601 { ; } ; }
+proved | 285 517 736 | depth 2 0.40s | elim c { ; squeeze a<128 { ; } ; }
+proved | 285 736 1060 | depth 2 0.26s | elim c { ; squeeze a<128 { ; } ; }
+proved | 285 391 517 | depth 2 0.48s | elim c { ; squeeze a<512 { ; } ; }
+proved | 285 394 517 | depth 2 0.39s | elim c { ; squeeze a<128 { ; } ; }
+proved | 329 341 736 | depth 2 0.83s | elim a { ; squeeze d<1202 { ; } ; }
+proved | 329 383 394 | depth 1 0.03s | d | 48 { ; }
+proved | 285 394 1060 | depth 2 0.40s | elim c { ; squeeze a<128 { ; } ; }
+proved | 329 383 680 | depth 1 0.05s | d | 48 { ; }
+proved | 329 383 1072 | depth 1 0.01s | mod 9
+proved | 329 391 407 | depth 2 0.33s | elim a { ; squeeze d<601 { ; } ; }
+proved | 285 431 1060 | depth 2 0.82s | elim c { ; squeeze a<512 { ; } ; }
+proved | 329 394 407 | depth 2 0.30s | elim a { ; squeeze c<601 { ; } ; }
+proved | 328 341 723 | depth 1 0.28s | (c*d - c) | 24*d^2 - 48*d + 24 { ; lp ; }
+proved | 328 337 994 | depth 1 0.14s | sign of a - d - 1 { ; }
+proved | 329 394 454 | depth 1 0.10s | sign of 2*a - d { ; lp ; }
+proved | 329 394 680 | depth 1 0.10s | sign of 2*a - d { ; lp ; }
+proved | 328 454 723 | depth 1 0.19s | (c*d - c) | 24*d^2 - 48*d + 24 { ; lp ; }
+proved | 329 407 431 | depth 2 0.33s | elim a { ; squeeze d<601 { ; } ; }
+proved | 328 680 994 | depth 1 0.10s | sign of a - d - 1 { ; }
+proved | 329 431 680 | depth 1 0.10s | gcd c,d { ; lp ; }
+proved | 329 407 736 | depth 2 0.30s | elim a { ; squeeze c<601 { ; } ; }
+proved | 328 680 723 | depth 1 0.11s | sign of a - d - 1 { ; }
+proved | 329 680 736 | depth 2 0.32s | elim a { ; d | 48 { ; } ; }
+proved | 328 341 994 | depth 1 0.28s | (c*d - c) | 24*d^2 - 24 { ; lp ; }
+proved | 328 454 994 | depth 1 0.21s | (c*d - c) | 24*d^2 - 24 { ; lp ; }
+proved | 329 761 950 | depth 2 0.20s | elim a { ; squeeze c<601 { ; } ; }
+proved | 329 394 761 | depth 2 0.34s | elim a { ; squeeze c<601 { ; } ; }
+proved | 329 394 978 | depth 2 0.40s | elim a { ; squeeze c<601 { ; } ; }
+proved | 329 341 994 | depth 1 0.09s | sign of a - d { ; lp ; }
+proved | 337 355 394 | depth 2 0.41s | elim a { ; squeeze d<601 { ; } ; }
+proved | 337 355 406 | depth 1 0.10s | sign of 2*a - c { ; lp ; }
+proved | 329 950 978 | depth 2 0.55s | sign of a - d { ; t0<=30 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; }
+proved | 337 355 391 | depth 1 0.05s | d | 48 { ; }
+proved | 329 391 978 | depth 2 0.24s | elim a { ; squeeze c<601 { ; } ; }
+proved | 329 391 761 | depth 2 0.22s | elim a { ; squeeze c<601 { ; } ; }
+proved | 337 391 517 | depth 1 0.06s | squeeze a<64 { ; }
+proved | 337 355 431 | depth 2 0.41s | elim a { ; squeeze d<601 { ; } ; }
+proved | 337 356 406 | depth 2 0.36s | elim a { ; squeeze d<601 { ; } ; }
+proved | 337 394 406 | depth 1 0.09s | sign of 2*a - c { ; lp ; }
+proved | 329 431 761 | depth 2 0.22s | elim a { ; squeeze c<601 { ; } ; }
+proved | 337 391 1060 | depth 1 0.06s | squeeze a<64 { ; }
+proved | 337 406 431 | depth 1 0.14s | sign of 2*a - c { ; lp ; }
+proved | 341 355 406 | depth 2 0.26s | elim a { ; d | 48 { ; } ; }
+proved | 341 355 431 | depth 1 0.05s | d | 48 { ; }
+proved | 329 736 978 | depth 2 0.31s | elim a { ; squeeze c<601 { ; } ; }
+proved | 329 431 978 | depth 2 0.26s | elim a { ; squeeze c<601 { ; } ; }
+proved | 341 355 736 | depth 2 0.29s | elim a { ; squeeze d<601 { ; } ; }
+proved | 337 355 1060 | depth 1 0.11s | sign of a - d + 1 { ; lp ; }
+proved | 329 736 761 | depth 2 0.34s | elim a { ; squeeze c<601 { ; } ; }
+proved | 341 356 406 | depth 2 0.31s | elim a { ; squeeze d<601 { ; } ; }
+proved | 337 394 1060 | depth 2 0.69s | elim c { ; squeeze a<256 { ; } ; }
+proved | 337 406 994 | depth 2 0.30s | elim a { ; squeeze d<601 { ; } ; }
+proved | 341 406 736 | depth 2 0.80s | elim a { ; squeeze d<1202 { ; } ; }
+proved | 341 431 517 | depth 1 0.06s | squeeze a<64 { ; }
+proved | 341 431 1060 | depth 1 0.09s | squeeze a<64 { ; }
+proved | 337 355 517 | depth 1 0.13s | sign of a - d + 1 { ; lp ; }
+proved | 337 406 723 | depth 2 0.38s | elim a { ; squeeze d<601 { ; } ; }
+proved | 337 394 517 | depth 2 0.47s | elim c { ; squeeze a<64 { ; } ; }
+proved | 341 355 517 | depth 2 0.40s | elim c { ; squeeze a<128 { ; } ; }
+proved | 337 431 517 | depth 2 0.35s | elim c { ; squeeze a<64 { ; } ; }
+proved | 337 431 1060 | depth 2 0.40s | elim c { ; squeeze a<64 { ; } ; }
+proved | 355 394 407 | depth 2 0.83s | elim a { ; squeeze d<1202 { ; } ; }
+proved | 341 406 723 | depth 2 0.35s | elim a { ; squeeze d<601 { ; } ; }
+proved | 355 407 736 | depth 2 0.76s | elim a { ; squeeze d<1202 { ; } ; }
+proved | 355 454 736 | depth 2 0.30s | elim a { ; squeeze d<601 { ; } ; }
+proved | 341 406 994 | depth 2 0.40s | elim a { ; squeeze d<601 { ; } ; }
+proved | 341 539 994 | depth 2 0.44s | elim c { ; squeeze a<64 { ; } ; }
+proved | 341 517 736 | depth 2 0.78s | elim c { ; squeeze a<256 { ; } ; }
+proved | 341 355 1060 | depth 2 0.35s | elim c { ; squeeze a<128 { ; } ; }
+proved | 394 454 517 | depth 1 0.06s | squeeze a<64 { ; }
+proved | 394 454 1060 | depth 1 0.09s | squeeze a<64 { ; }
+proved | 341 356 517 | depth 1 0.14s | sign of a - d { ; lp ; lp ; }
+proved | 355 680 1060 | depth 1 0.12s | sign of a - d + 1 { ; lp ; }
+proved | 355 736 761 | depth 2 0.24s | elim a { ; squeeze c<601 { ; } ; }
+proved | 355 517 680 | depth 1 0.11s | sign of a - d + 1 { ; lp ; }
+proved | 24 33 104 113 | depth 1 0.03s | c | 48 { ; }
+proved | 355 394 761 | depth 2 0.29s | elim a { ; squeeze c<601 { ; } ; }
+proved | 355 394 978 | depth 2 0.25s | elim a { ; squeeze c<601 { ; } ; }
+proved | 36 284 328 337 | depth 1 0.03s | c | 48 { ; }
+proved | 25 172 185 256 | depth 1 0.08s | d | 48 { ; }
+proved | 24 37 104 117 | depth 1 0.03s | c | 48 { ; }
+proved | 395 505 978 | depth 1 0.09s | lp ; squeeze a<64 { ; }
+proved | 476 698 761 | depth 1 0.03s | squeeze d<601 { ; }
+proved | 355 454 517 | depth 1 0.33s | (-a*c + c) | 24*a^2 - 24 { ; lp ; }
+proved | 37 284 328 341 | depth 1 0.03s | c | 48 { ; }
+proved | 25 185 476 774 | depth 1 0.08s | d | 48 { ; }
+proved | 329 383 394 454 | depth 1 0.09s | d | 48 { ; }
+proved | 337 355 391 406 | depth 1 0.05s | d | 48 { ; }
+proved | 329 383 680 736 | depth 1 0.04s | d | 48 { ; }
+proved | 476 698 978 | depth 1 0.06s | squeeze d<601 { ; }
+proved | 341 355 406 431 | depth 1 0.08s | d | 48 { ; }
+proved | 172 394 922 937 | depth 1 0.09s | b | 48 { ; }
+proved | 173 395 922 937 | depth 1 0.02s | b | 48 { ; }
+proved | 395 505 761 | depth 1 0.07s | lp ; squeeze a<64 { ; }
+proved | 355 736 978 | depth 2 0.23s | elim a { ; squeeze c<601 { ; } ; }
+proved | 355 454 1060 | depth 1 0.29s | (-a*c + c) | 24*a^2 - 48*a + 24 { ; lp ; }
+proved | 394 505 978 | depth 2 0.35s | elim d { ; squeeze a<64 { ; } ; }
+proved | 394 505 761 | depth 2 0.36s | elim d { ; squeeze a<64 { ; } ; }
+proved | 24 33 978 | depth 1 0.09s | sign of c - d - 1 { ; }
+proved | 20 161 994 | depth 2 0.39s | elim b { ; squeeze d<601 { ; } ; }
+proved | 25 355 382 | depth 2 0.74s | sign of c - d { ; t0<=30 { ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; lp ; } ; }
+proved | 24 33 761 | depth 1 0.08s | sign of c - d - 1 { ; }
+proved | 24 37 761 | depth 1 0.22s | (b*d - b) | 24*d^2 - 48*d + 24 { ; lp ; }
+proved | 24 256 761 | depth 1 0.17s | (b*d - b) | 24*d^2 - 48*d + 24 { ; lp ; }
+proved | 24 476 978 | depth 1 0.09s | sign of c - d - 1 { ; }
+proved | 24 37 978 | depth 1 0.21s | (b*d - b) | 24*d^2 - 24 { ; lp ; }
+proved | 24 256 978 | depth 1 0.17s | (b*d - b) | 24*d^2 - 24 { ; lp ; }
+proved | 24 476 761 | depth 1 0.09s | sign of c - d - 1 { ; }
+proved | 20 161 723 | depth 2 2.16s | elim b { ; squeeze d<2404 { ; } ; }
+proved | 37 284 723 | depth 2 0.19s | elim b { ; squeeze d<601 { ; } ; }
+proved | 285 622 834 | depth 2 0.25s | sign of a - d { ; lp ; sign of c - d { ; lp ; lp ; } ; }
+proved | 37 284 994 | depth 2 0.42s | elim b { ; squeeze d<601 { ; } ; }
+proved | 285 517 910 | depth 2 0.30s | elim c { ; squeeze a<128 { ; } ; }
+proved | 172 798 1060 | depth 2 0.19s | elim d { ; squeeze c<601 { ; } ; }
+proved | 329 454 648 | depth 1 0.10s | sign of a - d { ; lp ; }
+proved | 25 608 761 | depth 2 0.23s | elim c { ; squeeze b<601 { ; } ; }
+proved | 25 623 761 | depth 2 0.17s | elim c { ; squeeze b<601 { ; } ; }
+proved | 25 623 978 | depth 2 0.38s | sign of c - d { ; t0<=30 { ; } ; }
+proved | 25 608 978 | depth 2 0.40s | sign of c - d { ; t0<=30 { ; } ; }
