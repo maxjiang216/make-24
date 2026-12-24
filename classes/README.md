@@ -60,7 +60,9 @@ integers exist? Status in `div_status.txt` (`python3 divstatus.py` recombines al
 shifting to L + (y : ℕ) and `positivity`, coverage by `linear_combination`), so Lean checks every step. `leanall.sh`
 exports and checks all of `nd_gaps.txt`: **82 of 86 never-alone rules proved in Lean** (`Lean24/NoDiv/Gaps0-3.lean`, 0
 errors, no sorry; `Audit.lean` prints axioms: only propext, Classical.choice, Quot.sound). It switches off the new moves.
-Next for Lean: (1) the 4 left use the divisibility move `(u) | r` (u*m = -r, m >= 1 | 0 | <= -1): export it;
+Next for Lean: (1) the 4 left use the divisibility move `(u) | r`: export now added (the 4 compile alone); a full
+`./leanall.sh` (regenerate all 86, check two files at a time, axiom audit -> `runs/lean_audit.out`) was running at
+handoff: confirm "theorems 86, standard axioms only 86, sorry 0", then commit the regenerated `Lean24/NoDiv/*.lean`;
 (2) export division-free impossibility proofs from `prove.cpp` / `big.cpp` and the curve/squeeze proofs (squeeze:
 "strictly between consecutive squares" lemma, then finitely many values by `decide`/`norm_num`); (3) the small-number
 search (two numbers <= 600) is too large for the kernel: needs a certificate format or a verified checker;

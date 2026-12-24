@@ -118,6 +118,30 @@ def prove(sub,LO,nv,hyps,co,ctx,B):
                 ex=rp+G[x]*(G[nv]*sg if sg else ZERO)
                 return b+['subst %s'%vn]+go(ci,{v:ex},[ex-LO[v]])
             return L+bullet(br(-1,2))+bullet(br(0,1))+bullet(br(1,0))
+        if name.startswith('(') and ') | ' in name:
+            found=None
+            for hn,e in hyps:
+                dg=e.degrees()
+                for X in vars_(e):
+                    if dg[X]!=1: continue
+                    f0=put(e,{X:ZERO}); u=put(e-f0,{X:gaps.ONE})
+                    for w in vars_(u):
+                        if u.degrees()[w]!=1 or f0.degrees()[w]<1: continue
+                        u0=put(u,{w:ZERO}); lc=put(u-u0,{w:gaps.ONE}); r=f0; q=ZERO; j=0
+                        while r.degrees()[w]>0:     # invariant lc^j*f0 = q*u + r
+                            k=r.degrees()[w]; top=R.from_dict({tuple(0 if i==w else x for i,x in enumerate(mm)):c for mm,c in r.to_dict().items() if mm[w]==k})
+                            r=lc*r-top*G[w]**(k-1)*u; q=lc*q+top*G[w]**(k-1); j+=1
+                        if r!=0 and '(%s) | %s'%(u,r)==name and found is None: found=(hn,e,X,u,lc,q,r,j)
+            if not found: raise Unsupported('divis source')
+            hn,e,X,u,lc,q,r,j=found; t=NAMES[nv]; assert lc**j*e==u*(lc**j*G[X]+q)+r
+            L=['obtain ⟨k, hk⟩ : ∃ k : ℤ, %s * k + %s = 0 := ⟨%s * %s + %s, by linear_combination %s * %s⟩'%(P(u),P(r),P(lc**j),NAMES[X],P(q),P(lc**j),hn),
+               'rcases lt_trichotomy k 0 with hk0 | hk0 | hk0']
+            def bd(sg,ci):
+                if sg: b=['obtain ⟨{0}, h{0}, hkt⟩ : ∃ {0}, 1 ≤ {0} ∧ k = {1} := ⟨{2}, by omega, by ring⟩'.format(t,('-'+t) if sg<0 else t,'-k' if sg<0 else 'k'),'subst k']
+                else: b=['subst hk0']
+                mm=G[nv]*sg if sg else ZERO; c=cases[ci]
+                return b+prove(c[1],c[2],c[4],[('hk',u*mm+r)]+hyps,list(co),ctx,B-1)
+            return L+bullet(bd(-1,2))+bullet(bd(0,1))+bullet(bd(1,0))
         raise Unsupported('move '+name)
     raise Unsupported('no move')
 def expand(lines,cov):
