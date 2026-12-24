@@ -7,15 +7,13 @@ Current sub-goal: prove the division-free count, **2,079 classes**, then carry t
 - Two smallest numbers <= 600: done (exact search + `shared.cpp` curve check).
 - Three numbers >= 601 (a >= 1, b,c,d >= 601): every candidate set is solvable (witness) or proven impossible
   (`nd_prior6.txt` + `nd_curve.txt`: 368 last undecided sets proved impossible by `curve.py`/`squeeze.py`/hand).
-- "Never alone" rules for the 86 solvable sets not known to occur alone (`nd_mc.txt` guesses):
-  30 proved by radical membership (`radical.py`, `nd_radical.txt`), 45 by saturation + provers (`satur.py`,
-  `nd_satur.txt`). 11 pairs left -> case splitter `split.py`.
-- **Open problem with `split.py`:** a false-rule control was "proved" 7/9 times. Cause found: the leaf timeout
-  could interrupt reading the C++ engine's answer, leaving stale output in the pipe for the next call. Fixed in
-  `cgb.py` (request tokens + kill on any exception; stress test 211 interrupts, 0 wrong answers). Run
-  `splitctl3` (`split_ctl.sh`) reruns the 11 pairs + controls; **no split.py proof counts until
-  `ctl/false11.out` shows 0 proved and `ctl/solvctl.out` 0 proved.** If clean and the 3 hard pairs
-  ([24 383], [24 910], [24 593]) are proved, the 2,079 count is proven (modulo certificates -> Lean).
+- "Never alone": all 86 solvable sets not known to occur alone are proved never alone by `gaps.py` (6 s, `nd_gaps.txt`),
+  independently of `radical.py`/`satur.py`/`split.py`. Controls: 0 of the 492 sets known to occur alone were proved
+  (`ctl/gaps_alone.out`: 415 explicit families, 77 undecided). The three hardest pairs also have a hand proof (below).
+- **So the count 2,079 is proven** as a computer-assisted proof. Not yet independently re-proved: 228 of the 368 sets of
+  `nd_curve.txt` (`gaps.py` re-proves 140 at 0.8 s each and contradicts none). `split.py` is no longer needed.
+- `nd_classes.txt`: every class with finite/infinite/open status and smallest known maximum (`minimal.cpp`).
+  `infinite.py` turns families of `gaps.py` into proofs of infinitude (`nd_infinite.txt`).
 
 **Machine limits (the laptop froze once).** 20 CPUs, 15 GB RAM, 2 GB swap. Run heavy jobs as
 `run-exp NAME systemd-run --user --scope -p MemoryMax=4G -p CPUQuota=800% nice -n 19 CMD`, at most 8 workers,
@@ -28,12 +26,45 @@ Python env: `classes/.venv` (sympy, numpy, scipy, python-flint). perf is enabled
 divisibility. `radical.py`, `satur.py`: rule proofs. `split.py`: recursive case splits (factor, divisor,
 coprime, linear divisibility, pseudo-remainder, positivity).
 
-**Next steps.** (1) Check `splitctl3`. (2) Speed: replace sympy expressions by FLINT `fmpz_mpoly` in the hot
-helpers (sat, moves, sign_on, leaf), oracle-test old vs new. (3) Save certificates for Lean. (4) Division:
-pairs first (denominators saturated; "h fails" = undefined or != 24); new splitter move "N | P1*P2 -> split
-divisors of N between P1 and P2" (e.g. a/(b-c/d)=24 -> 24 | ad -> 8 polynomial cases); growth-pattern
-(tropical) decomposition instead of the 601 cutoff; elliptic-curve fallback for genus 1. Notes on literature
-at the end of this file.
+**NEXT: division.** Start here in a fresh session.
+1. *Pairs first.* `c_open4.txt` lists the 2,466 formula pairs still open (ids, bounded-number column, formulas); question
+   for each: is there any solution at all in positive integers? This differs from the division-free runs of `gaps.py`:
+   - all four lower bounds are 1 (no 601 cutoff: that cutoff was only justified for division-free sets);
+   - "covered by another formula" must be switched off: a pair is settled only by dead cases, or by a witness.
+     A `family` result gives a candidate witness: find a point meeting its bounds and check it exactly;
+   - clear denominators and add "denominator != 0" as a case split (every inner divisor, not only the outer one).
+     A formula with a zero denominator counts as undefined, i.e. not a solution.
+2. *Order of work.* Generalize `gaps.py` (bounds, coverage and denominators as options), rerun its controls, then run all
+   2,466 pairs briefly (about 1 s each) to see what is left. Controls: pairs with known witnesses (`classes3_600.txt`) must
+   never be "proved"; `cert`/`split` impossible pairs must never give a verified witness.
+3. *New moves to try.* N | P1*P2 -> split the divisors of N between P1 and P2 (a/(b-c/d) = 24 gives 24 | ad);
+   gcd split u = g*u', v = g*v' for u*X = v*Y; growth-pattern (tropical) case split; elliptic-curve fallback for genus 1.
+4. *Then* triples and up, and exact sets. The division total is only a lower bound so far (>= 95,957).
+5. *C++.* Port `gaps.py` once the rules settle or runtime hurts (user prefers C++ for hot paths); keep the Python version as
+   the cross-check. FLINT already does the polynomial algebra in C.
+
+**Division-free leftovers.** More `gaps.py` time on the 228 impossible sets not re-proved; the 20 classes still "open"
+(finite or infinite?) in `nd_classes.txt`, perhaps Pell-type; the 30 classes whose minimum is only an upper bound ("<=");
+Lean certificates from the `gaps.py` case splits.
+Notes on literature are at the end of this file.
+
+## The last three pairs, by hand (`hard3_check.py` checks the algebra and brute-forces b,d <= 2600)
+
+Claim: with a >= 1 and b,c,d >= 601, the pairs [24 383], [24 910], [24 593] never occur alone.
+Formula 24 is (d-c)b + a = 24. Put x = c-d, so a = 24 + xb; a >= 1 forces x >= 0.
+If x = 0 then a = 24, c = d, and formula 72, (c-d)b + a = 24, also holds. Now let x >= 1.
+
+- **383**, d(c-a) - b = 24: becomes b(xd+1) = d^2 + (x-24)d - 24. Multiplying by x^2 and using xd = -1 mod (xd+1):
+  xd+1 divides (x-1)(25x+1). If x >= 2, write m(xd+1) = (x-1)(25x+1) with m >= 1; mod x this gives m = -1, so
+  m >= x-1 and xd+1 <= 25x+1, i.e. d <= 25, impossible. So x = 1, b = d-24, a = d, c = d+1, and formula 502,
+  (d-c)(b-a) = 24, also holds.
+- **910**, (c-b)a - d = 24: y = c-b >= 1 and b(xy-1) = 24 - x - 23y <= 0, so xy = 1. Then a = b+24, c = b+1,
+  d = b, and 502 also holds.
+- **593**, (b-d)a - c = 24: y = b-d >= 1 and b(xy-1) = 24 + x - 25y. If xy >= 2 the right side is at most xy-1,
+  so b <= 1, impossible. So xy = 1, a = b+24, c = b, d = b-1, and 502 also holds.
+
+The rules given to `split.py` for these pairs were false as stated (each missed one of the two families x = 0, x = 1),
+so it could never have proved them. A correct rule for all three is "72 or 502".
 
 # Classes of 24 puzzles
 

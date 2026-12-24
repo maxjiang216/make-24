@@ -53,7 +53,7 @@ def leaf(J,LO):
     if key in _memo: return _memo[key]
     signal.signal(signal.SIGALRM,_lto); signal.alarm(LEAF_T)
     try: res=_leaf(J,LO)
-    except (LeafTO,curve.TO,cgb.GBFail,MemoryError,RecursionError): res=('undecided',[],'leaf limit')
+    except (LeafTO,curve.TO,cgb.GBFail,MemoryError,RecursionError,ValueError): res=('undecided',[],'leaf limit')
     finally: signal.alarm(0)
     if len(_memo)>4000: _memo.clear()
     _memo[key]=res; return res
